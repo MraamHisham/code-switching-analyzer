@@ -1,0 +1,6 @@
+sent_id,sentence,gold_tags,pred_tags,accuracy,n_tokens
+210,i know إن جدك هو اللي locked you up,AR AR AR AR AR AR EN EN EN,EN EN AR AR AR AR EN EN EN,0.78,9
+299,do you want تفضلي عايشة هنا لما تموتي لوحدك,EN EN EN AR AR AR EN EN AR,EN EN EN AR AR AR AR AR AR,0.78,9
+271,all i remember is إن احنا اتجوزنا وعملنا عيلة,EN EN EN EN EN AR AR AR AR,EN EN EN EN AR AR AR AR AR,0.89,9
+208,if anything happens to البنت دي هيكون ذنبها عليه,EN EN EN EN AR AR AR AR OTHER,EN EN EN EN AR AR AR AR AR,0.89,9
+148,don't you شايفين في حاجة غريبة خالص,EN EN AR AR AR AR AR,EN EN AR AR AR AR AR,1.0,7

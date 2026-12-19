@@ -1,0 +1,3810 @@
+CodeMixed_Arabic,pr_ar,cat_ar,CodeMixed_English,pr_en,cat_en,GroundTruth_Arabic,GroundTruth_English,group_id
+"لما تقارن ما بين الحلم اللي كتبته وما بين الـ
+events
+اللي حصلت في نفس الـ
+day.",0.8823529412,Arabic 67–100%,"By comparing what you wrote
+عن الحلم
+to
+الـ
+events
+اللي حصلت في نفس اليوم.",0.4666666667,English 34–66%,لما تقارن ما بين الحلم االلي لمكتوب وما بين الأحداث اللي حصلت في نفس اليوم,by comparing what you wrote down about the dream to the events that took place that specific day,8
+"اللي حضرتك حكيت لي عليه في الـ
+phone
+ده يشبه حاجة كده، هي اسمها
+strange
+شوية.",0.875,Arabic 67–100%,"What you described
+لي على الـ تليفون
+is similar to
+حاجة كده، اسمها غريب شوية.",0.4,English 34–66%,اللي حضرتك حكيت لي عليه في التليفون ده يشبه حاجة كده، هي اسمها غريب شوية,What you describe to me over the phone is similar to something you may have heard before.,17
+"أنا عارفة إنك كنت مع
+Rifaat
+في الـ
+trip
+بتاعت ليبيا.",0.8181818182,Arabic 67–100%,"I know
+إنك كنت مع رفعت في
+Libya trip.",0.4444444444,English 34–66%,أنا عارفة إن أنت كنت مع رفعت في سفرية ليبيا,I know that you were in Libya together.,23
+"القطة ماتت في
+the same night
+يا كمال.",0.625,Arabic 34–66%,"The cat died
+في نفس الليلة يا
+Kamal.",0.5,English 34–66%,القطة ماتت في نفس الليلة يا كمال,"The cat died on the same night, Kamal.",29
+"الموضوع برضه بياخد
+time
+يا دكتور.",0.8333333333,Arabic 67–100%,"It’s something
+برضه بياخد وقت يا
+doctor.",0.4285714286,English 34–66%,ما هو برضه الموضوع بياخد وقت يا دكتور,"It is something that takes time, doctor.",43
+"كل اللي شوفته كان
+my fears
+، شعوري بالـ
+guilt
+، والمتاهة.",0.75,Arabic 67–100%,"All I saw
+كانوا مخاوفي،
+guilt
+، والمتاهة.",0.5,English 34–66%,كل اللي شوفته كان مخاوفي، شعوري بالذنب، المتاهة,"All I saw were my fears, guilt, and the maze.",44
+"لغاية مابقيت أنا الـ
+mouse
+اللي جوة الـ
+maze.",0.7777777778,Arabic 67–100%,"Until I became
+الفار اللي جوة المتاهة.",0.4285714286,English 34–66%,لغاية مابقيت أنا الفار اللي جوة المتاهةً,Until I became the mouse trapped inside.,45
+"إزاي هأخرج من الـ
+maze
+اللي أنا فيها دي
+for good
+؟",0.75,Arabic 67–100%,"How can I get out of
+المتاهة دي
+for good?",0.8,English 67–100%,إزاي هأخرج من المتاهة اللي أنا فيها دي,And get me out of this maze for good.,52
+"أنت محتاج الحاجات دي كلها
+for what, ya doctor?",0.5555555556,Arabic 34–66%,"Say,
+إنت محتاج الحاجات دي كلها ليه,
+doctor?",0.25,English 0–33%,أنت محتاج الحاجات دي كلاتها في إيه يا دكتور؟,"Say, what do you need all that for, anyway, doctor?",56
+"علا عبد الصبور بتشتم وتـ
+criticize
+في الجواز؟",0.875,Arabic 67–100%,"Ola Abdel Sabour is actually
+بتشتم وتسب في
+marriage?",0.6666666667,English 67–100%,علا عبد الصبور بتشتم وتسب في الجواز؟,Ola Abdel Sabour is actually criticizing marriage?,61
+"يعني متهيألي شهور الـ
+grieving period
+خلصت خلاص، ملكيش أي
+excuse.",0.7272727273,Arabic 67–100%,"I mean
+متهيألي شهور العدة
+are over
+، يعني خلاص ملكيش حجة.",0.3333333333,English 34–66%,يعني متهيألي شهور العدة خلصت خلاص ملكيش اي حجة.,"I mean, your grieving period is over, so now that's out of the way.",63
+"الحمد لله إن ماما مش
+here
+، مسمعتكيش.",0.875,Arabic 67–100%,"If
+ماما
+heard you say that,
+كانت هتـ
+kill us both.",0.7272727273,English 67–100%,الحمد الله ان ماما مش هنا مسمعتكيش,"If my Mom heard you say that, she'd kill both of us.",67
+"انتو أكيد مظبطينها مع بعض
+and
+مش قايلين.",0.875,Arabic 67–100%,"I bet
+انتو كنتوا عارفين
+about this
+ومقلتش حاجة!",0.4444444444,English 34–66%,طبعا ما انتو مظبطينها مع بعض ومش قايلين.,"I bet you knew about this, and you haven't said!",76
+"بس كان لازم أتأكد من الـ
+relationship
+الأول عشان أقولك.",0.9,Arabic 67–100%,"But I had to make sure
+الـ علاقة كانت
+serious before I told you.",0.7857142857,English 67–100%,بس كان لازم اتأكد من العلاقة الاول عشان اقولك.,But I had to make sure it was serious before telling you about it.,80
+"حضرتك عرفتي
+from where
+ان انا مش
+married
+؟",0.6666666667,Arabic 67–100%,"What gave the impression
+ان انا مش متجوز؟",0.5,English 34–66%,وحضرتك عرفتي منين ان انا مش متجوز؟,What gave the impression I'm not married?,93
+"ايوة بس انا مش هروح
+alone
+انا بقولك اهو.",0.8888888889,Arabic 67–100%,"But
+انا مش
+going alone
+، انا بقولك اهو.",0.3333333333,English 34–66%,ايوة بس انا مش هروح لوحدي انا بقولك اهو.,But I'm not going alone.,120
+"يعني انت مثلا،
+your goal
+ايه من الـ تعارف ده؟",0.8,Arabic 67–100%,"You, for example,
+ايه
+are your intentions
+من الـ تعارف ده؟",0.5454545455,English 34–66%,يعني انت مثلا هدفك ايه من التعارف ده؟,"You, for instance, what are your intentions on this date?",132
+"على فكرة انتي محتاجة تاخدي بالك من
+yourself
+الفترة الجاية شوية.",0.9090909091,Arabic 67–100%,"By the way,
+انتي محتاجة تكوني
+a bit more careful
+الفترة الجاية شوية.",0.5384615385,English 34–66%,على فكرة انتي محتاجة تاخدي بالك من نفسك الفترة الجاية شوية.,"By the way, I think you need to be a bit more careful over the next few years.",134
+"انا اصلا متجوز
+and I'm
+ضد
+polygamy.",0.5714285714,Arabic 34–66%,"I'm married
+اصلا، وانا ضد فكرة تعدد الزوجات.",0.25,English 0–33%,انا اصلا متجوز وضد فكرة تعدد الزوجات.,"I'm married anyway, and I'm against polygamy, you know?",139
+"حددي الـ
+time
+اللي انتي عايزاه وانا
+yours.",0.75,Arabic 67–100%,"For real.
+انتي بس
+set
+الـ
+time
+اللي يناسبك ونعملها.",0.4,English 34–66%,تحددي الوقت الي انتي عايزاه وانا بتاعتك.,"For real. You just set a time that works, and let's do it.",144
+"الوضع صعب عليهم يعني إنهم
+accept it
+،
+especially
+نادية.",0.7,Arabic 67–100%,"The situation is
+صعب
+for them to accept
+، خصوصاً نادية.",0.6363636364,English 34–66%,الوضع صعب عليهم يعني انهم يتقبلوه خاصة نادية.,"For them. I mean, the situation is difficult for them to accept, especially Nadia.",149
+"انتي مش عارفة انا
+feeling
+ايه وانا جاية اقابل الـ
+woman
+اللي كانت مراته اللي عارفة عنه
+everything.",0.8333333333,Arabic 67–100%,"You have no idea
+انا حاسة بإيه لما باجي اقابل الست اللي كانت
+his wife
+واللي عارفة عنه كل حاجة.",0.3,English 0–33%,انتي مش عارفة انا حاسة بإيه وانا جاية اقابل الست اللي كانت مراته اللي عارفة عنه كل حاجة.,"You have no idea how it feels for me to come and see the woman who used to be his wife, who knows everything about him.",156
+"يعني انت من الرجالة اللي هما مش عايزين الـ
+woman
+تشتغل وعايزينها تقعد في الـ
+kitchen
+طول اليوم.",0.8888888889,Arabic 67–100%,"You're one of those guys
+اللي مش عايز
+partner
+تشتغل ويفضلها في البيت في المطبخ.",0.4,English 34–66%,يعني انت من الرجالة اللي هما مش عايزين الست تشتغل وعايزينها تقعد في البيت في المطبخ.,"You're one of those guys who don't want their partner to have a career and think that women should stay in the kitchen all day, hmm?",174
+"امي عمرها ما حسستني ان انا
+missing
+حاجة.",0.875,Arabic 67–100%,"My mother
+عمرها ما حسستني ان انا ناقصني
+anything.",0.3333333333,English 34–66%,امي عمرها ما حسستني ان انا ناقصني حاجة.,My mother made sure I got everything.,178
+"ده احنا هنعمل
+story
+وهنقول إنها
+your mother.",0.625,Arabic 34–66%,"We should post
+و نقول إنها
+your mother.",0.625,English 34–66%,ده احنا هنعمل ستوري. وهنقول انها مامتك.,We should post telling people she's your mother.,179
+"وبعدين انا مقولتش
+I'm okay
+، انا قولت هفكر.",0.7777777778,Arabic 67–100%,"Besides,
+انا بس قولت هفكر
+about it.",0.4285714286,English 34–66%,وبعدين انا مقولتش موافقة انا قولت هفكر.,"Besides, all I said was I'd think about it.",184
+"حاسس براحة كدا
+I’ve never felt before
+مع حد قبل كدا.",0.6363636364,Arabic 34–66%,"I feel comfortable
+كدا محستهاش مع حد قبل كدا.",0.3333333333,English 34–66%,حاسس براحة كدا محستهاش مع حد قبل كدا.,I feel comfortable in a way that I've never felt before.,192
+"حد زيي يكون بيحب الـ
+ice cream
+في الشتا.",0.7777777778,Arabic 67–100%,"Someone like me, who
+بيحب الايس كريم في الـ
+winter.",0.5,English 34–66%,حد زيي يكون بيحب الايس كريم في الشتا.,"Someone like me, who likes ice cream in the winter.",194
+"معايا علا عبد الصبور و مامتها سهير اللي هي الـ
+main model
+للـ
+brand.",0.7857142857,Arabic 67–100%,"I'm with
+علا عبد الصبور
+and
+مامتها سهير اللي
+actually
+هي
+the face of the brand.",0.5625,English 34–66%,معايا علا عبد الصبور ومامتها سهير الي هي بردو الموديل الرئيسي للبراند.,"I'm with Ola Abdel Sabour and her mother, Soheir, who actually poses as the face of the brand.",211
+"لكن طبعاً الـ
+second chance
+يمكن بتيجي للناس اللي
+deserve it
+، الناس اللي اتخذلت في الـ
+first one.",0.6842105263,Arabic 67–100%,"Anyway,
+الـ فرصة التانية
+come to people
+اللي يستاهلوها لانهم اشتغلوا وتعبوا،
+but
+اتخذلوا في المرة الاولانية.",0.2941176471,English 0–33%,لكن طبعا الفرصة التانية يمكن بتيجي للناس اللي بتستاهلها الناس اللي اتخذلت في الفرصة الاولانية.,"But, anyway, those second chances come to people who deserve them for working hard and struggling but were let down the first time.",214
+"انا عايزة انتهز الـ
+opportunity
+دي واقول لكل ست جربوا
+our products.",0.75,Arabic 67–100%,"I want to take
+الفرصة دي
+and
+أقول لكل ست
+try our products.",0.6153846154,English 34–66%,انا عايزة انتهز الفرصة دي واقول لكل ست جربو منتجاتنا.,And I want to tell all women you must try our products.,220
+"انا عملته علشان اقول لبنتي
+a very important message.",0.5555555556,Arabic 34–66%,"I did it
+علشان ادي بنتي حاجة مهمة اوي.",0.3333333333,English 34–66%,وانا عملته علشان اقول لبنتي حاجة مهمة اوي.,But I pursued it to give my daughter a very important message.,227
+"عايزك تبيعي الـ
+ring
+وتبعتيهوله. تبعتيله الـ
+cash
+نظيفة عفيفة على طبق من
+silver.",0.7857142857,Arabic 67–100%,"He wanted you
+تبيعي الخاتم وتبعتيهوله. تبعتيله الفلوس
+clean
+جدا على طبق من دهب.",0.2857142857,English 0–33%,عايزك تبيعي الخاتم وتبعتيهوله. تبعتيله الفلوس كدا نضيفة عفيفة على طبق من دهب,"Basically, he wanted you to sell that stolen ring for him and hand him the clean cash on a silver platter.s",238
+"اختفاء الـ
+monster
+في دماغك مرعب أكتر من الـ
+monster
+نفسه.",0.8181818182,Arabic 67–100%,"The monster
+في دماغك
+is scarier
+من الوحش نفسه.",0.4444444444,English 34–66%,احيانا يكون اختفاء الوحش مرعب أكتر من الوحش نفسه,The monster in your mind is scarier than the monster itself.,263
+"اختفاء الـ
+monster
+ساعات بيكون مرعب أكتر من الـ
+monster
+نفسه.",0.8181818182,Arabic 67–100%,"The disappearance of
+الوحش
+is scarier
+من الوحش نفسه.",0.5555555556,English 34–66%,احيانا يكون اختفاء الوحش مرعب أكتر من الوحش نفسه,The disappearance of the monster is scarier than the monster itself,263
+"و طبعاً في الـ
+usual
+المنغصات بتاعت الـ
+everyday life.",0.7,Arabic 67–100%,"But of course,
+في كل الـ منغصات العادية بتاعت الحياة اليومية.",0.2727272727,English 0–33%,وطبعا في المنغصات العادية بتاعت الحياة اليومية,"But of course, there are all the tiny little issues of everyday life, and",299
+"دي بقى مرحلة الـ
+initiation
+ما قبل الـ
+disaster.",0.7777777778,Arabic 67–100%,"That's the first stage
+، أكيد عايز تشوف إيه اللي هيحصل بعد كده.",0.3076923077,English 0–33%,دي بقى مرحلة استهلال ما قبل الخازوق,That's the first stage. I bet you wanna see what's happening next.,315
+"مش كفاية إن مامتك فاكرة إن أنا اللي
+gave you
+الأزمة القلبية؟",0.8333333333,Arabic 67–100%,"It's bad enough
+إن
+your mother
+فاكرة إني جيبت لك
+heart attack?",0.5833333333,English 34–66%,مش كفاية إن مامتك فاكرة إن أنا اللي جيبت لك الأزمة القلبية؟,It's bad enough that your mother actually thinks I gave you a heart attack.,321
+"أنا والله العظيم مش قادر أصدق نفسك إنك قاعدة تتكلمي عن
+my mother
+من ساعة ما مشينا من
+there
+لغاية دلوقتي.",0.8571428571,Arabic 67–100%,"I honestly can't believe
+إنك قاعدة تتكلمي عن أمي
+from the moment we left
+من هناك
+till now.",0.6111111111,English 34–66%,أنا والله العظيم ما مصدق نفسي أنك قاعدة تتكلمي عن أمي من ساعة ما مشينا من هناك لغاية دلوقتي,I can't believe you've been talking about my mother since we left her house.,331
+"سيبيني كام يوم وأشوف الـ
+situation
+ده.",0.8571428571,Arabic 67–100%,"Give me
+كام يوم
+and I'll
+أشوف الموضوع ده.",0.4444444444,English 34–66%,طب سيبيني كام يوم أشوف الموضوع ده,"Give me a couple of days, and I'll see what I can do.",351
+"لا مدام الدكتور هشام جوا، بس هو الـ
+power
+كان
+out.",0.8181818182,Arabic 67–100%,"Actually,
+مدام هشام
+is inside,
+بس الـ نور كان قاطع.",0.3,English 0–33%,لا مدام الدكتور هشام جوا، بس هو النور كان قاطع,"Actually, Mrs. Hisham is inside. But the power is out.",354
+"يا بنتي، هو مين اللي بيطفش الراجل من الـ
+house
+؟ ما هي الـ
+wife.",0.8666666667,Arabic 67–100%,"My child!
+هو مين اللي
+usually
+بيكون الـ
+fault
+؟ ما هي الست.",0.3076923077,English 0–33%,يا بنتي، هو مين اللي بيطفش الراجل من البيت؟ ما هي الست,My child! Don't you know? It's always the wife's fault.s,368
+"الشيخ حميدة بنفسه قرالك عليها الـ
+Mu'awwidhatayn
+وسورة
+Yasin
+كلها.",0.8,Arabic 67–100%,"Sheikh Hmedah himself blessed it
+عليها المعوذتين وسورة
+Yasin
+كاملة.",0.6,English 34–66%,الشيخ حميدة نفسه قرالك عليها المعوذتين وسورة يس كاملة.,Sheikh Hmedah blessed it himself with Al-Mu'awwidhatayn and all of Surat Yasin.,387
+"سليم لو ما لحقناهوش حيكون
+serious threat
+جدا على المجتمع، على الـ
+small scale
+بتاع المدرسة طبعا.",0.7647058824,Arabic 67–100%,"If we don't
+نلحق سليم
+he can be
+خطر جدا
+to society, especially
+في المدرسة طبعا.",0.5625,English 34–66%,سليم لو مالحقناهوش حيبقى خطر جدا على المجتمع، المصغر بتاع المدرسة طبعا.,"Salim, if we don't intervene, he can be a serious threat to society. On a small scale, the school, of course.",393
+"مش اتفقنا إن احنا نـ
+talk to them
+مع بعض؟",0.7,Arabic 67–100%,"Didn't we agree
+إننا نقولهم
+together
+؟",0.5714285714,English 34–66%,مش اتفقنا ان احنا نقولهم مع بعض؟,Didn't we agree to talk to them together?,408
+"كان لازم بقى تفكر في الـ
+kids
+قبل ما تاخد الـ
+great decision
+ده.",0.7857142857,Arabic 67–100%,"You never even
+فكرت في العيال
+before
+ما تاخد القرار العظيم ده.",0.3333333333,English 34–66%,كان لازم بقى تفكر في العيال قبل ما تاخد القرار العظيم ده.,You never even thought about the kids.,410
+"بس أنا بعمل إيه؟
+I'm just continuing,
+يا هشام،
+I'm continuing.",0.5454545455,Arabic 34–66%,"But unlike you,
+أنا بكمل يا هشام، أنا بكمل.",0.3333333333,English 34–66%,بس أنا بعمل إيه؟ أنا بكمل يا هشام، بكمل.,"But unlike you, I keep going, Hisham. I keep going!",414
+"بقولهالك أهو، لو مادفعتش تمن الـ
+mistake
+اللي عملتها، مابقاش أنا.",0.9090909091,Arabic 67–100%,"I'm telling you
+أهو،
+if you don't
+تدفع تمن الـغلطـة,
+I won't be
+أنا.",0.6428571429,English 34–66%,وبقولهالك أهو لو مادفعتش تمن الغلطة اللي غلطتها، مابقاش أنا.,"And I'm telling you right now if I don't make you pay for all this, I'll be damned.",415
+"إنتِ عارفة احنا مسمين الـ
+group
+دي إيه؟",0.875,Arabic 67–100%,"Do you know
+احنا بنسمي الشلة دي إيه؟",0.375,English 34–66%,أنت عارفة احنا مسمين الشلة دي إيه؟,Do you know what we call that WhatsApp group?,429
+"وأنا من إمتى مكنتش
+here
+يا ضايعة.",0.8571428571,Arabic 67–100%,"And when
+مكنتش هنا يا
+silly goose?",0.5714285714,English 34–66%,وأنا من أمتى مكنتش هنا يا ضايعة.,"And when wasn't I, silly goose?",439
+"قولت لك ميت مرة
+he's sucking
+كل الـ
+oxygen
+من الجو وأنت مصدقتنيش.",0.7692307692,Arabic 67–100%,"I told you so many times
+إنه بيشفط
+all the energy
+من الـ
+room
+وأنت مش مصدقني.",0.5882352941,English 34–66%,وقولت لك ميت مرة بيشفط الأكسجين من الجو وأنت مصدقتنيش,I told you so many times the man sucks all the energy out of the room.,443
+"بس عمرك ما
+understood
+أنتي عمرك ما طقتيه ولا هو
+could stand you.",0.6923076923,Arabic 67–100%,"I never
+فهمت ليه أنتوا عمركم ما طقتوا بعض.",0.2222222222,English 0–33%,بس عمرك ما فهمت أنتي عمرك ما طقتيه ولا هو طاقك.,I never understood why the two of you could never stand each other.,450
+"مش فارقلي
+I get noticed
+ولا لأ، على فكرة.",0.6666666667,Arabic 67–100%,"I honestly
+مش فارقلي
+if I get noticed
+ولا لأ.",0.6,English 34–66%,لا على فكرة، مش فارقلي ياخد باله ولا لأ,I don't care if I get noticed or not.,461
+"طيب، طب وأنا هقعد في أي
+house
+؟",0.875,Arabic 67–100%,"But
+أنا هعيش في أنهي بيت؟",0.1666666667,English 0–33%,طيب، طب وأنا هقعد في أنهي بيت؟,But where am I going to live?,471
+"لو احتاجتيني في أي حاجة،
+you know
+أنا موجود
+for you
+في أي وقت.",0.7142857143,Arabic 67–100%,"If you ever need me
+في أي حاجة، أنا
+there for you
+في كل وقت.",0.5333333333,English 34–66%,ولو احتاجتيني في أي حاجة، أنا موجود عشانك في أي وقت.,"If you ever need me, you know I'm there for you in every way I can",479
+"أنا عارفة كويس أوي
+I know exactly
+أنا بحب فيك إيه.",0.7272727273,Arabic 67–100%,"Actually,
+أنا عارفة كويس أوي أنا بحب فيك إيه.",0.1111111111,English 0–33%,لا أنا عارفة كويس أوي أنا بحب فيك إيه,"Actually, I know that perfectly well.",486
+"أنا طول عمري نفسي أنام على الـ
+left side
+من السرير.",0.8181818182,Arabic 67–100%,"I've always wanted to
+أنام ع الجنب الشمال
+of the bed.",0.6363636364,English 34–66%,طب ما أنا طول عمري نفسي أنام ع الجنب الشمال,"You know, I've always wanted to sleep on the left side of the bed.",490
+"ماتنساش تسلملي عليها أوي وقولها إن احنا طابخين
+zucchini.",0.8888888889,Arabic 67–100%,"Don't forget
+تسلملي عليها أوي
+and tell her
+إننا طابخين
+kossa.",0.5454545455,English 34–66%,ماتنساش تسلملي عليها أوي وقولها إن احنا طابخين كوسة,Don't forget to tell Grandma I said hi and that we're having zucchini.,495
+"طب هل خلاص أنا فعلاً
+losing it
+وهاصدق في الكلام ده؟",0.8181818182,Arabic 67–100%,"I must be
+فعلاً اتجننت
+to even consider
+الكلام ده.",0.6,English 34–66%,طب هل خلاص أنا اتجننت وهاصدق في الكلام ده؟,"I must be really losing it to even consider this, but ...",511
+"أخيرا خدت
+initiative
+، بس للاسف
+in the wrong direction.",0.5,Arabic 34–66%,"You finally
+خدت
+action
+، بس للاسف في الـ
+wrong direction.",0.4545454545,English 34–66%,أخيرا خدت مبادرة، بس للاسف في الاتجاه الغلط,"You finally took some action, but unfortunately, a little too late.",527
+"الراجل أهو ماسك
+sticks
+وبيضرب في حاجة هو مش شايفها.",0.9,Arabic 67–100%,"This guy here is
+ماسك عصيان و
+fighting
+حاجة هو مش شايفها.",0.4166666667,English 34–66%,ما الأخ قدامك أهو ماسك عصيان وبيضرب في حاجة هو مش شايفها,This guy here is using a bunch of sticks to fight something he can't see,534
+"ما يريده رفعت إسماعيل
+either
+منقرض أو
+impossible to find.",0.6,Arabic 34–66%,"If Refaat Ismail wants
+حاجة، يا إما منقرضة أو
+impossible to find.",0.5833333333,English 34–66%,ما يريده رفعت إسماعيل إما منقرض أو مستحيل العثور عليه,"If Refaat Ismail wants something, that thing must be extinct or impossible to find",538
+"لو شوفتوا الرملة
+soft
+زي دي،
+make sure
+ما تدخلوش فيها.",0.7272727273,Arabic 67–100%,"Whenever there's
+رملة ناعمة زي دي، ردوا بالكم تدخلوها.",0.2222222222,English 0–33%,لو شوفتوا الرملة ناعمة وي توا، ردوا بالكم تخشوا  فيها.,"Whenever there's soft sand like this, make sure not to step in it.",544
+"دي
+death card
+، لما تظهر لـ
+group
+في نفس الـ
+place
+، تبقى
+warning message.",0.625,Arabic 34–66%,"When the
+ورقة الموت
+appears to a group
+في نفس المكان،
+it’s a
+رسالة تحذير.",0.5333333333,English 34–66%,دي ورقة الموت، لما تظهر لمجموعة في نفس المكان، تبقى رسالة تحذير,"When a card of death appears to a group of people in the same place, it holds a deeper meaning.",561
+"يمكن مش بتخاف من
+mummy
+ولا أي
+monster
+في الصحرا، بس لسه خايف تقرب من حد وتقول له اللي جواك، خايف تـ
+open
+قلبك، وده هو الـ
+real monster.",0.8275862069,Arabic 67–100%,"You might not be afraid
+من موميا أو أي وحش في الصحرا،
+but you’re still scared
+تقرب من حد وتقول له اللي أنت حاسس بيه.
+That’s
+هو الوحش الحقيقي.",0.3448275862,English 34–66%,يمكن مش بتخاف من موميا ولا وحش في الصحرا، بس لسه خايف تقرب من حد تقوله اللي جواك، خايف تفتح قلبك، وهو ده الوحش الحقيقي.,"You may not be afraid of a monster who lives far in the desert, but you're still afraid you could ever get close to someone, afraid of what you're feeling. Well, that's the real monster.",573
+"كانت فكرة رائعة مني إني أجيب
+Maggie
+معايا.",0.875,Arabic 67–100%,"If Maggie
+ماكانتش معايا،
+I might
+فعلاً أجن المرة دي.",0.4,English 34–66%,كانت فكرة رائعة مني إني أجيب ماجي معايا.,"If Maggie weren't here, I might finally go insane this time.",596
+"عارف؟ عاطتني
+hope
+كده إني ممكن أكون
+reassigned
+قريب.",0.7777777778,Arabic 67–100%,"I'd been hoping
+إني يفرج عني
+somewhere else.",0.625,English 34–66%,عارف؟ عاطتني أمل كده إني ممكن يفرج عني قريب.,I'd been hoping I might be reassigned somewhere else.,598
+"أنا بقالي كتير بقدم
+requests
+علشان هم
+sent me
+هنا.",0.7,Arabic 67–100%,"I filed
+كتير تظلمات
+but nothing is getting through.",0.7777777778,English 67–100%,أنا بقالي كتير بقدم تظلم علشان هم بعتوني هنا.,"I filed plenty of requests, but nothing is getting through.",599
+"فاكر الـ
+barn
+اللي إنت حرقته؟ وأنا اتلسوعت بالـ
+cane
+بدالك.",0.8181818182,Arabic 67–100%,"Forgot
+إزاي أنا اتضربت جامد عنك لما إنت حرقت الـ الجرن؟",0.09090909091,English 0–33%,فاكر الجرن اللي أنت حرقته؟ وأنا اتلسوعت بالخرزانة بدالك,Forgotten how hard I was beaten in your place when you set fire to that bon?,654
+"علشان أنا كنت عارف إنك
+never
+كنت هتقدر تستحمل
+beating
+واحدة من عصاية أبوك.",0.8571428571,Arabic 67–100%,"Because I knew
+إنك عمرك ما هتقدر تستحمل خرزانة واحدة من أبوك.",0.25,English 0–33%,علشان أنت ماكنتش تقدر تستحمل خرزانة واحدة من عصاية أبوك,Because I knew you'd never be able to handle a beating from our father.,655
+"أطلع برة داري بدل ما
+I shoot the bullet
+في دماغك.",0.6363636364,Arabic 34–66%,"Get out of my house
+بدل ما أفرتك الـ
+bullet
+في دماغك.",0.5,English 34–66%,أطلع برة داري بدل ما افرتك المسدس ده في دماغك,"Get out of my house now, or I'll throw the bullet through your skull.",670
+"ده كمان الاتنين عندهم نفس الـ
+birthday.",0.8571428571,Arabic 67–100%,"And look at that,
+الاتنين عندهم نفس تاريخ الميلاد.",0.4444444444,English 34–66%,ده كمان الاتنين عندهم نفس تاريخ الميلاد,"And look at that, same birthday.",676
+"كانت مدبوحة وقاعدة تجري تصوت علشان
+help
+، بس
+nobody
+سمعها.",0.8181818182,Arabic 67–100%,"She was running
+للـ
+village
+مدبوحة وبتصوت علشان حد يسمعها بس
+nobody came.",0.4615384615,English 34–66%,كانت مدبوحة وقاعدة تجري بتصوت علشان حد يسمعها بس محدش سمعها,"She ran to the village, bleeding and calling for help,  but nobody came to her.",680
+"وأنا قاعد هنا باسمع في
+her voice
+طول الوقت بيقطع فيا.",0.8181818182,Arabic 67–100%,"I’m sitting here
+باسمع صوتها طول الوقت بيقطع فيا.",0.3333333333,English 34–66%,وأنا قاعد هنا باسمع في صوتها طول الوقت بيقطع فيا,I hear her all the time.,682
+"عايز افكركوا ان الـ
+project
+ده
+confidential
+وبيتم بشكل سري.",0.8,Arabic 67–100%,"I want to remind you
+إن الـ
+project
+ده بيتم
+secret.",0.6363636364,English 34–66%,عايز افكركوا ان التشريح ده بيتم بشكل سري,I want to remind you that this project is confidential,705
+"أنت عارف أنا لو كنت مكانها كنت ضربتك بحاجة و
+dragged
+البنت دي من شعرها.",0.9333333333,Arabic 67–100%,"If I were her,
+كنت ضربتك بحاجة ووجيبت البنت دي
+by her hair.",0.5384615385,English 34–66%,أنت عارف أنا لو كنت مكانها كنت ضربتك بحاجة وجيبت البنت دي من شعرها,"If I were her, I would've hit you with something and dragged that girl out by her hair.",720
+"لا، الحمد لله إنك مش
+in her place
+يا رئيفة.",0.7,Arabic 67–100%,"Fortunately,
+إنت مش مكانها يا رئيفة.",0.1666666667,English 0–33%,لا، الحمد الله إن أنت مكانك يا رئيفة,"Fortunately, you are not her.",721
+"هو لو الواحد ورطان في
+relationship
+ومش عارف يخلص منها ازاي، يعمل ايه؟",0.9230769231,Arabic 67–100%,"If someone is involved
+في علاقة ومش عارف يخلص منها ازاي, يعمل ايه؟",0.3076923077,English 0–33%,هو لو الواحد ورطان في علاقة ومش عارف يخلص منها إزاي، يعمل ايه؟,"If someone is involved in a relationship that he doesn't know how to get out of, what can he do?",731
+"دي لو يوم واحد ما عملتش
+shout
+، هقلق عليها.",0.9,Arabic 67–100%,"If a day passes
+ومازعتش،
+I'd be worried
+عليها.",0.7777777778,English 67–100%,دي لو مزعقتليش يوم واحد، اقلق عليها,"If a day passes without her yelling, I'd be worried about her",733
+"مش أنا شوفت الـ
+female ghost
+اللي كنتوا بتتكلموا عنها.",0.8,Arabic 67–100%,"I think
+أنا شوفت البنت العفريتة اللي كنتوا بتتكلموا عنها.",0.2,English 0–33%,مش أنا شوفت البنت العفريتة اللي كنتوا بتتكلموا عنها,I think I saw the female ghost you guys were talking about,744
+"أنا مش
+the little girl
+بتاعت زمان يا
+Mr. Refaat.",0.5,Arabic 34–66%,"I'm not
+العيلة الصغيرة
+anymore,
+يا أبيه.",0.4285714286,English 34–66%,أنا مش العيلة الصغيرة بتاعت زمان يا أبيه,"I'm not that little girl anymore, Mr. Refaat",746
+"تلحق لعنتي على كل اللي
+oppose
+مشيئتي.",0.8571428571,Arabic 67–100%,"Let my curse fall upon
+كل اللي يخالف مشيئتي.",0.5555555556,English 34–66%,لتحق لعنتي على كل من يخالف مشيئتي,Let my curse fall upon those who oppose my will,761
+"هرب من الجواز بـ
+traveling
+والحرب وسط جنوده.",0.875,Arabic 67–100%,"He avoided
+الجواز
+through
+السفر والحرب وسط جنوده.",0.375,English 34–66%,هرب من الجواز بالسفر والحرب وسط جنوده,"So, he avoided marriage through traveling and war.",785
+"لا يا فندم دي مش
+a kohl bottle.",0.625,Arabic 34–66%,"No,
+يا فندم
+this isn’t
+علبة كحل.",0.4285714286,English 34–66%,لا يا فندم دي مش علبة كحل,"No, it wasn't a kohl bottle.",787
+"انت كلمتني اجي معاك علشان
+you drop me
+عند الـ
+hotel
+؟",0.6666666667,Arabic 67–100%,"So you asked me
+اجي معاك علشان تنزلني عند الـ
+hotel
+؟",0.4166666667,English 34–66%,انت كلمتني اجيلك علشان تنزلني عند الهوتيل؟,So you asked me to come along so you can drop me at the hotel?,790
+"بحثي اللي بقاله سنين محدش كان مصدق فيه هيـ
+save
+الـ
+world.",0.8333333333,Arabic 67–100%,"The research
+اللي محدش صدق فيه
+for years
+هيـنقذ العالم.",0.4,English 34–66%,بحثي اللي بقاله سنين محدش مصدق فيه هينقذ العالم,The research no one believed for years will now save the world.,798
+"اسمع، لو ده الـ
+limping prince
+واللي في الـ
+ma‘bad
+دي حبيبته اللي أخوه اتجوزها، يبقى الـ
+spell
+اللي على علبة الـ
+kohl
+دي",0.7916666667,Arabic 67–100%,"Listen, if this is
+الأمير الأعرج
+and the woman is
+حبيبته اللي اتجوزت أخوه,
+then the
+التعويذة
+on the kohl bottle--",0.6666666667,English 67–100%,اسمع، لو ده الأمير الأعرج واللي في المعبد دي حبيبته اللي اخوه اتجوزها، يبقى التعويذة اللي علبة الكحل دي,"Listen, if this is the limping prince and the woman is his beloved who married his brother, then the spell on the kohl bottle--",802
+"الملكة كا شي را مدفونة هنا في الـ
+chamber
+في تابوت جرانيت أسود.",0.9230769231,Arabic 67–100%,"Queen Kashira is buried
+هنا في الـ
+burial
+قاعة في تابوت جرانيت أسود.",0.3846153846,English 34–66%,الملكة كا شي را مدفونة هنا في قاعة الدفن في  تابوت جرانيت أسود,Queen Kashira is buried in this chamber in a black granite coffin.,807
+"هو احنا فعلا
+saved
+العالم من
+mummy's curse
+يا رفعت؟",0.7,Arabic 67–100%,"Did we really
+انقذنا العالم من لعنة المومياء، يا رفعت?",0.3,English 0–33%,هو احنا فعلا انقذنا العالم من لعنة يا رفعت؟,"Did we really save the world from a mummy's curse, Refaat?",812
+"كإنها هتنقذه من مصير
+worse than
+الموت.",0.7142857143,Arabic 67–100%,"As if she could save him
+من مصير أسوء من الموت.",0.5454545455,English 34–66%,كإنها هتنقذه من مصير  أسوء من الموت,As if she could save him from,816
+"عايز افكركوا ان الـ
+autopsy
+ده هيتم
+in absolute secrecy.",0.6,Arabic 34–66%,"The autopsy
+هيتم بشكل سري وكل حاجة
+confidential.",0.375,English 34–66%,عايز افكركوا ان التشريح ده بيتم بشكل سري,The autopsy will be performed in absolute secrecy.,705
+"ثانية واحدة يا
+doctor
+، أنا جاي مع حضرتك.",0.8888888889,Arabic 67–100%,"Hold on
+، أنا هاجي معاك.",0.3333333333,English 34–66%,ثانية واحدة يا دكتور، أنا جاي مع حضرتك.,"Hold on, I'll come with you.",829
+"أنا مش محتاج أي حاجة
+except Ola
+والـ
+kids
+بس.",0.7,Arabic 67–100%,"All I need right now
+هو علا والأولاد بس.",0.5555555556,English 34–66%,أنا مش محتاج أي حاجة إلا علا والأولاد بس.,"All I need right now is Ola, Ola, and the kids.",838
+"أنا فاهمة طبعاً إن هي أكيد
+feeling
+زعلانة وإن الـ
+attention
+راح منها، بس مش قصدي أضايقها أو
+anything.",0.8421052632,Arabic 67–100%,"I understand
+هي
+probably
+زعلانة وحاسة إن الـ اهتمام راح منها, بس
+I just wanted you to know
+إن ده آخر حاجة كنت عايزاها تحصل.",0.36,English 34–66%,أنا فاهمة طبعاً إن هي أكيد زعلانة إن الاهتمام راح منها، بس مش قصدي أضايقها أو....,"I understand she's probably feeling angry and left out, but I just wanted to ensure you know that's the last thing I wanted to happen.",842
+"بس هي ادايقت لما شافتنا مع بعض
+in the camp.",0.7,Arabic 67–100%,"She was very upset
+لما شافتنا مع بعض في الـ
+camp.",0.4545454545,English 34–66%,بس هي ادايقت، لما شافتنا يعني مع بعض في الكامب.,But she was very upset when she saw the two of us ... when we were together at the camp.,843
+"مين يلاقي الأصل ده
+and
+يسيبه يا
+Soheir?",0.75,Arabic 67–100%,"Who
+يلاقي أصل زي ده
+and
+يسيبه يا سهير?",0.2222222222,English 0–33%,مين يلاقي الأصل ده ويسيبه يا سهير؟,"And who wouldn't just adore a mother-in-law like you, Soheir?",862
+"إنتوا عارفين إنتوا
+how much mean to me.",0.375,Arabic 34–66%,"You both know
+إنتوا عزاز عندي قد إيه.",0.375,English 34–66%,إنتوا عارفين إنتوا عزاز عندي قد إيه.,You both know how much you mean to me.,864
+"إلا عارفين يا
+honey
+، وإنتي كمان
+of course.",0.6666666667,Arabic 67–100%,"Of course
+إحنا عارفين يا حبيبتي، وإنتي كمان طبعاً.",0.2222222222,English 0–33%,إلا عارفين يا حبيبتي، وإنتي كمان طبعاً.,"Of course we do, honey. We know. And you know how much we care.",865
+"هو يا ماما
+Hisham
+مبقاش بيتي خلاص.",0.8571428571,Arabic 67–100%,"Hisham
+مش بيتي
+anymore
+يا
+Mom.",0.5,English 34–66%,لا، هو هشام مبقاش بيتي يا ماما.,"Hisham isn't my family anymore, Mom.",879
+"والست والدته دي اللي إنتي
+best friends
+معاها دلوقتي، واللي بتضحك في وشي دي، أول وحدة باعتني لما قلبي كان
+breaking
+، لما قلب بنتك كان
+breaking.",0.8518518519,Arabic 67–100%,"And his mother,
+اللي إنتي
+best friends
+معاها دلوقتي، اللي كانت بتضحك في وشي،
+she was the first one to betray me
+لما قلبي كان بيتكسر، لما قلب بنتك كان بيتكسر.",0.4193548387,English 34–66%,والست والدته دي اللي إنتي مأنتمة معاها دلوقتي واللي بتضحك في وشي دي أول وحدة باعتني لما قلبي كان بيتكسر، لما قلب بنتك كان بيتكسر.,"And his mother, your best friend, all of a sudden, treated me like I was nothing while my heart was breaking. While your daughter's heart was breaking.",881
+"ده لو
+the earth
+ماشلتكش، هنشيلك جوا
+our eyes.",0.5555555556,Arabic 34–66%,"You don't need to ask.
+الباب دايمًا مفتوح وانت جوا عنينا.",0.4545454545,English 34–66%,ده لو مشلتكش الأرض نشيلك جوا عنينا.,You don't need to ask. The door is always open.,889
+"أه بس لو
+fix
+ناهم، لازم نـ
+repaint
+كله بقى.",0.8,Arabic 67–100%,"But if we
+عملناهم،
+we'll have to
+نبيّض كله بقى.",0.6,English 34–66%,أه بس لو عملناهم لازم نبيّض كله بقى.,"But if we fix them, we'll have to repaint the whole place.",907
+"لا ما هو واضح الـ
+studying hard
+مقطعة بعضها.",0.7777777778,Arabic 67–100%,"Yeah, I can tell
+، واضح المذاكرة مقطعة بعضها.",0.4444444444,English 34–66%,لا ما هو واضح المذاكرة مقطعة بعضها.,"Yeah, I can tell. Clearly studying hard.",910
+"إنتي جاية تعملي كدا في
+the most time
+أنا محتاجاكي فيه؟",0.7272727273,Arabic 67–100%,"Why are you acting
+كدا و أنا بمر بوقت أنا بجد محتاجك فيه؟",0.3076923077,English 0–33%,إنتي جاية تعملي كدا في أكتر وقت أنا محتاجاكي فيه؟,Why are you being like this when my dad is sick and I need you the most?,912
+"بس لما الـ
+topic
+دخل في الجد، بقى إيه؟ ركنتنا على جنب.",0.9166666667,Arabic 67–100%,"But when
+الموضوع
+got real, you
+ركنتنا
+on the side.",0.8,English 67–100%,بس لما الموضوع دخل في الجد بقى إيه؟ ركنتنا على جنب.,"But when things got real, you pushed us aside.",948
+"أنا بس كنت فكراك
+loved me
+علشاني أنا.",0.75,Arabic 67–100%,"I just thought
+إنك حبتني
+for who I am.",0.7777777778,English 67–100%,أنا بس كنت فكراك حبتني علشاني أنا.,I just thought you loved me for who I am.,949
+"بس الحمدلله إن إنتو
+get to
+تشوفوا هشام كتير.",0.7777777778,Arabic 67–100%,"At least
+إنتو بتشوفوا هشام
+a lot
+الحمدلله.",0.5,English 34–66%,بس الحمدلله إن إنتو بتشوفوا هشام كتير.,"I know, but at least you get to see Hisham a lot.",952
+"قد إيه كنت موفق في اختيار الـ
+dark blue suit
+النهاردة.",0.7272727273,Arabic 67–100%,"I know now
+ليه كان عندي
+hunch
+إني ألبس البدلة الكحلي النهاردة.",0.3333333333,English 34–66%,قد إيه كنت موفق في اختيار البدلة الكحلي النهاردة,I know now why I had a hunch to wear my dark blue suit today.,1018
+"والله العظيم
+I'll come and
+اقرصك
+from
+فخادك.",0.5,Arabic 34–66%,"You just got yourself a
+اقرصة من الفخاد والله العظيم.",0.5,English 34–66%,والله العظيم لا اجي اقرصك من فخادك,"You just got yourself a whipping, I swear!",1023
+"أنا اللي جاي من
+Mansoura
+، جيت قبله.",0.875,Arabic 67–100%,"I beat him here
+حتى وأنا جاي من الـ
+Mansoura.",0.5,English 34–66%,أنا اللي جاي من المنصورة جيت قبله,I beat him here even though I came all the way from Mansoura.,1025
+"بسم الله، ما شاء الله،
+she's
+كاملة الأوصاف والله.",0.8888888889,Arabic 67–100%,"Wow!
+هي كاملة الأوصاف، بسم الله ما شاء الله.",0.1111111111,English 0–33%,بسم الله، ما شاء الله، كاملة الأوصاف,Wow! She's perfect! God bless!,1029
+"ده أنا عندي ليه كمية صور، كان صغير كده، محتاج أوريك الـ
+pictures.",0.9230769231,Arabic 67–100%,"I have some
+صور
+to show you of him
+لما كان صغير.",0.6666666667,English 67–100%,ده أنا عندي ليه كمية صور، كان صغير كده.,I have some pictures to show you of him as a kid.,1041
+"يا رئيفة، رفعت
+never
+مسك حد.",0.8333333333,Arabic 67–100%,"Raeefa, Refaat
+عمره ما
+caught anyone.",0.6666666667,English 67–100%,يا رئيفة، رفعت عمره ما مسك حد,"Raeefa, Refaat never caught anyone.",1044
+"أنا
+guest of God
+و
+guest of God
+لا يضام.",0.4,Arabic 34–66%,"I'm a
+ضيف الله
+and a
+ضيف الله لا يضام.",0.4,English 34–66%,أنا ضيف الله وضيف الله لا يضام,I'm a guest of God. A guest of God is not to be treated unjustly.,1047
+"كل ما تدي له على قفاه أكتر,
+he falls for you more.",0.5833333333,Arabic 34–66%,"The more you
+تدي له على قفاه,
+the more
+هيقع في غرامك.",0.4166666667,English 34–66%,كل ما تدي له على قفاه اكتر يقع في غرامك,"The more you slap that behind, the more he'll fall for you.",1052
+"شيراز، هو أنت بتستخبي في
+easy spots
+عشان أعرف
+catch you
+؟",0.6666666667,Arabic 67–100%,"Shiraz, do you hide
+في حتت سهلة
+so I can
+أمسكك؟",0.6363636364,English 34–66%,شيراز، هو أنت بتستخبي في حتت سهلة عشان أعرف امسكك؟,"Shiraz, do you pick easy spots so I can catch you?",1057
+"لو رضا سأل هنقول زي كل مرة إن احنا بنلعب
+near
+الترعة.",0.9166666667,Arabic 67–100%,"If Reda asks,
+زي كل مرة
+just say
+احنا كنا
+playing near
+الـ ترعة.",0.5,English 34–66%,لو رضا سأل هنقول زي كل مرة إن احنا بنلعب عند الترعة,"If Reda asks, as usual, just say we were playing near the canal.",1061
+"أنت عارف كام واحد سكن في الـ
+estate
+دي بعد ما اتحرقت؟",0.9166666667,Arabic 67–100%,"Do you know
+كام عيلة
+lived in
+الدار دي
+after it burned down?",0.6923076923,English 67–100%,أنت عارف كام واحد سكن في الدار دي بعد ما اتحرقت؟,Do you know how many families lived in that estate after it burned down?,1071
+"والله ما هنقرب ناحية بيت الخضراوي
+again.",0.8571428571,Arabic 67–100%,"We swear
+مش هنقرب ناحية بيت الخضراوي تاني.",0.25,English 0–33%,والله ما هنقرب ناحية بيت الخضراوي تاني,We swear not to go near the Al Khadrawy house again.,1073
+"كانت فكرة رائعة مني إني أجيب
+Maggie
+معايا.",0.875,Arabic 67–100%,"It was a great idea
+إني أجيب ماجي معايا.",0.5555555556,English 34–66%,كانت فكرة رائعة مني إني أجيب ماجي معايا.,It was a great idea to ask Maggie to accompany me.,596
+"الاتنين كمان عندهم نفس الـ
+birth date.",0.7142857143,Arabic 67–100%,"They both
+عندهم نفس تاريخ الميلاد.",0.3333333333,English 34–66%,ده كمان الاتنين عندهم نفس تاريخ الميلاد,They both have the same birth date.,676
+"كانت مدبوحة وقاعدة تجري وتـ
+scream
+علشان حد يسمعها، بس
+no one
+سمعها.",0.7692307692,Arabic 67–100%,"She was running
+ومدبوحة وبتصوت علشان حد يسمعها,
+but
+محدش سمعها.",0.3636363636,English 34–66%,كانت مدبوحة وقاعدة تجري بتصوت علشان حد يسمعها بس محدش سمعها,"She was running away, bleeding, screaming for help. No one heard her.",680
+"طب انا، لو سمحت
+please.
+ايه دا؟",0.8571428571,Arabic 67–100%,"Please
+، طب انا؟ ايه دا؟",0.1666666667,English 0–33%,طب انا، لو سمحت انا. ايه دا؟,"Please, what about me?",1104
+"يعني متهيألي شهور الـ
+waiting period
+خلصت خلاص، ملكيش أي
+excuse.",0.7272727273,Arabic 67–100%,"I mean,
+شهور العدة
+are over
+خلاص،
+so
+ملكيش أي حجة.",0.4545454545,English 34–66%,يعني متهيألي شهور العدة خلصت خلاص ملكيش اي حجة.,"I mean, your waiting period is over, so that's out of the way.",63
+"الحمد الله إن ماما مش
+here
+ماسمعتكيش.",0.8571428571,Arabic 67–100%,"Thank god
+ماما
+didn’t hear you.",0.8333333333,English 67–100%,الحمد الله ان ماما مش هنا مسمعتكيش,Thank god my mom didn't hear you.,67
+"هي لسة متعرفش إن إحنا بنستخدم الـ
+picture
+بتاعتها.",0.8888888889,Arabic 67–100%,"She still
+متعرفش
+that we were
+بنستعمل الصورة بتاعتها.",0.5555555556,English 34–66%,هي لسة متعرفش ان احنا بنستعمل الصورة,She still didn't know that we were using her picture.,1106
+"يا عيني عليكي يا علا،
+she's probably
+قاعدة مستنياكي في البيت معلقالك الـ
+rope
+وبالبدلة الحمرة لحد ما انتي تيجي.",0.85,Arabic 67–100%,"I bet
+هي دلوقتي في البيت معلقالك الحبل وبالـ
+red dress
+ومستنياكي عشان تيجي.",0.2857142857,English 0–33%,يا عيني عليكي يا علا زمانها قاعدة مستنياكي في البيت معلقالك الحبل وبالبدلة الحمرة لحد ما انتي تيجي.,"I bet she's home right now with a rope in her hand, ready to hang you.",1108
+"انتو
+obviously
+مظبطينها مع بعض ومش قايلين.",0.8571428571,Arabic 67–100%,"You guys
+أكيد مظبطينها مع بعض ومش
+even
+قايلين.",0.3333333333,English 34–66%,طبعا ما انتو مظبطينها مع بعض ومش قايلين.,You knew about this.,76
+"انا ما كنتش عارف أي حاجة
+honestly
+على فكرة.",0.8888888889,Arabic 67–100%,"I had no idea
+على فكرة.",0.6666666667,English 67–100%,انا ما كنتش عارف حاجة على فكرة.,I had no idea.,1113
+"كان لازم اتأكد من الـ
+relationship
+الأول عشان أقولك.",0.8888888889,Arabic 67–100%,"I had to make sure
+الـ علاقة تستاهل قبل ما أقولك.",0.4545454545,English 34–66%,بس كان لازم اتأكد من العلاقة الاول عشان اقولك.,I had to make sure it was worth telling you.,80
+"حضرتِك عرفتي
+from where
+إن أنا مش متجوز؟",0.75,Arabic 67–100%,"How did
+حضرتك
+know
+إني مش متجوز؟",0.4285714286,English 34–66%,وحضرتك عرفتي منين ان انا مش متجوز؟,How do you know I'm not married?,93
+"اهو ده اللي ناقص
+you put my picture
+كمان على علبة
+jelly cola.",0.5384615385,Arabic 34–66%,"Why not
+تحطي صورتي كمان على
+a jelly cola can?",0.6,English 34–66%,اهو ده اللي ناقص تبقي تحطي صورتي كمان على علبة جيلي كولا.,Why not stick my picture on a jelly cola can?,1123
+"ايوة بس انا مش هروح
+alone
+انا بقولك اهو.",0.8888888889,Arabic 67–100%,"Yep!
+بس انا مش
+going
+لوحدي انا بقولك اهو.",0.2222222222,English 0–33%,ايوة بس انا مش هروح لوحدي انا بقولك اهو.,Yep! But I'm not going alone.,120
+"اكتبي إنك
+divorced
+وتعول ومبتفكريش في إجابة الـ
+question
+ده لمدة
+ten
+سنين ودلوقتي إن الأوان إنك تستمتعي بكل
+moment
+في حياتك.",0.8181818182,Arabic 67–100%,"Write
+إنك مطلقة وتعول ومافتكرتيش السؤال ده
+for ten
+سنين ودلوقتي
+it's time
+إنك تستمتعي بكل لحظة في حياتك.",0.2631578947,English 0–33%,اكتبي انك مطلقة وتعول ومبتفكريش في اجابة السؤال ده لمدة عشر سنين ودلوقتي ان الاوان انك تستمتعي بكل لحظة في حياتك.,"Write that you're divorced with kids, and you haven't thought about this question for ten years, and it's time that you enjoy every moment of your life.",1135
+"يعني انت مثلاً هدفك ايه من الـ
+meeting
+ده؟",0.8888888889,Arabic 67–100%,"What's the purpose
+من الـ
+meeting
+ده
+for you?",0.6666666667,English 67–100%,يعني انت مثلا هدفك ايه من التعارف ده؟,What's the purpose of this meeting for you?,132
+"على فكرة انتي محتاجة تاخدي بالك من
+yourself
+الـ
+period
+دي شوية.",0.8333333333,Arabic 67–100%,"By the way,
+انتي محتاجة
+to be careful
+الفترة دي شوية.",0.5454545455,English 34–66%,على فكرة انتي محتاجة تاخدي بالك من نفسك الفترة الجاية شوية.,"By the way, you need to be careful these days.",134
+"انا اصلا متجوز و
+against
+فكرة تعدد الزوجات.",0.875,Arabic 67–100%,"I'm married
+اصلا، و
+I'm
+ضد
+polygamy.",0.5714285714,English 34–66%,انا اصلا متجوز وضد فكرة تعدد الزوجات.,"I'm married anyway, and I'm against polygamy.",139
+"إنتي تحددي الـ
+time
+اللي انتي عايزاه وانا
+yours.",0.7777777778,Arabic 67–100%,"You pick
+الـ وقت اللي انتي عايزاه وانا بتاعتك.",0.2222222222,English 0–33%,تحددي الوقت الي انتي عايزاه وانا بتاعتك.,"You pick the time, and I'm yours.",144
+"الوضع صعب عليهم يعني إنهم
+accept it
+،
+especially
+نادية.",0.7,Arabic 67–100%,"It’ll be hard for
+هم
+to accept
+،
+especially
+نادية.",0.7,English 67–100%,الوضع صعب عليهم يعني انهم يتقبلوه خاصة نادية.,"It'll be hard for them to accept, especially Nadia.",149
+"يعني انت من الرجالة اللي هما مش عايزين الـ
+woman
+تشتغل وعايزينها تقعد في الـ
+kitchen
+في البيت.",0.8888888889,Arabic 67–100%,"You're one of those guys
+اللي مش عايزين الست تشتغل ويفضلوها في المطبخ في البيت.",0.3333333333,English 34–66%,يعني انت من الرجالة اللي هما مش عايزين الست تشتغل وعايزينها تقعد في البيت في المطبخ.,You're one of those guys against a working woman who thinks we should stay home and work in the kitchen.,174
+"وبعدين انا مقولتش
+agree
+انا قولت
+I'll think about it.",0.5,Arabic 34–66%,"I also
+مقولتش موافقة، انا قولت هفكر.",0.2857142857,English 0–33%,وبعدين انا مقولتش موافقة انا قولت هفكر.,I also said I'll think about it.,184
+"حاسس براحة كده
+I’ve never felt
+مع حد
+before.",0.5555555556,Arabic 34–66%,"I feel comfortable
+كده ماحستهاش مع حد أبداً.",0.375,English 34–66%,حاسس براحة كدا محستهاش مع حد قبل كدا.,I feel comfortable in a way I've never felt with anyone.,192
+"حد زيي يكون بيحب الـ
+ice cream
+في الشتا.",0.7777777778,Arabic 67–100%,"Who likes
+الايس كريم
+in the
+الشتا.",0.5714285714,English 34–66%,حد زيي يكون بيحب الايس كريم في الشتا.,Who likes ice cream in the winter.,194
+"معايا
+Ola Abdel Sabour
+ومامتها
+Soheir
+اللي هي برضو الـ
+primary model
+للـ
+brand.",0.5,Arabic 34–66%,"I'm with
+علا عبد الصبور
+and
+مامتها سهير,
+the main
+موديل للبراند.",0.4166666667,English 34–66%,معايا علا عبد الصبور ومامتها سهير الي هي بردو الموديل الرئيسي للبراند.,"I'm with Ola Abdel Sabour and her mother, Soheir, the brand's primary model.",211
+"مع إن ممكن يبقى في راجل كبير وماشي مع واحدة
+half his age
+ومايقولوش عليه
+acting young
+؟",0.7222222222,Arabic 67–100%,"Knowing that an older man
+ممكن يبقى مع واحدة في نص سنه ومحدش يقول عليه متصابي.",0.3125,English 0–33%,مع ان ممكن يبقى في راجل كبير وماشي مع واحدة في نص سنه وميقولوش عليه متصابي؟,Knowing that an older man might be dating a girl half his age and he's not labeled as acting young.,1161
+"انتي قمر من غير أي حاجة يا
+Omnia
+، بجد يعني.",0.9090909091,Arabic 67–100%,"You're so beautiful
+من غير أي حاجة يا
+Omnia, seriously.",0.5,English 34–66%,لا انتي قمر من غير حاجة يا امنية. بجد يعني.,"Well, you're beautiful by nature, Omnia.",1163
+"عايزك تبيعي الـ
+ring
+وتبعتيهوله. تبعتيله الـ
+cash
+كدا
+clean
+على طبق من دهب.",0.7857142857,Arabic 67–100%,"He wanted you to
+تبيعي الخاتم وتقومي تبعتي له الفلوس
+clean
+كدا عفيفة
+on a silver platter.",0.5294117647,English 34–66%,عايزك تبيعي الخاتم وتبعتيهوله. تبعتيله الفلوس كدا نضيفة عفيفة على طبق من دهب,He wanted you to sell the ring for him and hand him clean cash on a silver platter.,238
+"هو مين اللي لعب في الـ
+genes
+بتاع الـ
+new generation
+؟",0.75,Arabic 67–100%,"Who's messing with
+الجينات بتاعة الجيل الجديد؟",0.4285714286,English 34–66%,هو مين اللي لعب في جينات الجيل الجديد؟,Who's messing with the genes of the younger generation?,1171
+"أهو على الأقل تحسي بإحساسها يا برُوتة، تتبسّطي،
+stop whining
+، إيه ده؟",0.8461538462,Arabic 67–100%,"Stop being
+يا برُوتة
+lazy,
+إحساسها حلو، جربي تبسطي
+for once.",0.4545454545,English 34–66%,أهو على الاقل تحسي بإحساسها يا بروتة تتبسطي، إيه ده؟,Stop being a lazy whiner. Do it just for once.,1175
+"أرض الأحلام ده
+place
+كله أطفال، محدش
+ever
+بيكبر فيه.",0.8,Arabic 67–100%,"Neverland is
+مكان جميل للأطفال، و محدش
+ever
+بيكبر
+there.",0.4,English 34–66%,أرض الأحلام ده مكان كله أطفال، محدش بيكبر فيه.,"Neverland is a beautiful place for children, where no one ever grows up.",1187
+"أنا بقى عايزة أبقى
+lifting them up
+، يبقوا
+lifted
+كدا، و
+tight
+كدا.",0.6428571429,Arabic 34–66%,"I want to
+أبقى رافعة، يبقوا مرفوعين كدا، وشادين كدا.",0.3,English 0–33%,أنا بقى عايزة أبقى رافعة، يبقوا مرفوعين كدا، شادين كدا.,"I want to lift them up and make them look nice, tight, and awake like this.",1210
+"بس الكلام ده كان زمان شوية يا علا،
+right
+؟",0.9,Arabic 67–100%,"But come on
+، يا علا، مش شايفة إن الكلام ده بقى متأخر شوية؟",0.2142857143,English 0–33%,بس الكلام ده كان زمان شوية يا علا، صح؟,"But, come on. I mean, isn't it a bit late for that?",1213
+"وبعدين لو حابة تقولي حاجة
+new
+يعني ممكن تقولي ""جامد""!",0.9,Arabic 67–100%,"I mean, but
+لو عايزة تستخدم
+slang, you can say ""
+جامد""!",0.5833333333,English 34–66%,وبعدين لو حابة تقولي حاجة جديدة يعني ممكن تقولي جامد!,"I mean, but if you want to use slang, you can say, ""That's lit.""",1221
+"أمك ولا هشام لو عرفوا موضوع الـ
+boy
+ده، الموضوع مش هيعدي على خير.",0.9285714286,Arabic 67–100%,"If Hisham
+أو العيال أو أمك
+find out
+عن موضوع الواد ده,
+I'll be the idiot
+اللي يشيل الليلة.",0.4210526316,English 34–66%,أمك ولا هشام لو عرفوا موضوع الواد ده الموضوع مش هيعدي على خير.,"If Hisham, your kids, or your mom find out about your boy toy, I'll be the idiot who has to pick up your pieces.",1235
+"ودلوقتي لازم أقول
+I'm
+مع الـ
+guy
+ده.",0.75,Arabic 67–100%,"And now,
+أنا بقيت مع الراجل ده.",0.2857142857,English 0–33%,ودلوقتي لازم أقول بقيت مع الراجل ده,"And now, I'm with this cute guy here.",1255
+"لسه مصر إن
+Hisham
+ده مبيفهمش
+any
+حاجة.",0.75,Arabic 67–100%,"I still think
+إن هشام ده مبيفهمش أي حاجة.",0.3333333333,English 34–66%,ولسه مصر إن هشام ده مبيفهمش أي حاجة,And I still think that Hisham is crazy to leave you.,1258
+"أه هي لما بتبقى
+exhausted
+بتكبر في السن؟",0.875,Arabic 67–100%,"Oh, does she
+بتكبر في السن لما تكون مرهقة؟",0.3333333333,English 34–66%,أه هي لما بترهق بتكبر في السن؟,"Oh, does she get older when she's exhausted?",1263
+"هشام، ممكن لو سمحت إنت اللي توصل العيال بعد الـ
+rehearsal
+؟ لأني عندي
+outing
+عشان
+it's my birthday.",0.7368421053,Arabic 67–100%,"Hisham, can you
+توصل العيال بعد البروفة؟ أنا
+outside
+النهاردة عشان عيد ميلادي.",0.3076923077,English 0–33%,هشام معلش هو ينفع إنت اللي توصل العيال بعد البروفة عشان أنا عندي خروجة عشان عيد ميلادي,"Hisham, can you take the kids and drive them home after the rehearsal? I'm going out for my birthday tonight.",1270
+"هي مش غلطة الـ
+kids
+ولا مدام
+Ola.",0.75,Arabic 67–100%,"It's not
+غلطة الأولاد ولا مدام علا.",0.2857142857,English 0–33%,هي مش غلطة الأولاد ولا مدام علا,It's not the kid's fault or Ola's.,1288
+"يمكن عشان الـ
+mother
+حاجة
+sacred
+أوي بالنسبة لنا؟",0.7777777778,Arabic 67–100%,"Maybe 'cause
+إحنا بنشوف الـ
+mothers
+أكتر حاجة مقدسة؟",0.3333333333,English 34–66%,يمكن عشان الأم حاجة مقدسة أوي بالنسبة لنا؟,Maybe 'cause we think of mothers as more sacred?,1295
+"ما تبقاش عيل يا
+Adam
+، إنت مش
+childish
+خالص.",0.8,Arabic 67–100%,"Don’t be
+عيل,
+Adam,
+إنت مش
+getting it mixed up!",0.7,English 67–100%,لا متبقاش عيل يا آدم إنت مش عيل.,"Don't be childish, Afam. Don't get it mixed up!",1298
+"إنتي بتشقي جدا و محتاجة شوية
+pampering
+لنفسك.",0.875,Arabic 67–100%,"You work very hard
+، ولازم تتدلعي شوية.",0.5,English 34–66%,إنتي بتشقي بردو محتاجة كدا تتدلعي شوية.,"You work very hard, and you need to pamper yourself a little.",1315
+"وشك ناشف شوية، وتحت عنيكي حساه
+blue
+، صح يا لولو؟",0.9090909091,Arabic 67–100%,"Your skin looks
+ناشف,
+and
+تحت عنيكي حساه مزرق,
+right
+يا لولو?",0.4166666667,English 34–66%,وشك ناشف شوية، وتحت عنيكي حساه مزرق، صح يا لولو؟,"Your skin looks dry, and you have blue circles under your eyes.",1320
+"أستاذ هشام، بابا الأولاد وجوز حضرتك
+signed
+ووافق.",0.875,Arabic 67–100%,"Hisham Amer, the kids' father,
+وجوزك
+signed
+ووافق.",0.75,English 67–100%,أستاذ هشام، بابا الأولاد وجوز حضرتك مضى ووافق.,"Hisham Amer, the kids' father, and your husband signed and agreed.",1336
+"اللي معترض على إن الدكتورة علا تفضل موجودة يعمل
+raise his hand.",0.75,Arabic 67–100%,"If you have
+أي
+objection
+على إن الدكتورة علا تفضل موجودة,
+just
+يرفع إيده.",0.3571428571,English 34–66%,اللي معترض على إن الدكتورة علا تفضل موجودة يرفع إيده.,"If you have any objection about this woman staying, raise your hand.",1340
+"حد من الأولاد تاني كاتب
+I wish
+بابا يرجع بدري من الشغل قبل ما أنام.",0.8666666667,Arabic 67–100%,"Another kid wrote
+نفسي بابا يرجع بدري من الشغل
+before bedtime.",0.4545454545,English 34–66%,.حد من الأولاد تاني كاتب نفسي بابا يرجع بدري من الشغل قبل ما أنام,"Another kid wrote, "" I wish my dad could return from work before bedtime.",1366
+"طب وبالنسبة لـ
+your son
+اللي على الأرض؟",0.75,Arabic 67–100%,"Are you just gonna
+تسيب ابنك على الأرض كده؟",0.4444444444,English 34–66%,طب وبالنسبة لابن حضرتك اللي على الأرض؟,Are you just gonna leave your son on the ground like that?,1377
+"أنا حاسس إنه متأثر شوية، يمكن أكتر من
+Nadia
+؟",0.9,Arabic 67–100%,"I think
+هو كان متأثر بـ اللي حصل أكتر من
+Nadia.",0.2727272727,English 0–33%,أنا حاسس إنه متأثر شوية، يمكن أكتر من نادية؟,I think he was affected by what happened more than Nadia.,1395
+"وحشتيني قولت
+I'll
+أعزم نفسي عندك على كوباية شاي.",0.8888888889,Arabic 67–100%,"I missed you
+وقلت
+I’d come over
+عندك
+for tea
+وندردش شوية.",0.6666666667,English 67–100%,وحشتيني قولت أعزم نفسي عندك على كوباية شاي.,I missed you and thought I'd come over for tea and a little chat.,1398
+"لا لا، أنا مش مصدقة
+I made it here
+، الـ
+camp for men only
+، أنا مش مصدقة.",0.5789473684,Arabic 34–66%,"Seriously,
+أنا مش مصدقة
+I
+دخلت هنا، الـ
+camp
+للرجالة بس، أنا مش مصدقة.",0.2142857143,English 0–33%,لا لا، أنا مش مصدقة أنا إزاي أصلًا دخلت هنا، أنا مش مصدقة.,"Seriously, though. I can't believe I made it here, the camp for men only. I can't believe it.",1411
+"أنا آسفة إن أنا بقول
+this
+، بس يعني...",0.8888888889,Arabic 67–100%,"Well,
+أنا آسفة
+to be saying this,
+بس اللي أقصده...",0.5,English 34–66%,لا يعني أنا آسفة إن أنا بقول كدا، بس يعني...,"Well, I'm sorry to be saying this, but what I mean is ...",1414
+"أنا آسفة والله إني
+I said that. Really.",0.5,Arabic 34–66%,"I'm really
+آسفة إني قلت كدا. والله.",0.2857142857,English 0–33%,أنا آسفة والله إن أنا بقولك كدا.,I'm really sorry for saying that part. Really.,1420
+"موضوع الـ
+letter
+اللي لازم نكتبه ونقراه لعيالنا
+aloud
+ده موترني، وأنا مش شاطر في موضوع الـ
+emotions
+ده.",0.8421052632,Arabic 67–100%,"We're supposed to
+نكتب الجواب ونقراه لعيالنا بصوت عالي، وده
+really stressing me out
+عشان أنا مش شاطر في موضوع المشاعر ده.",0.3181818182,English 0–33%,موضوع الجواب اللي لازم نكتبه ونقراه لعيالنا يصوت عالي ده موترني. وأنا مش شاطر في موضوع المشاعر ده.,We're supposed to write that letter aloud to our kids. It's stressing me out because I'm not really good with emotions.,1421
+"عشان خاطري
+reply
+عليها لما تكلمك يا سهير.",0.875,Arabic 67–100%,"Please
+ردّي عليها لما
+she calls you
+يا سهير.",0.4444444444,English 34–66%,عشان خاطري ردي عليها لما تكلمك يا سهير.,"Please answer the phone when she calls you, Soheir.",1432
+"عارف إنك ساعات بتتمني لو
+I was the one
+اللي مت مكان ماما.",0.6923076923,Arabic 67–100%,"I know
+إنك ساعات
+wish
+لو كنت أنا اللي
+died instead of
+ماما.",0.4615384615,English 34–66%,وعارف إنك ساعات بتتمني لو كنت أنا اللي مت مكان ماما.,And I know you sometimes wish I had died instead of your mom.,1461
+"إنت اكتر واحد بتعلمني
+how to be at peace
+مع نفسي يا سليم.",0.6153846154,Arabic 34–66%,"No one can teach me
+أتصالح مع نفسي زيك يا سليم.",0.4545454545,English 34–66%,إنت اكتر واحد بتعلمني أتصالح مع نفسي يا سليم.,"No one can teach me to be at peace with myself like you do, Salim.",1474
+"إنتي بتشقي و محتاجة شوية
+pampering
+لنفسك.",0.8571428571,Arabic 67–100%,"You work hard
+و لازم تتدلعي شوية.",0.4285714286,English 34–66%,إنتي بتشقي بردو محتاجة كدا تتدلعي شوية.,"You work hard, and you need some pampering.",1315
+"وشك ناشف شوية، وتحت عنيكي حساه
+bluish circles
+، صح يا لولو؟",0.8333333333,Arabic 67–100%,"Your skin is
+ناشف شوية، وتحت عنيكي مزرق، صح يا لولو?",0.2727272727,English 0–33%,وشك ناشف شوية، وتحت عنيكي حساه مزرق، صح يا لولو؟,"Your skin is dry, and you have bluish circles under your eyes.",1320
+"هو إنت تعيا ومتروحش وأنا اللي أكون
+the one
+اللي أكسر قلبهم؟",0.8333333333,Arabic 67–100%,"I don't want to be the
+واحد اللي
+break
+قلبهم.",0.7,English 67–100%,.هو إنت تعيا ومتروحش وأنا اللي أكسر قلبهم؟,I don't want to be the one breaking their hearts.,1480
+"أستاذ هشام، بابا الأولاد وجوز حضرتك
+signed
+ووافق.",0.875,Arabic 67–100%,"Mr. Hisham,
+بابا الأولاد وجوز حضرتك
+signed and
+وافق.",0.4444444444,English 34–66%,أستاذ هشام، بابا الأولاد وجوز حضرتك مضى ووافق.,"Mr. Hisham, the kids' father, and your husband signed and agreed.",1336
+"اللي معترض على إن الدكتورة علا تفضل موجودة يعمل
+show of hands.",0.75,Arabic 67–100%,"By the show of hands
+، مين مش عايز الدكتورة علا تفضل هنا؟",0.3846153846,English 34–66%,اللي معترض على إن الدكتورة علا تفضل موجودة يرفع إيده.,"By the show of hands, who doesn't want Dr. Ola here?",1340
+"حد من الأولاد تاني كاتب نفسي بابا يرجع بدري من الـ
+work
+قبل ما
+I sleep.",0.8125,Arabic 67–100%,"Another kid wrote
+نفسي بابا يرجع بدري
+from
+الشغل
+before I go to bed.",0.6428571429,English 34–66%,.حد من الأولاد تاني كاتب نفسي بابا يرجع بدري من الشغل قبل ما أنام,Another kid wrote I wish my dad would get home before I go to bed.,1366
+"طب وبالنسبة لابن حضرتك اللي على الـ
+ground
+؟",0.8888888889,Arabic 67–100%,"Are you going to
+تسيب ابنك على الأرض؟",0.5,English 34–66%,طب وبالنسبة لابن حضرتك اللي على الأرض؟,Are you going to leave your son on the ground?,1377
+"أنا حاسس إنه
+affected
+شوية، يمكن أكتر من
+Nadia
+؟",0.8,Arabic 67–100%,"I think
+إنه متأثر أكتر من
+Nadia
+؟",0.375,English 34–66%,أنا حاسس إنه متأثر شوية، يمكن أكتر من نادية؟,I think that affected him more than Nadia.,1395
+"وحشتيني، قولت أعزم نفسي عندك
+for a cup of tea.",0.5,Arabic 34–66%,"I missed you
+، قولت أعزم نفسي عندك على كوباية شاي.",0.2727272727,English 0–33%,وحشتيني قولت أعزم نفسي عندك على كوباية شاي.,"I missed you, so I thought I'd invite myself over.",1398
+"أنا مش قادرة أصدق
+I got here
+في الأول إزاي،
+seriously
+أنا مش مصدقة.",0.7142857143,Arabic 67–100%,"Honestly,
+أنا مش مصدقة
+I got here
+أصلاً,
+it's unbelievable.",0.6,English 34–66%,لا لا، أنا مش مصدقة أنا إزاي أصلًا دخلت هنا، أنا مش مصدقة.,"Well, I can't believe how I got here in the first place.",1411
+"أنا مش شاطر في موضوع الـ
+emotions
+ده.",0.875,Arabic 67–100%,"I'm not
+شاطر في
+expressing
+المشاعر.",0.5,English 34–66%,وأنا مش شاطر في موضوع المشاعر ده.,And I'm not good at expressing emotions.,1487
+"عشان خاطري ردي عليها لما
+she calls
+يا سهير.",0.7777777778,Arabic 67–100%,"Please pick up
+لما تكلمك يا
+Soheir.",0.5714285714,English 34–66%,عشان خاطري ردي عليها لما تكلمك يا سهير.,"Please pick up when she calls, Soheir.",1432
+"عارف إنك ساعات بتتمني لو كنت أنا اللي مت
+instead of
+ماما.",0.8333333333,Arabic 67–100%,"Sometimes you wish
+لو أنا اللي مت مكان ماما.",0.3333333333,English 34–66%,وعارف إنك ساعات بتتمني لو كنت أنا اللي مت مكان ماما.,"And that sometimes, you wish it was me who had died.",1461
+"إنت اكتر واحد بتعلمني
+to be at peace
+مع نفسي يا سليم.",0.6666666667,Arabic 67–100%,"You're the one
+اللي بيعلمني أتصالح مع نفسي يا سليم.",0.3,English 0–33%,إنت اكتر واحد بتعلمني أتصالح مع نفسي يا سليم.,You're the one who teaches me to be at peace with myself.,1474
+"ثانية واحدة يا دكتور،
+I’m coming
+مع حضرتك.",0.75,Arabic 67–100%,"Wait,
+أنا جاي
+with you.",0.6,English 34–66%,ثانية واحدة يا دكتور، أنا جاي مع حضرتك.,"Wait, I'll come with you.",829
+"أنا مش محتاج أي حاجة إلا
+Ola
+والـ
+kids
+بس.",0.8,Arabic 67–100%,"All I need now is
+علا و الأولاد بس.",0.5555555556,English 34–66%,أنا مش محتاج أي حاجة إلا علا والأولاد بس.,All I need now is Ola and the kids.,838
+"هي ادايقت لما شافتنا مع بعض في الـ
+camp.",0.8888888889,Arabic 67–100%,"She was upset
+لما شافتنا
+together
+في الكامب.",0.5,English 34–66%,بس هي ادايقت، لما شافتنا يعني مع بعض في الكامب.,But she was upset when she saw us together at the camp.,843
+"أه يختي، حبي واتوجعي تاني،
+it doesn’t matter.",0.625,Arabic 34–66%,"Yeah, yakhte,
+حبي واتوجعي تاني، مفيهاش حاجة.",0.2857142857,English 0–33%,أه يختي حبي واتوجعي تاني مفيهاش حاجة.,"Yeah, so what if you did?",1499
+"مين يلاقي الـ
+original
+ده ويسيبه يا
+Soheir
+؟",0.7777777778,Arabic 67–100%,"And a mother-in-law
+زيك، يا سهير؟",0.5,English 34–66%,مين يلاقي الأصل ده ويسيبه يا سهير؟,"And a mother-in-law like you, Soheir.",862
+"الّا عارفين يا حبيبتي،
+and
+إحنا كمان
+obviously care about you.",0.5454545455,Arabic 34–66%,"We do
+يا حبيبتي، وإحنا كمان نهتم بيكي.",0.25,English 0–33%,إلا عارفين يا حبيبتي، وإنتي كمان طبعاً.,"We do, dear. We care about you, too.",865
+"هو يا ماما
+Hisham
+مبقاش جزء من الـ
+family.",0.7777777778,Arabic 67–100%,"Hisham is
+مبقاش بيتي يا
+Mom.",0.5,English 34–66%,لا، هو هشام مبقاش بيتي يا ماما.,"Hisham is no longer family, Mom.",879
+"والست والدته دي اللي إنتي بقيتي الـ
+bestie
+معاها دلوقتي، واللي بتضحك في وشي دي كانت أول واحدة
+step on
+قلب بنتك لما كان بيتكسر.",0.88,Arabic 67–100%,"And his mother,
+اللي بقيتي
+bestie
+معاها فجأة،
+was the first one
+باعتني لما قلب بنتك كان بيتكسر.",0.4444444444,English 34–66%,والست والدته دي اللي إنتي مأنتمة معاها دلوقتي واللي بتضحك في وشي دي أول وحدة باعتني لما قلبي كان بيتكسر، لما قلب بنتك كان بيتكسر.,"And his mother, who's become your bestie suddenly, was the first to step on your daughter's broken heart.",881
+"ده لو الأرض ما شلتكش،
+we’ll carry you
+جوا عنينا.",0.7,Arabic 67–100%,"You’re welcome there any
+وقت، نشيلك جوا عنينا.",0.5,English 34–66%,ده لو مشلتكش الأرض نشيلك جوا عنينا.,You're welcome there anytime.,889
+"أيوة طبعاً
+he will come
+معانا إحنا، أومال هيروح فين يعني؟",0.7272727273,Arabic 67–100%,"Of course!
+هو هيجي معانا,
+where else could he go?",0.7,English 67–100%,أيوة طبعاً هيجي معانا إحنا، أومال هيروح فين يعني؟,Of course! Where else could he go?,1502
+"أه بس لو عملناهم لازم نعمل
+total repaint
+كله بقى.",0.8,Arabic 67–100%,"But fixing
+هم
+means
+لازم نبيّض كله بقى.",0.375,English 34–66%,أه بس لو عملناهم لازم نبيّض كله بقى.,But fixing them means a total repaint.,907
+"لا، ما هو واضح الـ
+studying hard
+مقطعة بعضها.",0.7777777778,Arabic 67–100%,"Clearly
+، المذاكرة مقطعة بعضها
+I see.",0.4285714286,English 34–66%,لا ما هو واضح المذاكرة مقطعة بعضها.,"Clearly, studying hard, I see.",910
+"إنتي جاية تعملي كدا في الـ
+time
+اللي أنا
+really
+محتاجاكي فيه؟",0.8333333333,Arabic 67–100%,"You're doing this
+في أكتر وقت أنا محتاجاكي فيه؟",0.3333333333,English 34–66%,إنتي جاية تعملي كدا في أكتر وقت أنا محتاجاكي فيه؟,You're doing this when my Dad's sick and I need you the most?,912
+"لا، بص خلاص هاتلي الـ
+replacement
+وابعته على الـ
+address
+اللي عندك.",0.8333333333,Arabic 67–100%,"It's okay,
+بس
+send
+الـ بديل
+to
+العنوان المتسجل عندك.",0.4,English 34–66%,لا، بص خلاص هاتلي البديل بتاعه وابعته على العنوان المتسجل عندك.,It's okay. Just send the replacement to the address you have.,1507
+"بس لما الموضوع
+got real
+بقى إيه؟ ركنتنا على جنب.",0.8,Arabic 67–100%,"But
+لما الـ
+situation
+دخل في الجد,
+you
+ركنتنا على جنب.",0.2727272727,English 0–33%,بس لما الموضوع دخل في الجد بقى إيه؟ ركنتنا على جنب.,"But when things got real, you cast us aside.",948
+"أنا بس كنت فكراك
+you loved me
+علشاني أنا.",0.6666666667,Arabic 67–100%,"I just thought
+إنت حبتني علشاني أنا.",0.4285714286,English 34–66%,أنا بس كنت فكراك حبتني علشاني أنا.,I just thought you loved me for me.,949
+"بس الحمدلله إن إنتو بتشوفوا هشام
+a lot.",0.75,Arabic 67–100%,"At least
+إنكم بتشوفوا هشام كتير.",0.3333333333,English 34–66%,بس الحمدلله إن إنتو بتشوفوا هشام كتير.,At least you got to see Hisham a lot.,952
+"فرقة المشاة الميكانيكية قامت بالـ
+maneuver
+واستخدمت الـ
+amphibious armored vehicles
+علشان تنقل الجنود لمناطق كثيرة هامة.",0.7647058824,Arabic 67–100%,"The mechanized infantry team
+قامت بـ
+maneuver
+واستخدمت المدرعات البرمائية
+to transport
+الجنود
+to several important areas.",0.6470588235,English 34–66%,وقامت بالمناورة فرقة مشاة ميكانيكية كاملة استخدمت المدرعات البرمائية لنقل الجنود لمناطق عديدة هامة,Some military officials are optimistic that our successes in the region will continue as our courageous men in uniform tirelessly manage to advance. More updates later in the day as the situation develops.,1513
+"قد إيه كنت موفق في اختيار الـ
+navy blue suit
+النهاردة.",0.7272727273,Arabic 67–100%,"Now I know
+ليه لبست البدلة الكحلي النهاردة.",0.375,English 34–66%,قد إيه كنت موفق في اختيار البدلة الكحلي النهاردة,"Now, I know why I wore my navy blue suit today.",1018
+"والله العظيم لا اجي اقرصك من
+your
+فخادك.",0.875,Arabic 67–100%,"I swear
+هاجي اقرصك من فخادك
+one day.",0.5,English 34–66%,والله العظيم لا اجي اقرصك من فخادك,And I swear I'll beat the hell out of you one of those days.,1023
+"أنا اللي جاي من
+Mansoura
+، وجيت قبله.",0.875,Arabic 67–100%,"I came all the way
+من المنصورة، ولسه وصلت قبله.",0.5,English 34–66%,أنا اللي جاي من المنصورة جيت قبله,I came all the way from Mansoura. I still got here first.,1025
+"ده أنا عندي ليه كمية صور،
+he was
+صغير كده.",0.8,Arabic 67–100%,"I have
+ليه كمية صور
+of him
+لما كان صغير.",0.4,English 34–66%,ده أنا عندي ليه كمية صور، كان صغير كده.,I have so many photos of him as a kid,1041
+"يا رئيفة،
+Refaat
+عمره ما
+catches anybody.",0.5714285714,Arabic 34–66%,"Come on,
+يا رئيفة.
+Refaat
+عمره ما مسك حد.",0.3333333333,English 34–66%,يا رئيفة، رفعت عمره ما مسك حد,"Come on, Raeefa. Refaat never catches anybody.",1044
+"أنا ضيف الله وضيف الله لا يكون
+oppressed.",0.875,Arabic 67–100%,"Come on,
+خلي بالك. خد بالك.",0.3333333333,English 34–66%,أنا ضيف الله وضيف الله لا يضام,"Come on, be careful. Watch it.",1047
+"شيراز، هو أنت بتستخبى في
+obvious places
+عشان أعرف
+catch you
+؟",0.6666666667,Arabic 67–100%,"Shiraz, do you keep
+بتستخبى
+in
+حتت سهلة
+just so I can
+أمسكك?",0.6923076923,English 67–100%,شيراز، هو أنت بتستخبي في حتت سهلة عشان أعرف امسكك؟,"Shiraz, do you keep hiding in obvious places just so I can catch you?",1057
+"لو رضا سأل هنقول زي
+every time
+إن احنا بنلعب عند الـ
+canal.",0.7692307692,Arabic 67–100%,"If Reda asks
+، هنقول نفس الحاجة
+every time
+، احنا بنلعب عند الترعة.",0.3571428571,English 34–66%,لو رضا سأل هنقول زي كل مرة إن احنا بنلعب عند الترعة,"If Reda asks, we'll say the same thing every time. We're playing by the canal.",1061
+"أنت عارف كام واحد
+lived
+في الدار دي
+after
+ما اتحرقت؟",0.8181818182,Arabic 67–100%,"Do you know
+كام واحد سكن
+in that house
+بعد ما اتحرقت؟",0.5,English 34–66%,أنت عارف كام واحد سكن في الدار دي بعد ما اتحرقت؟,Do you know how many people lived in that house after it burned down?,1071
+"والله ما هنقرب ناحية بيت الـ
+Khadrawy
+تاني.",0.875,Arabic 67–100%,"We’ll never
+نروح ناحية بيت الخضراوي
+again.",0.4285714286,English 34–66%,والله ما هنقرب ناحية بيت الخضراوي تاني,We'll never go near the Al Khadrawy house again,1073
+"والله ما هنقرب ناحية بيت الخضراوي
+again.",0.8571428571,Arabic 67–100%,"We’ll never go near
+بيت الخضراوي تاني.",0.5714285714,English 34–66%,والله ما هنقرب ناحية بيت الخضراوي تاني,We'll never go near the Al Khadrawy house again.,1073
+"كان معايا
+water
+يادوب تكفيني للشرب
+week
+واحد.",0.75,Arabic 67–100%,"I had
+يادوب
+enough
+ماية
+to last
+تمن تيام.",0.5555555556,English 34–66%,كلن معايا ماية يادوب تكفيني للشرب تمن تيام.,I had scarcely enough drinking water to last a week.,1539
+"لما حد يكون عايز
+sheep
+، ده
+proof
+إنه موجود.",0.8,Arabic 67–100%,"If anybody wants
+خروف، ده دليل إنه
+exists.",0.5,English 34–66%,ولما حد يكون عايز خروف، ده دليل على إنه موجود,"If anybody wants a sheep, that is a proof that he exists.",1569
+"وكنت ممكن أبقى زي الـ
+grown-ups
+إللي مش بيهتمو إلا بـ
+figures.",0.8333333333,Arabic 67–100%,"And I might become
+زي الكبار إللي مش
+interested
+في أي حاجة غير الأرقام.",0.3571428571,English 34–66%,وكنت ممكن أبقى زي الكبار إللي مش بيهتمو إلا بالأرقام.,"And if I forget him, I may become like the grown-ups who are no longer interested in anything but figures.",1578
+"لكن لسوء حظي، أنا ماعرفش أشوف الـ
+sheep
+إللي جوه الـ
+boxes.",0.8333333333,Arabic 67–100%,"But I, alas, don’t know
+إزاي أشوف الخرفان من خلال الـ
+walls
+بتاعة العلب.",0.4285714286,English 34–66%,لكن لسوء حظي، أنا ماعرفش أشوف الخرفان إللي جوه العلب.,"But I, alas, do not know how to see sheep through the walls of boxes.",1586
+"ضروري الـ واحد يلزم نفسه إنه يشيل الـ
+baobabs
+بإنتظام أول ما يقدر يفرق بينهم وبين الـ
+rosebushes
+، عشان هما شبه بعض أوي وهما لسه صغيرين.",0.9259259259,Arabic 67–100%,"You must see to it that you
+تشيل الـ
+baobabs regularly
+أول ما تقدر تفرق بينهم وبين الورد،
+because
+هما شبه بعض جداً وهما صغيرين.",0.4,English 34–66%,ضروري الواحدى يلزم نفسه إنه يشيل الباوباب بإنتظام أول مايقدر يفرق بينه وبين الورد، لأنهم بيكونو شبه بعض أوي وهما لسه صغيرين.,"You must see to it that you pull up regularly all the baobabs, at the very first moment when they can be distinguished from the rosebushes, which they resemble so closely in their earliest youth.",1600
+"في الأول كان باين عليك
+very much
+مستغرب، وبعدين ضحكت من نفسك.",0.8333333333,Arabic 67–100%,"At first you seemed
+مستغرب جدا، وبعدين
+you laughed
+لنفسك.",0.6,English 34–66%,في الأول كان باين عليك مستغرب جدا، وبعدين ضحكت من نفسك.,At first you seemed to be very much surprised. And then you laughed to yourself.,1611
+"وساعتها كل مرة تحب تشوف الـ
+sunset
+وهي بتغيب، هاتشوفها...",0.9,Arabic 67–100%,"Any time you want
+تشوف الشمس وهي بتغيب،
+you’ll see it...",0.6363636364,English 34–66%,وساعتها كل مرة تحب تشوف الشمس وهي بتغيب، هاتشوفها...,You can see the day end and the twilight falling whenever you like.,1616
+"إنت عارف... لما نكون
+so sad
+، بنحب الـ
+sunset...",0.7,Arabic 67–100%,"You know
+، بنحب غروب الشمس لما نكون زعلانين أوي.",0.2,English 0–33%,إنت عارف...لما نكون زعلانين أوي، بنحب غروب الشمس...,"You know, one loves the sunset, when one is so sad.",1618
+"كنت لازم احكم على
+her actions
+مش على
+her words.",0.6,Arabic 34–66%,"I ought to have judged
+على تصرفاتها مش على كلامها.",0.5,English 34–66%,كنت لازم احكم على تصرفاتها مش على كلامها.,I ought to have judged by deeds and not by words.,1651
+"كنت لازم أشوف كل الـ
+affection
+اللي كانت مستخبيّة ورا الـ
+stratagems
+بتاعتها.",0.8461538462,Arabic 67–100%,"I ought to have guessed
+رقتها اللي كانت مستخبية ورا كل مكرها الصغير.",0.3846153846,English 34–66%,كنت لازم أشـوف رقتها المتدارية ورا مكرها .,I ought to have guessed all the affection that lay behind her poor little stratagems.,1652
+"ابتدا رحلته بزيارتهم عشان يشوف
+if there’s something
+يشغله وكمان عشان يتعلم.",0.75,Arabic 67–100%,"He began his
+رحلة
+by visiting them
+عشان يدور على حاجة يشغله
+and to learn.",0.6,English 34–66%,وابتدا رحلته بزيارتهم عشـان يدور على حاجة تشـغله وعشان يتعلم .,"He began, therefore, by visiting them, in order to add to his knowledge.",1666
+"هم! هم! يبقى أنا بأمرك
+to yawn
+شوية وشوية
+to...",0.7,Arabic 67–100%,"Hum! Hum!
+أنا
+I order you sometimes to yawn
+و شوية كمان...",0.6666666667,English 67–100%,إحم! إحم! يبقى أنا بأمرك تناوب شوية وشوية,Hum! Hum! replied the king. Then I. I order you sometimes to yawn and sometimes to,1670
+"فكرة الأمير الصغير عن الـ
+important things
+كانت مختلفة خالص عن فكرة الـ
+grown-ups.",0.7857142857,Arabic 67–100%,"On matters of consequence, the little prince
+كان عنده
+ideas
+مختلفة خالص عن الكبار.",0.5714285714,English 34–66%,فكرة الأمير الصغير عن الحاجات المهمة كانت مختلفة خالص عن فكرة الكبار.,"On matters of consequence, the little prince had ideas, which were very different from those of the grown-ups.",1718
+"وما كانش فيه غير يادوب مكان لـ
+street lamp
+وواحد راجل شغلته إنه يكون الـ
+lamplighter.",0.8125,Arabic 67–100%,"There was just enough room
+على المكان لـ عامود نور و واحد راجل شغلته ينور عامود النور.",0.2941176471,English 0–33%,و ما كانش فيه غير يادوب مكان لعامود نور وواحد راجل شغلته إنه ينور عامود النور.,There was just enough room on it for a street lamp and a lamplighter.,1721
+"الكوكب إبتدى يلف
+faster
+سنة بعد سنة، والأوامر ماتغيرتش!",0.8888888889,Arabic 67–100%,"The planet
+إبتدى يلف أسرع سنة بعد سنة، والأوامر
+haven't changed!",0.3636363636,English 34–66%,الكوكب إبتدى يلف أسرع سنة بعد سنة، والأوامر ماتغيرتش!,From year to year the planet has turned more rapidly and the orders have not been changed!,1729
+"وبعدين الكوكب دلوقتي بيلف
+a full turn
+كل دقيقة، ومابقاش عندي ولا
+second
+أرتاح.",0.7142857143,Arabic 67–100%,"Then the planet
+دلوقتي
+makes a complete turn
+كل
+minute
+،
+and
+مابقاش عندي ولا ثانية
+for repose.",0.6111111111,English 34–66%,وبعدين الكوكب دلوقتي بيلف لفة كل دقيقة، ومابقاش عندي ولا ثانية أرتاح.,"Then the planet now makes a complete turn every minute, and I no longer have a single second for repose.",1730
+"الأمير الصغير بص على الـ
+lamplighter
+وحبه عشان إخلاصه الكبير لـ
+orders.",0.8333333333,Arabic 67–100%,"The little prince
+بص للراجل اللي بينور العامود
+and
+حبه
+because of his
+إخلاص الكبير للأوامر.",0.4375,English 34–66%,الأمير الصغير بص للراجل اللي بينور العامود وحبه عشان إخلاصه الكبير للأوامر.,"As the little prince watched him, he felt that he loved this lamplighter who was so faithful to his orders.",1731
+"ده الـ
+geographer
+إللي بيعرف مكان كل الـ
+seas
+، والـ
+rivers
+، والمدن، والـ
+mountains
+، والـ
+deserts.",0.7368421053,Arabic 67–100%,"A geographer is
+الـ
+scholar
+إللي يعرف
+location
+كل البحور، والأنهار، والـ
+towns
+، والجبال، والصحاري.",0.375,English 34–66%,ده العالم إللي بيعرف مكان البحور، والأنهار، والمدن، والجبال والصحاري.,"A geographer is a scholar who knows the location of all the seas, rivers, towns, mountains, and deserts.",1739
+"رمى بصة حواليه على الـ
+planet
+بتاع الـ
+geographer.",0.7777777778,Arabic 67–100%,"He cast a look
+حواليه على الـ
+planet
+بتاع الجغرافي.",0.5,English 34–66%,ورمى بصة حواليه على الكوكب بتاع الجغرافي.,And he cast a look around him at the planet of the geographer.,1740
+"مثلا، لو بنتكلم عن جبل كبير بنطلب منه يجيب لنا
+large stones.",0.8333333333,Arabic 67–100%,"For example, if the discovery is about
+جبل كبير,
+you need to bring
+طوب كبير
+from it.",0.7647058824,English 67–100%,مثلا، لو بنتكلم عن جبل كبير بنطلب منه يجيبلنا طوب كبير.,"For example, if the discovery in question is that of a large mountain, one requires that large stones be brought back from it.",1747
+"نادر جداً إن الـ
+ocean empties itself
+من الـ
+waters
+أو إن الجبل يغير مكانه،
+it's very rare.",0.6111111111,Arabic 34–66%,"It's very rare
+إن جبل يغير مكانه أو إن محیط مایته تفضي، نادر جداً.",0.2142857143,English 0–33%,نادر جدا إن محیط مایته تفضي ان جبل يغير مكانه، نادر جدا,It is very rarely that a mountain changes its position. It is very rarely that an ocean empties itself of its waters.,1752
+"حركة الـ
+army
+دي كانت منظمة زي الـ
+ballet shows
+في الأوبرا.",0.75,Arabic 67–100%,"The movements of
+الجيش دي كانت
+regulated
+زي عروض الـ
+ballet
+في الـ
+opera.",0.4285714286,English 34–66%,حركة الجيش ده كانت منظمة زي عروض الباليه في الأوبرا.,The movements of this army would be regulated like those of the ballet in the opera.,1760
+"الأمير الصغير عدا الـ
+desert
+من غير ما يقابل حد غير
+flower.",0.8333333333,Arabic 67–100%,"The little prince crossed
+الصحرا
+and met
+بس واحدة وردة.",0.6,English 34–66%,الأمير الصغير عدا الصحرا من غير ما يقابل حد غير وردة.,The little prince crossed the desert and met with only one flower.,1777
+"وردة بـ
+three petals
+، وردة مالهاش أي
+value
+خالص...",0.7,Arabic 67–100%,"It was a flower
+بـ تلت ورقات،
+a flower
+مالهاش أي لازمة خالص...",0.4615384615,English 34–66%,وردة بتلت ورقات، وردة مالهاش أي لازمة خالص...,"It was a flower with three petals, a flower of no account at all.",1778
+"فكر في نفسه إيه الـ
+planet
+العجيب ده!",0.875,Arabic 67–100%,"He thought
+إيه الكوكب العجيب ده!",0.3333333333,English 34–66%,فكر في نفسه إيه الكوكب العجيب ده!,What a queer planet! he thought.,1784
+"أهو فيه منها
+five thousand
+واحدة، كلهم شبهها في
+one garden!",0.6363636364,Arabic 34–66%,"Here were
+خمس تلاف
+of them,
+كلهم
+alike in
+جنينة واحدة!",0.5454545455,English 34–66%,وأهو فيه منها خمستالاف واحدة، كلهم شبهها في جنينة واحدة!,"And here were five thousand of them, all alike, in one single garden!",1788
+"وهاكون مضطر أعمل نفسي باعالجها، عشان لو ما عملتش كده،
+she
+ممكن تسيب نفسها تموت بجد، بس عشان تهيني.",0.9473684211,Arabic 67–100%,"I’d be obliged
+أعمل نفسي باعالجها،
+because
+لو ما عملتش كده،
+she
+ممكن تسيب نفسها تموت, بس عشان تهيني.",0.2631578947,English 0–33%,وهاكون مضطر أعمل نفسي باعالجها، عشان، لو ما عملتش کده، ممكن تسيب نفسها تموت بجد، بس عشان تهيني,"And I should be obliged to pretend that I was nursing her back to life, for if I did not do that, to humble myself also, she would really allow herself to die.",1791
+"أنا بالنسبالك
+I’m just
+تعلب زيي زي
+hundred thousand
+تعلب غيري.",0.6363636364,Arabic 34–66%,"To you,
+أنا
+nothing more than
+تعلب زي ميت ألف تعلب غيري.",0.4166666667,English 34–66%,أنا بالنسبالك تعلب زيي زي ميت ألف تعلب غيري.,"To you, I am nothing more than a fox like a hundred thousand other foxes.",1793
+"وهاحب اسمع صوت الـ
+wheat
+لما الـ
+wind
+تعدي فيه.",0.8,Arabic 67–100%,"I shall love to listen to
+صوت القمح لما الريح تعدي فيه.",0.5,English 34–66%,وهاحب صوت القمح لما الريح تعدي فيه,And I shall love to listen to the wind in the wheat.,1798
+"كل ما الـ
+time
+يعدي، كل ما بحس إني
+happier and happier.",0.6666666667,Arabic 67–100%,"I shall feel
+مبسوط أكتر وأكتر
+as
+الـ
+hour advances.",0.6,English 34–66%,وكل ما الوقت يعدي، كل ماحس إني مبسوط اكثر.,I shall feel happier and happier as the hour advances.,1805
+"إنت دايمًا
+responsible
+عن إللي إنت
+rodetto.",0.7142857143,Arabic 67–100%,"You always
+تبقى
+responsible
+عن إللي إنت روّضته.",0.375,English 34–66%,إنت بتفضل دايما مسئول عن إللي إنت روضته.,"You become responsible, forever, for what you have tamed.",1815
+"حاجة حلوة أوي إن يكون عندنا
+friend
+، حتى لو كنا
+about to
+نموت.",0.7857142857,Arabic 67–100%,"It’s a good thing
+إن يكون عندنا صاحب،
+even
+لو كنا هنموت.",0.4166666667,English 34–66%,حاجة حلوة أوي إن يكون عندنا صاحب، حتى لو كنا هنموت.,"It is a good thing to have had a friend, even if one is about to die.",1822
+"العطش عمل لي شوية
+fever
+، وبقيت شايف النجوم كإنّي
+in a dream.",0.6923076923,Arabic 67–100%,"The thirst gave
+ني سخونية شوية،
+and I saw
+النجوم
+as if I’m
+في حلم.",0.6,English 34–66%,العطش عملي سخونية، وبقيت شايف النجوم زي ما أكون في حلم .,"Thirst had made me a little feverish, and I looked at them as if I were in a dream.",1826
+"وبالرغم من كده، الـ
+desert
+دايمًا جواها حاجة بت
+throb
+وت
+gleam.",0.75,Arabic 67–100%,"Yet through the silence
+، في دايمًا حاجة جواها بتلمع من مكات.",0.3333333333,English 34–66%,وبالرغم من كده الصحرا دايما جواها حاجة بتلمع من مكات.....,"Yet through the silence something throbs, and gleams.",1831
+"إستغربت لما فهمت
+suddenly
+لغز الـ
+radiation
+بتاع الرمل.",0.7777777778,Arabic 67–100%,"I was astonished
+لما فهمت فجأة لغز الـ لمعان
+of the sands.",0.5,English 34–66%,إستغربت لما فهمت فجأة لغز لمعان الرمل.,I was astonished by a sudden understanding of that mysterious radiation of the sands.,1832
+"لما كنت لسه ولد صغير كنت ساكن في بيت
+old
+، وكان فيه أسطورة بتحكي إن تحت البيت ده كان فيه
+buried treasure.",0.8695652174,Arabic 67–100%,"When I was
+صغير
+I lived in
+بيت قديم,
+and legend told us
+إن تحت البيت كان فيه كنز مدفون.",0.5,English 34–66%,لما كنت لسه ولد صغير كنت ساكن في بيت قديم، وكان فيه أسطورة بتحكي إن تحت البيت ده كان فيه كنز مدفون.,"When I was a little boy I lived in an old house, and legend told us that a treasure was buried there.",1833
+"من غير ما افهم ليه، حسيت تاني بـ
+a strange sorrow.",0.7272727273,Arabic 67–100%,"And once again,
+من غير ما افهم ليه،
+I had a sense of
+حزن غريب.",0.5333333333,English 34–66%,من غير ما افهم ليه ،حسيت تاني بحزن غريب.,"And once again, without understanding why, I had a queer sense of sorrow.",1861
+"ماكانش بيرد أبدا على
+questions
+، بس لما حد وشه بيحمر ده معناه إن الـ
+answer
+هي
+yes
+، مش كده؟",0.8571428571,Arabic 67–100%,"He never answered
+على الأسئلة، بس لما حد وشه يحمر، ده يعني
+yes, right?",0.3571428571,English 34–66%,وماكانش بيرد أبدا على أسئلتي، بس لما حد وشه بيحمر، ده معناه إن الإجابة هي أيوه، مش كده؟,"He never answered questions, but when one flushes does that not mean Yes?",1862
+"جنب الـ
+well
+، كان فيه سور قديم والـ
+bricks
+بتاعته مكسره.",0.8333333333,Arabic 67–100%,"Beside
+البير،
+there was the ruin of
+سور قديم والطوب بتاعه مكسر.",0.5,English 34–66%,جنب البير، كان فيه سور قديم والطوب بتاعه مكسر.,Beside the well there was the ruin of an old stone wall.,1864
+"كان فيه واحد تعبان من الـ
+snakes
+دول اللي لونهم
+yellow
+، اللي بيخلصوا عليك في
+seconds
+، وكان رافع راسه ناحية الـ
+little prince.",0.8,Arabic 67–100%,"There was
+قدامي واحد من الـ تعابين الصفرا اللي بتخلص عليك في نص دقيقة، وكان
+facing
+الـ أمير الصغير.",0.1578947368,English 0–33%,كان فيه تعبان من التعابين دول إللي لونهم أصفر، إللي بيخلصو عليك في نص دقيقة، وكان رافع راسه ناحية الأمير الصغير.,"There before me, facing the little prince, was one of those yellow snakes that take just thirty seconds to bring your life to an end.",1871
+"أنا أصلاً كنت جاي أقول له إني
+succeeded
+في إللي كنت باعمله، مع إنه كان مفيش أي
+hope.",0.8888888889,Arabic 67–100%,"I was just coming
+أقول له إني نجحت في اللي
+I was doing
+، مع إنه ماكانش فيه أمل.",0.3684210526,English 34–66%,أنا أصلا كنت جاي أقول له، إني نجحت في إللي كنت باعمله، مع إنه ماكانش فيه أمل.,"I was just coming to tell him that my work had been successful, beyond anything that I had dared to hope.",1874
+"يا أستاذ يا صغير،
+please
+قولي إن كل حكاية الـ
+snake
+، والـ
+meeting place
+، والـ
+star
+، دي
+just a bad dream...",0.625,Arabic 34–66%,"Little man,
+أرجوك قولي إن كل ده مجرد
+bad dream
+، حكاية الـ
+snake
+، والـ
+meeting place
+، والـ
+star...",0.380952381,English 34–66%,يا أستاذ يا صغير، أرجوك قولي إن حكاية التعبان، والميعاد، والنجمة، دي كلها مجرد حلم مزعج ...,"Little man, I said, tell me that it is only a bad dream, this affair of the snake, and the meetingplace, and the star.",1880
+"صحيح، الـ
+snakes
+ما بقاش عندهم
+poison
+كفاية لـ
+second bite.",0.6363636364,Arabic 34–66%,"It’s true
+إن التعابين ما عندهمش سم كفاية لـ فرصة ثانية.",0.1818181818,English 0–33%,صحيح، التعابين ما بيبقاش عندهم سم يكفي فرصة ثانية,It is true that they have no more poison for a second bite.,1891
+"ماكانش فيه حاجة غير
+flash
+لونه
+yellow
+جنب كعبه.",0.7777777778,Arabic 67–100%,"There was nothing
+غير برق لونه أصفر جنب كعبه.",0.3333333333,English 34–66%,ماكانش فيه حاجة غير برق لونه أصفر جنب كعبه.,There was nothing but a flash of yellow close to his ankle.,1897
+"طب هل خلاص أنا
+lost my mind
+وهاصدق
+in
+الكلام ده؟",0.6363636364,Arabic 34–66%,"Have I
+خلاص اتجننت عشان أصدق في
+such
+كلام؟",0.3333333333,English 34–66%,طب هل خلاص أنا اتجننت وهاصدق في الكلام ده؟,Have I lost my mind to believe in such?,511
+"هي شيراز مابتصدقش غير في الـ
+official engagements
+؟",0.7777777778,Arabic 67–100%,"Does Shiraz
+مابتصدقش غير في الارتباطات الرسمية؟",0.2857142857,English 0–33%,هي شيراز مابتصدقش غير  في الارتباطات الرسمية؟,Does Shiraz only believe in official engagements?,1915
+"أخيرا خدت الـ
+initiative
+، بس للاسف
+in the wrong direction.",0.5454545455,Arabic 34–66%,"You finally took
+المبادرة, بس
+unfortunately
+في الاتجاه الغلط.",0.4444444444,English 34–66%,أخيرا خدت مبادرة، بس للاسف في الاتجاه الغلط,"You finally took the initiative, but unfortunately, it is in the wrong direction.",527
+"الأخ قدامك أهو ماسك عصيان وبيعمل
+driving
+في حاجة هو مش شايفها.",0.9166666667,Arabic 67–100%,"This guy, for example, is
+ماسك عصيان وبيضرب في حاجة هو مش شايفها.",0.3846153846,English 34–66%,ما الأخ قدامك أهو ماسك عصيان وبيضرب في حاجة هو مش شايفها,"This guy, for example, is driving sticks through something he can't see.",534
+"ما يريده رفعت إسماعيل يا إما
+extinct
+أو
+impossible to find.",0.6363636364,Arabic 34–66%,"What Refaat Ismail wants
+إما منقرض أو مستحيل
+to find.",0.6,English 34–66%,ما يريده رفعت إسماعيل إما منقرض أو مستحيل العثور عليه,What Refaat Ismail seeks is either 	extinct or impossible to find.,538
+"لو شوفتوا الـ
+sand
+ناعمة وي توا، ردوا بالكم تخشوا فيها.",0.9090909091,Arabic 67–100%,"If you see
+الرملة ناعمة وي توا،
+avoid stepping
+فيها.",0.5,English 34–66%,لو شوفتوا الرملة ناعمة وي توا، ردوا بالكم تخشوا  فيها.,"If you see sand just like that, avoid stepping on it.",544
+"دي ورقة الموت، لما تظهر لمجموعة في نفس الـ
+place
+، بتكون
+warning.",0.8461538462,Arabic 67–100%,"When a Death card
+تظهر لمجموعة في نفس المكان، تبقى رسالة
+warning.",0.4166666667,English 34–66%,دي ورقة الموت، لما تظهر لمجموعة في نفس المكان، تبقى رسالة تحذير,"When a Death card appears to a group in the same place, it serves as a warning.",561
+"هو مين اللي لعب في الـ
+genes
+بتاعة الـ
+new generation
+؟",0.75,Arabic 67–100%,"Who messed
+مع الجينات بتاعة الجيل الجديد؟",0.2857142857,English 0–33%,هو مين اللي لعب في جينات الجيل الجديد؟,Who messed with the genes of the new generation?,1171
+"أهو على الأقل تحسي بإحساسها يا بروتة لو جربتي ال
+bike
+، إيه ده؟",0.9285714286,Arabic 67–100%,"At least you could
+تحسي بإحساسها يا بروتة لو
+you ride
+ال عجلة،
+eh da?",0.5333333333,English 34–66%,أهو على الاقل تحسي بإحساسها يا بروتة تتبسطي، إيه ده؟,You could experience how it feels to ride a bike.,1175
+"نفسي أمسك
+Nazly
+وأقولها كل الـ
+thoughts
+اللي في بالي.",0.8,Arabic 67–100%,"I really want to tell
+نازلي
+everything
+اللي في بالي.",0.6,English 34–66%,ونفسي أمسك نازلي أقولها كل اللي في بالي.,I want to tell Nazly everything I've been bottling up!,1921
+"أرض الأحلام ده
+place
+كله أطفال، محدش بيكبر فيه.",0.8888888889,Arabic 67–100%,"Neverland is
+مكان
+for kids
+، محدش
+ever
+بيكبر فيه.",0.5,English 34–66%,أرض الأحلام ده مكان كله أطفال، محدش بيكبر فيه.,Neverland is a place for kids where no one ever grows up!,1187
+"أنا بقى عايزة أبقى
+lifting
+، يبقوا
+lifted
+كدا،
+tight
+كدا.",0.7272727273,Arabic 67–100%,"I want
+أبقى رافعة، يبقوا مرفوعين كدا، شادين كدا.",0.2222222222,English 0–33%,أنا بقى عايزة أبقى رافعة، يبقوا مرفوعين كدا، شادين كدا.,I want to lift them up and make them look nice and tight.,1210
+"بس الكلام ده كان زمان شوية يا
+Ola
+، صح؟",0.9,Arabic 67–100%,"But, I mean
+، مش شايفة إنه الموضوع
+late
+شوية يا علا؟",0.3333333333,English 34–66%,بس الكلام ده كان زمان شوية يا علا، صح؟,"But, I mean, isn't it too late for that, Ola?",1213
+"وبعدين لو حابة تقولي حاجة جديدة يعني ممكن تقولي
+rad!",0.9,Arabic 67–100%,"If you’re looking for
+حاجة جديدة,
+you can say
+جامد!",0.7,English 67–100%,وبعدين لو حابة تقولي حاجة جديدة يعني ممكن تقولي جامد!,"If you're looking for a new term, you can say rad.",1221
+"أمك ولا هشام لو عرفوا عن الـ
+topic
+ده، الموضوع مش هيعدي
+on a good note.",0.6875,Arabic 67–100%,"If your
+أمك أو هشام يعرفوا عن الـ موضوع ده،
+it won't end
+على خير.",0.3333333333,English 34–66%,أمك ولا هشام لو عرفوا موضوع الواد ده الموضوع مش هيعدي على خير.,It won't end well if your mom and Hisham find out about him.,1235
+"ودلوقتي لازم أقول
+I’m with
+الراجل ده.",0.7142857143,Arabic 67–100%,"And now
+لازم أقول
+I’m
+مع الراجل ده.",0.375,English 34–66%,ودلوقتي لازم أقول بقيت مع الراجل ده,And now I'm with this man here.,1255
+"لسه مصر إن هشام ده
+doesn't understand
+أي حاجة.",0.7777777778,Arabic 67–100%,"I still think
+إن هشام ده مبيفهمش
+anything.",0.5,English 34–66%,ولسه مصر إن هشام ده مبيفهمش أي حاجة,And I still think he's an idiot.,1258
+"هي لما بتكون
+exhausted
+بتكبر في السن؟",0.8571428571,Arabic 67–100%,"Does she get older
+لما تكون مرهقة؟",0.5714285714,English 34–66%,أه هي لما بترهق بتكبر في السن؟,Does she get older when she's exhausted?,1263
+"هشام، معلش، ينفع
+you drop the kids after
+البروفة؟ عشان أنا عندي خروجة
+for my birthday.",0.5,Arabic 34–66%,"Hisham,
+ممكن
+you
+توصل العيال بعد البروفة؟
+I'm going out
+عشان عيد ميلادي.",0.3846153846,English 34–66%,هشام معلش هو ينفع إنت اللي توصل العيال بعد البروفة عشان أنا عندي خروجة عشان عيد ميلادي,"Hisham, Can you drive the kids home? I'm going out for my birthday.",1270
+"يمكن عشان الـ
+mother
+حاجة
+sacred
+أوي بالنسبة لنا؟",0.7777777778,Arabic 67–100%,"Maybe because
+الأم حاجة مقدسة
+for us?",0.5714285714,English 34–66%,يمكن عشان الأم حاجة مقدسة أوي بالنسبة لنا؟,Maybe because a mother is sacred to us?,1295
+"لا متبقاش
+childish
+يا آدم انت مش
+child.",0.75,Arabic 67–100%,"Don’t be
+عيل,
+Adam,
+انت مش عيل.",0.4285714286,English 34–66%,لا متبقاش عيل يا آدم إنت مش عيل.,"Don't be childish, Adam, because you're not a child.",1298
+"مينفعش
+I spend
+اليوم اللي جبتيني فيه في الدنيا منبقاش مع بعض.",0.8333333333,Arabic 67–100%,"I can't
+أقضي اليوم اللي جبتيني فيه في الدنيا منبقاش معاكِ.",0.1818181818,English 0–33%,ومينفعش أعيد في اليوم اللي جبتيني فيه في الدنيا منبقاش مع بعض,And I can't spend the day you brought me into the world without you.,1940
+"أيوه بيتهيألي كده، وكمان عندي
+tricks
+كتيره ممكن أعملها.",0.8888888889,Arabic 67–100%,"I think
+كده.
+And
+عندي حيل كتيره ممكن
+I do.",0.5,English 34–66%,أيوه بيتهيألي كده ؛ وكمان عندي حيل كتيره ممكن أعملها.,I think so. And there are many tricks.,1971
+"انا عندي الجرنال بتاع
+yesterday
+، وهاقرا اخبار الـ
+baseball.",0.8,Arabic 67–100%,"I have
+الجرنال بتاع امبارح
+and
+هاقرا اخبار الـ
+baseball.",0.4,English 34–66%,انا عندي الجرنال بتاع انبارح، وهاقرا اخبار البيسبول.,I have yesterday's paper and I will read the baseball.,1983
+مش هتقدر تصطاد من غير ما تاكل.,1.0,Arabic 67–100%,You can't fish and not eat.,1.0,English 67–100%,مش هتقدر تصطاد من غير ما تاكل .,You can't fish and not eat.,2005
+"ولازم أجيب له قميص تاني و
+jackett
+للشتا وحاجة في رجله و
+blanket
+تانيه.",0.8571428571,Arabic 67–100%,"I must get him
+قميص تاني وجاكته
+for
+الشتا وحاجة في رجله وبطانيه تانيه.",0.3571428571,English 34–66%,ولازم أجيب له قميص تاني وجاكته للشتا وحاجة في رجله وبطانيه تانيه .,I must get him another shirt and a jacket for the winter and some sort of shoes and another blanket.,2014
+"أنا لما كنت في سنك كنت على
+square rigged ship
+بيطلع على
+Africa
+، وشوفت
+lions
+ع الشط بالليل.",0.7368421053,Arabic 67–100%,"When I was your age I was
+على مركب شراعي مربع رايح
+Africa
+وشوفت أسود
+on the beach
+بالليل.",0.5789473684,English 34–66%,أنا لما كنت في سنك كنت على مركب شراعي مربع بيطلع على افريقيا، وشوفت أسود ع الشط بالليل .,When I was your age I was before the mast on a square rigged ship that ran to Africa and I have seen lions on the beaches in the evening.,2024
+"يارب بس ما تطلعليش سمكة كبيرة قوي ويطلع كلامك
+all for nothing.",0.75,Arabic 67–100%,"I really hope
+ما تطلعليش سمكة كبيرة أوي ويطلع كلامك غلط.",0.2727272727,English 0–33%,يارب بس ما تطلعليش سمكه كبيره أوي ويطلع كلامك على فشوش .,I hope no fish will come along so great that he will prove us wrong.,2031
+"دلوقتي لازم أروح أجيب
+sardines
+ليا وليك والـ
+fresh bait
+الجديد.",0.7272727273,Arabic 67–100%,"Now I must get
+سردين
+for you and me
+و الطعم الجديد.",0.6666666667,English 67–100%,دلوقتي لازم أروح أجيب سردين ليا وليك والطعم الجديد.,Now I must get your sardines and mine and your fresh baits.,2057
+"كل سردينه كانت متعلقة من عنيها الاتنين فكانوا على شكل نص
+garland
+متزين بالورد فوق الـ
+projecting steel.",0.8333333333,Arabic 67–100%,"Each sardine was hooked
+من عنيها الاتنين فـ
+they made
+نص قوس متزين بالورد فوق الجزء البارز بتاع الـ
+hook.",0.35,English 34–66%,كل سردينه كانت متعلقه من عنيها الاتنين فكانو على شكل نص قوس متزين بالورد فوق الجزء البارز بتاع الخطاف.,Each sardine was hooked through both eyes so that they made a half- garland on the projecting steel.,2086
+"صحيح أحسن لو الواحد حظه
+luck
+حلو.",0.8571428571,Arabic 67–100%,"It’s better
+لو الواحد حظه حلو.",0.3333333333,English 34–66%,صحيح أحسن لو الواحد حظه حلو .,It is better to be lucky.,2093
+"فكر في إنه طول عمره والـ
+early sun
+بتوجع عنيه.",0.8,Arabic 67–100%,"He thought
+إن طول عمره الشمس بدري بتوجع
+his eyes.",0.4,English 34–66%,فكر في إنه طول عمره والشمس بدري بتوجع عنيه.,"All my life the early sun has hurt my eyes, he thought.",2096
+"في العصر
+I can
+أبص فيها على طول من غير ما الدنيا تضلم
+in
+عنيا.",0.8,Arabic 67–100%,"In the evening
+أقدر أبص فيها على طول من غير ما الدنيا تضلم في
+my
+عنيا.",0.25,English 0–33%,في العصر بأبص فيها على طول من غير ماالدنيا تضلم في عنيا.,In the evening I can look straight into it without getting the blackness.,2097
+"النسر ارتفع في السما وابتدا يلف ويدور
+again
+، بس جنحاته كانت
+motionless.",0.8461538462,Arabic 67–100%,"The bird went higher
+في السما و
+circulated
+من تاني،
+his
+جنحاته كانت ثابتة.",0.4285714286,English 34–66%,النسر ارتفع في السما وابتدا يلف ويدور من تاني، بس جنحاته كانت ثابته.,"The bird went higher in the air and circled again, his wings motionless.",2104
+"الحبل كان فيه
+leader
+من السلك وفي أخره
+hook
+حجمه
+medium
+وطعمه بـ
+sardine.",0.7142857143,Arabic 67–100%,"The rope had
+لبلاب في أخره
+made
+من السلك
+and
+خطاف
+medium size
+وطعمه سمكة سردين.",0.4375,English 34–66%,الحبل كان فيه لبلاب في أخره مصنوع من السلك والخطاف حجمه متوسط وطعمه بسمكة سردين,It had a wire leader and a medium- sized hook and he baited it with one of the sardines.,2107
+"الصياد العجوز كان شايف الـ
+slight bulge
+في سطح الميه اللي الـ
+big dolphin
+عمله وهو بيطارد الـ
+escaping
+السمك.",0.75,Arabic 67–100%,"The old man could see
+الانتفاخ البسيط
+in the water
+اللي الـ درفيل الكبير عمله وهو بيف
+ollow
+السمك الهربان.",0.45,English 34–66%,الصياد العجوز كان شايف الانتفاخ البسيط في سطح الميه اللي عمله الدرفيل الكبير وهو بيطارد السمك الهربان.,The old man could see the slight bulge in the water that the big dolphin raised as they followed the escaping frsh.,2111
+"الدرفيل كان بيخترق الـ
+water
+اللي تحت السمك الهربان وهايكون لسه ماشي في الـ
+water
+بسرعة لما الـ
+fish
+يسقط تاني.",0.8571428571,Arabic 67–100%,"The dolphin
+كان بيخترق الميه اللي تحت السمك الهربان وحيكون
+still
+ماشي في الميه بسرعة لما السمك
+drops
+تاني.",0.2105263158,English 0–33%,الدرفيل كان بيخترق الميه اللي تحت السمك الهربان وهايكون لسه ماشي في الميه بسرعه لما السمك يسقط تاني.,"The dolphin were cutting through the water below the flight of the frsh and would be in the water, driving at speed, when the fish dropped.",2112
+"لما مال شويه ناحية الـ
+oars
+بص تحت في الـ
+water
+وشاف الـ
+tiny fish
+اللي كانت
+colored
+زي خيوط قنديل البحر وكانت
+swam
+وسطهم وتحت الـ
+shade
+اللي الـ
+bubble
+عملته وهي سارحه.",0.7647058824,Arabic 67–100%,"From where he swung
+شويه ضد المجداف،
+he looked
+تحت في الميه وشاف السمك الصغير أوي اللي كان ملون زي خيوط قنديل البحر وكان
+swam
+وسطهم وتحت الضل اللي الفقاعه عملته وهي سارحه.",0.2121212121,English 0–33%,لما مال شويه ناحية المجداف بص تحت في الميه وشاف السمك الصغير أوي اللي كان ملون زي خيوط قنديل البحر وكان عليم وسطهم وتحت الضل اللي الفقاعه عملته وهيا سارحه.,From where he swung lightly against his oars he looked down into the water and saw the tiny fish that were coloured like the trailing filaments and swam between them and under the small shade the bubble made as it drifted.,2123
+"كان بياكل الـ
+white eggs
+بتاعهم عشان يقوي
+himself.",0.6666666667,Arabic 67–100%,"He was eating
+البيض الأبيض بتاعهم عشان يقوي نفسه.",0.3333333333,English 34–66%,كان بياكل البيض الأبيض بتاعهم عشان يقوي نفسه.,He ate the white eggs to give himself strength.,2132
+"كانوا بيتكلموا
+at night
+أو لو فيه
+storm
+ملاحقاهم بسبب الـ
+bad weather.",0.6153846154,Arabic 34–66%,"They talked
+بالليل أو لما يكونوا
+storm-bound
+بسبب الطقس السيء.",0.3,English 0–33%,كانو بيتكلمو بالليل أو لو فيه عاصفه ملاحقاهم بسبب الطقس السيء.,They talked at night or when they were storm- bound by bad weather.,2148
+"بس دول شكلهم داخلين في الـ
+deep
+قوي وبـ
+speed
+عالية.",0.8181818182,Arabic 67–100%,"But they
+شكلهم
+are going
+فـ الغويط أوي وبسرعة.",0.4444444444,English 34–66%,بس دول شكلهم داخلين في الغويط أوي وبسرعه.,But they are working far out and fast.,2154
+"بس النهارده
+it's the eighty-fifth day
+ولازم
+I catch something
+النهارده.",0.3636363636,Arabic 34–66%,"Just now
+وأنا بتفرج على الـ
+lines
+، شُفت
+one of the green sticks dips
+بسرعة.",0.5625,English 34–66%,بس النهارده اليوم الخمسه وتمانين ولازم اصطاد النهارده.,"Just then, watching his lines, he saw one of the projecting green sticks dip sharply.",2159
+"الصياد العجوز فضل ماسك الـ
+line
+بشكل
+delicate
+وهادي بإيده الشمال وراح فكه من الـ
+stick.",0.8125,Arabic 67–100%,"The old man
+فضل ماسك الحبل
+delicately
+وبشكل هادي بإيده الشمال وراح فكه من العصايه.",0.2666666667,English 0–33%,الصياد العجوز فضل ماسك الحبل بشكل خفيف وهادي بإيده الشمال وراح فكه من العصايه.,"The old man held the line delicately, and softly, with his left hand, unleashed it from the stick.",2164
+"فضل وهو حاطط الـ
+line
+بين صباعه الكبير والسبابه وعينه على الـ
+rope
+والـ
+lines
+التانية في نفس الوقت علشان ممكن الـ
+fish
+تكون طلعت لفوق أو نزلت تحت.",0.8620689655,Arabic 67–100%,"He waited
+والصيد بين صباعه الكبير والفُرجة،
+monitoring it
+والـ
+lines
+التانية
+at the same time
+، عشان السمكة ممكن تكون طلعت فوق أو نزلت تحت.",0.3461538462,English 34–66%,فضل والخيط بين صباعه الكبير والسبابه وعينه على الحبل والحبال التانيه في نفس الوقت لأنه احتمال السمكه تكون طلعت لفوق أو نزلت تحت.,"He waited with the line between his thumb and his finger, watching it and the other lines at the same time for the fish might have swum up or down.",2171
+"وهيا نازله والحبل كان
+slipping
+بخفه من بين صوابع الـ
+old man
+، حس بتقل الـ
+fish
+الـ كبيرة مع إن الـ
+pressure
+على صباعه الكبير والسبابه كان ضعيف أوي لدرجة إنه ما كانش حاسس بيه.",0.8611111111,Arabic 67–100%,"As it was
+نازله
+and the rope was
+بينسحب بخفه من بين
+his fingers, he could still feel
+تقل السمكه الكبير
+though
+الضغط على صباعه الكبير والسبابه كان
+almost imperceptible.",0.5333333333,English 34–66%,وهيا نازله والحبل بينسجب بخفه من بين صوابع الصياد العجوز حس بتقل السمكه الكبير على الرغم من إن الضغط على صباعه الكبير والسبابه كان ضعيف لدرجة إنه ما كانش حاسس بيه.,"As it went down, slipping lightly through the old man's fingers, he still could feel the great weight, though the pressure of his thumb and finger were almost imperceptible.",2178
+"ساب الحبل ينسحب من بين صوابعه ومد إيده الشمال عشان يثبت طرف الـ
+rope
+في الـ
+reserve
+بكرتين في الـ
+loop
+بتاعة البكرتين الاحتياطي بتوع الـ
+second rope.",0.8214285714,Arabic 67–100%,"He let the
+الحبل
+slip through his
+صوابعه
+while he reached down
+بإيده الشمال
+and made fast
+الـ
+end of
+الـ بكرتين الاحتياطي
+to
+الـ
+loop
+بتاعة الـ بكرتين الاحتياطي بتوع الحبل التاني.",0.5151515152,English 34–66%,ساب الحبل ينسحب من بين صوابعه ومد إيده الشمال عشان يثبت طرف الحبل في البكرتين الاحتياطي في اللفه بتاعة البكرتين الاحتياطي بتوع الحبل التاني.,He let the line slip through his fingers while he reached down with his left hand and made fast the free end of the two reserve coils to the loop of the two reserve coils of the next line.,2184
+"ولو ما حصلش
+maybe
+هيرجع مع ضوء القمر.",0.875,Arabic 67–100%,"If he doesn't
+هيرجع مع ضوء القمر.",0.4285714286,English 34–66%,ولو ما حصلش هيرجع مع ضوء القمر.,If he doesn't maybe he will come up with the moon.,2202
+"يا ترى عنده
+any plans
+ولا هو
+just as desperate
+زي حالاتي؟",0.5833333333,Arabic 34–66%,"I wonder if
+عنده خطة ولا هو يائس زي
+my situation?",0.4545454545,English 34–66%,يا ترا عندها خطه ولا هيا يائسه زي حالاتي ؟,I wonder if he has any plans or if he is just as desperate as I am?,2233
+"أنا اخترت أروح هناك عشان ألاقيه
+beyond all
+الناس.",0.7777777778,Arabic 67–100%,"My choice was to go
+هناك عشان ألاقيه بعيد عن كل الناس.",0.4166666667,English 34–66%,وأنا اخترت أروح لها هناك والاقيها بعيد عن كل الناس.,My choice was to go there to find him beyond all people.,2241
+"إحنا دلوقتي
+connected
+ببعض وبقالناع على الحال ده
+from
+الضهر.",0.8,Arabic 67–100%,"Now we are
+مربوطين ببعض وبقالناع كده من الضهر.",0.3333333333,English 34–66%,ودلوقتي إحنا مربوطين ببعض وبقالناع الحال ده من الضهر.,Now we are joined together and have been since noon.,2242
+"لازم افتكر آكل الـ
+tuna
+بعد الدنيا ما تنور.",0.8888888889,Arabic 67–100%,"I must remember
+آكل التونه
+after
+الدنيا تنور.",0.5,English 34–66%,لازم افتكر آكل التونه بعد الدنيا ما تنور.,I must surely remember to eat the tuna after it gets light.,2245
+"انا معايا
+enough
+حبل وهاعرف اتعامل معاه.",0.8571428571,Arabic 67–100%,"I have
+حبل كفاية وهاقدر اتعامل معاه.",0.2857142857,English 0–33%,انا معايا حبل كفايه وهاعرف اتعامل معاها .,I have enough line to handle him.,2274
+"أعشاب الخليج الصفرا دي هي اللي بتعمل الـ
+phosphorescence
+بالليل.",0.9,Arabic 67–100%,"It was the yellow Gulf weed
+هي اللي عملت كل الـ
+phosphorescence at night.",0.6428571429,English 34–66%,أعشاب الخليج الصفرا دي هي اللي بتطلع الضوء الفوسفوري بالليل.,It was the yellow Gulf weed that had made so much phosphorescence in the night.,2281
+"طير صغير جه من الـ
+north
+ناحية الـ
+skiff.",0.7777777778,Arabic 67–100%,"A small bird came
+من الشمال ناحية المركب.",0.5,English 34–66%,طير صغير جه الشمال ناحية المركب .,A small bird came toward the skiff from the north.,2284
+"الفجأة السمكة انتفضت وشدت الـ
+old man
+معاها ناحية بوز المركب وكان ممكن تقلبه من فوق المركب لو ما شدش حيله بسرعة وراح مرخي لها الـ
+line.",0.8888888889,Arabic 67–100%,"Just then the
+السمكة
+gave a sudden lurch that pulled
+الـ صياد العجوز
+down onto
+الـ
+bow
+وممكن كانت تقلبه من فوق المركب لو ما شدش حيله بسرعة وراح مرخي لها الحبل.",0.375,English 34–66%,فجأه السمكه انتفضت وشدت الصياد العجوز معاها ناحية بوز المركب وكان ممكن تقلبه من فوق المركب لو ما شدش حيله بسرعه وراح مرخي لها الحبل.,Just then the fish gave a sudden lurch that pulled the old man down onto the bow and would have pulled him overboard if he had not braced himself and given some line.,2295
+"قال لنفسه امضغها كويس وابلع كل الـ
+juices
+اللي فيها.",0.9,Arabic 67–100%,"He thought
+امضغها كويس
+and get
+كل العصاره اللي فيها.",0.4,English 34–66%,قال لنفسه أمضغها كويس وابلع كل العصاره اللي فيها.,"Chew it well, he thought, and get all the juices.",2318
+"ببطء وبطريقة
+very conscious and focused
+، أكل كل الـ
+strips
+بتاعة سمكة التونة اللي كانت
+cut
+على شكل
+wedges.",0.65,Arabic 34–66%,"Slowly and consciously he
+أكل كل شرائح سمكة التونة اللي كانت مقطعها
+wedge-shaped.",0.3846153846,English 34–66%,ببطء وبشكل واعي ومركز أكل كل شرائح سمكة التونه اللي كان مقطعها على شكل مثلثات.,Slowly and conscientiously he ate all of the wedge-shaped strips of fish.,2329
+"بس كان شايف
+reflections
+الضوء على شكل
+prisms
+في الميه الغامقه العميقه والـ
+line
+ممدود قدامه والموج
+calm
+و
+strange.",0.75,Arabic 67–100%,"He could see
+إنعكاسات الضوء على شكل مخروطات
+in the deep dark water and
+الحبل ممدود قدامه و الموج رايح جاي هادي وغريب.",0.3913043478,English 34–66%,بس كان شايف إنعكاسات الضوء على شكل مخروطات في الميه الغامقه العميقه والحبل ممدود قدامه والموج رايح جاي هادي وغريب.,But he could see the prisms in the deep dark water and the line stretching ahead and the strange undulation of the calm.,2337
+"هم دلوقتي في موسم الـ
+hurricanes
+، ومافيش أي
+hurricanes
+، ولما ما يكونش فيه
+hurricanes
+الطقس في شهور الـ
+hurricanes
+بيكون أحلى طقس في السنة.",0.8461538462,Arabic 67–100%,"They’re now
+في موسم الأعاصير،
+and because
+مافيش أعاصير,
+the weather
+في شهور الأعاصير
+is actually the best.",0.5555555556,English 34–66%,بس هم دلوقتي في موسم الأعاصير ومافيش أعاصير، ولما ما يكونش فيه أعاصير الطقس في شهور الأعاصير ساعتها بيكون أحلى طقس.,"But now they were in hurricane months and, when there are no hurricanes, the weather of hurricane months is the best of all the year.",2339
+"لما بيكون فيه
+hurricane
+في السكة، دايماً بتشوف الـ
+signs
+في السما
+days before
+لو أنت في البحر.",0.7777777778,Arabic 67–100%,"If there is
+إعصار
+you always see
+العلامات في الـ
+sky days ahead
+لو انت في البحر.",0.5294117647,English 34–66%,لما بيكون فيه إعصار في السكه دايما بتشوف العلامات في السما قبليها بأيام لو أنت في البحر.,"If there is a hurricane you always see the signs of it in the sky for days ahead, if you are at sea.",2340
+"بص ع الـ
+sky
+وشاف الـ
+white clouds
+بيتكوموا فوق بعض زي الـ
+ice cream
+وفوقهم كان في
+clouds
+خفيفة زي الـ
+feather
+في السما في شهر
+September.",0.7142857143,Arabic 67–100%,"He looked
+على السما وشاف السحاب الأبيض
+built
+زي الجيلاتي وفوقهم كان في سحاب خفيف زي الريشة
+against
+الـ
+September sky.",0.2857142857,English 0–33%,بص ع السما وشاف السحاب الأبيض بيتكوم فوق بعضه زي الجيلاتي وفوقيه كان سحاب خفيف زي الريشه في السما في شهر سبتمبر.,He looked at the sky and saw the white cumulus built like friendly piles of ice cream and high above were the thin feathers of the cirrus against the high September sky.,2342
+"كان شكلها بيلمع في الشمس وراسها وضهرها كانوا
+dark purple
+، وتحت ضوء الشمس الـ
+stripes
+على جنابها كانت
+wide
+ولونها
+light lavender.",0.7391304348,Arabic 67–100%,"He was bright
+في الشمس وراسه وضهره كانوا بنفسجي غامق، وفي الشمس الـ خطوط على جنابه كانت عريضة ولونها بنفسجي فاتح.",0.1428571429,English 0–33%,كان شكلها بيلمع في الشمس وراسها وضهرها كان لونهم بنفسجي غامق، وتحت ضوء الشمس الخطوط على جنابها كانت عريضه ولونها بنفسجي فاتح.,He was bright in the sun and his head and back were dark purple and in the sun the stripes on his sides showed wide and a light lavender.,2351
+"لازم أمنعها إنها تعرف حدود قوتها وأيه الـ
+potential
+بتاعها لو
+she
+فلسعت.",0.8461538462,Arabic 67–100%,"I must never let her
+تعرف قوتها
+or what she could do
+لو عملتها.",0.7142857143,English 67–100%,لازم أمنعها من انها تعرف حدود قوتها وايه اللي بإمكانها تعمله لو فلسعت.,I must never let him learn his strength nor what he could do if he made his run.,2356
+"لو أنا مكانها دلوقتي كنت هـ
+run
+بكل قوتي لحد ما حاجة تبقى
+broken.",0.8571428571,Arabic 67–100%,"If I were her right now, I’d
+كل قوتي وأجري
+until
+حاجة
+gets broken.",0.7142857143,English 67–100%,لو أنا مكانها دلوقتي كنت جريت بكل قوتي لحد ما حاجه تروح مكسوره.,If I were him I would put in everything now and go until something broke.,2357
+"ابتدا يصلي
+in a mechanical way
+من غير ما
+even
+يفكر.",0.5454545455,Arabic 34–66%,"He commenced
+يصلي بشكل تلقائي من غير ما يفكر.",0.2222222222,English 0–33%,ابتدا يصلي بشكل تلقائي من غير ما يفكر.,He commenced to say his prayers mechanically.,2370
+"بعد ما خلص صلا ومزاجه اتحسن جدا
+even though
+لسه بيتألم ويمكن بان أكتر من الأول، سند ضهره على
+wood
+بوز المركب وابتدا من غير ما إحنا نفكر يشتغل على
+fingers
+إيده الشمال.",0.8787878788,Arabic 67–100%,"With his prayers done,
+ومزاجه اتحسن جدا،
+but
+لسه بيتألم
+maybe
+أكتر من الأول،
+he leaned
+على خشب بوز المركب
+and started,
+من غير ما يفكر, يشتغل على صوابع إيده الشمال.",0.3225806452,English 0–33%,بعد ما خلص صلا ومزاجه التحسن كثير على الرغم من انه لسه بيتألم ويمكن بان اكثر من الأول سند ضهره على خشب بوز المركب وابتدا من غير حنا ما يفكر يشتغل على صوابع ايده الشمال.,"With his prayers said, and feeling much better, but suffering exactly as much, and perhaps a little more, he leaned against the wood of the bow and began, mechanically, to work the fingers of his left hand.",2377
+"بس لو أكلته وهو
+fresh
+كفاية، مش ها يبقى
+bad.",0.8,Arabic 67–100%,"But if I
+أكله وهو طازه
+enough, he won't
+يبقى وحش.",0.5454545455,English 34–66%,بس لو أكلته وهو طازه مش ها يبقا وحش.,But if I eat him fresh enough he won't be bad.,2380
+"ما افتكرش إني اقدر
+endure
+حاجة زي كده أو الـ
+loss
+بتاع العين أو العينين الاتنين و أكمل أ
+fight
+زي الـ
+fighting cocks
+بيعملوا.",0.8,Arabic 67–100%,"I don't think
+إني اقدر أتحمل كده أو الـ
+loss
+بتاع العينين و أستمر أقاتل زي ما الـ ديكة بتعمل.",0.2,English 0–33%,ما افتكرش هاتحمل حاجه زي كده لو تنقلع لي عين او العنين الاتنين واستمر في المصارعة زي ما الديوك بتعمل.,I do not think I could endure that or the loss of the eye and of both eyes and continue to fight as the fighting cocks do.,2404
+"تفتكر الـ
+great DiMaggio
+كان هيستمر مع الـ
+fish
+كل الـ
+time
+ده زي ما أنا عملت؟",0.7647058824,Arabic 67–100%,"Do you believe
+ديماجيو العظيم
+would stay
+مع السمكة دي كل الـ
+time
+زيي؟",0.4285714286,English 34–66%,تفتكر دي ماجيو العظيم كان هيستمر مع السمكه دي الوقت ده كله زي ما عملت ؟,Do you believe the great DiMaggio would stay with a fish as long as I will stay with this one? he thought.,2408
+"قعدو يوم وليله كاملين بـ
+el elbows
+بتاعتهم فوق الأول على الـ
+chalk line
+على الترابية ودراعتهم لفوق وإيديهم
+gripped tight
+في بعضها جامد.",0.75,Arabic 67–100%,"They spent one day and one night
+ودرعاتهم فوق الـ
+table
+وعلى الترابية وإيديهم مكلبشة في بعضها جامد.",0.4444444444,English 34–66%,قعدو يوم وليله كاملين بكيمانهم فوق الاول بالطباشي على الترابية دراعتهم لفوق وايديهم مكلبشه في بعضها جامد.,They had gone one day and one night with their elbows on a chalk line on the table and their forearms straight up and their hands gripped tight.,2412
+"قرر إنه ممكن يهزم
+any
+حد لو كان نفسه أوي يهزمه، لكنه قرر إنه ده مش كويس عشان دراعه اليمين اللي محتاجه في
+fishing.",0.9166666667,Arabic 67–100%,"He decided
+إنه ممكن يهزم
+anyone if he wanted
+قوي
+and he decided
+إنه ده مش كويس لعشان دراعه اليمين اللي بيحتاجه في الصيد.",0.375,English 34–66%,قرر إنه ممكن يهزم أي حد لو كان نفسه أوي يهزمه لكنه قرر انه ده مش كويس عشان دراعه اليمين اللي محتاجه في الصيد.,He decided that he could beat anyone if he wanted to badly enough and he decided that it was bad for his right hand for fishing.,2429
+"دلوقتي لازم أريح
+hour
+وأجس
+if
+هو لسه
+solid
+و
+steady
+قبل ماأرجع لورا في أخر الـ
+boat
+وساعتها أقرر وأعمل اللي عليا.",0.7826086957,Arabic 67–100%,"Now I need to rest
+ساعة وأحس
+if
+هو لسه جامد ومنتظم
+before I move
+لورا في آخر المركب وساعتها أقرر وأعمل اللي عليا.",0.375,English 34–66%,دلوقتي لازم أريح ساعه وأجس ايقاعها اذا كان لسه جامد ومنتظم قبل ماأرجع لورا في أخر المركب وساعتها أقرر وأعمل اللي عليا.,Now I will rest an hour more and feel that he is solid and steady before I move back to the stem to do the work and make the decision.,2481
+"حط رجله على الـ
+fish
+وراح فاتح بطنه
+quickly
+من طرف الـ
+lower jaw.",0.7142857143,Arabic 67–100%,"He put
+رجله على الدرفيل وراح
+slit
+بطنه بسرعة من طرف الفك التحتاني.",0.2307692308,English 0–33%,حط رجله على الدرفيل وراح فاتح بطنه بسرعه من طرف الفك التحتاني.,He put one of his feet on the fish and slit him quickly from the vent up to the tip of his lower jaw.,2500
+"رما اللي اتبقا من الـ
+dolphin
+في البحر وبص في الـ
+water
+عشان يشوف لو كان فيه أي
+swirl.",0.8421052632,Arabic 67–100%,"He slid
+اللي اتبقا من الدرفيل
+overboard and
+بص في الميه
+to see
+لو فيه أي دوامات.",0.3529411765,English 34–66%,رما اللي اتبقا من الدرفيل في البحر وبص في الميه عشان يشوف لو كان فيه أي دوامات.,He slid the carcass overboard and looked to see if there was any swirl in the water.,2507
+"فكر، لو كان عندي مخ كنت
+splashed
+مية البحر على بوز الـ
+boat
+وكانت هتستنشف وتعمل شوية
+salt.",0.8333333333,Arabic 67–100%,"If I had brains
+كنت رشيت مية البحر على الـ
+bow all day
+وتستنشف وتعمل ملح,
+he thought.",0.5,English 34–66%,فكر، لو كان عندي مخ كنت رشيت مية البحر على بوز المركب وكانت هستنشف وتعمل شوية ملح.,"If I had brains I would have splashed water on the bow all day and drying, it would have made salt, he thought.",2517
+"لو الـ
+line
+استرخت وأنا نايم، إيدي الشمال هاتصحيني لما
+it goes out
+مني.",0.7142857143,Arabic 67–100%,"If it relaxes
+وأنا نايم,
+my left hand will wake me
+لما الحبل يتشد مني.",0.6,English 34–66%,لو استرخت وأنا نايم إيدي الشمال هاتصحيني  لما الحبل يتشد مني.,If it relaxes in sleep my left hand will wake me as the line goes out.,2526
+"بعد كده ابتدا يحلم بالـ
+long yellow beach
+وشاف أول الـ
+lions
+نازلة قبل المغرب، وبعدين وراهم الـ
+other lions
+، وهو ريح دقنه على الخشب بتاع بوز الـ
+boat
+، والـ
+boat
+كانت
+anchored
+ساعة نسيم المغرب واستنى يشوف لو فيه
+lions
+تانية وكان مبسوط.",0.7826086957,Arabic 67–100%,"After that he began to dream
+بالشاطئ الأصفر الطويل
+and he saw
+أول الأسود تنزل قبل المغرب
+and then
+وراهم الأسود التانية،
+and he rested his chin
+على الخشب بتاع بوز المركب
+where the ship
+كانت راسية وقت نسيم المغرب واستنى يشوف لو فيه أسود تانية،
+and he was happy.",0.46,English 34–66%,وبعد كده ابتدا يحلم بالشاطئ الأصفر الطويل وشاف أول الأسود نازله قبل المغرب وبعدين وراهم الأسود التانيه وهو ريح دقنه على الخشب بتاع بوز المركب، والمركب كانت راسيه ساعة نسيم المغرب واستنا يشوف لو كان فيه أسود تانيه كان مبسوط.,After that he began to dream of the long yellow beach and he saw the first of the lions come down onto it in the early dark and then the other lions came and he rested his chin on the wood of the bows where the ship lay anchored with the evening off-shore breeze and he waited to see if there would be more lions and he was happy.,2531
+"كان فقد الإحساس في إيده الشمال، وبكل قوته حاول يفرمل الـ
+rope
+بإيده اليمين بس الـ
+line
+كان خارج بسرعة على بره.",0.9090909091,Arabic 67–100%,"He had no feeling
+في إيده الشمال,
+but he braked
+بكل قوته بإيده اليمين و الـ
+rope
+كان خارج بسرعة.",0.4,English 34–66%,كان فقد الإحساس في إيده الشمال، وبكل قوته حاول يفرمل الحبل بإيده اليمين بس الحبل كان خارج بسرعه على بره .,He had no feeling of his left hand but he braked all he could with his right and the line rushed out.,2534
+"وبعدين كان على
+his knees
+وبعدين
+slowly
+وقف على رجليه.",0.7,Arabic 67–100%,"Then he was
+على ركبته وبعدها قام
+slowly
+على رجليه.",0.4,English 34–66%,وبعدين سند على ركبته وببطء وقف على رجليه.,Then he was on his knees and then he rose slowly to his feet.,2543
+"كانت بتشرق لتالت مره من ساعة ما خرج للصيد و
+in that moment
+السمكه ابتدت تلف وتدور.",0.8235294118,Arabic 67–100%,"The sun was rising for the third time since he had
+خرج للصيد
+when the
+السمكه
+started to circle.",0.8421052632,English 67–100%,كانت بتشرق لتالت مره من ساعة ما خرج للصيد وفي اللحظه دي السمكه ابتدت تلف وتدور.,The sun was rising for the third time since he had put to sea when the fish started to circle.,2571
+"كان عادي إن ده يحصل مع الـ
+tension
+وهو بيشد في الـ
+line.",0.8461538462,Arabic 67–100%,"They were normal
+مع الـ توتر وهو بيشد في الحبل.",0.3,English 0–33%,كان عادي إن ده يحصل مع التوتر وهو بيشد في الحبل.,They were normal at the tension that he was pulling on the line.,2585
+"ده ممكن يخليه
+jump
+بس أنا أفضل انه يفضل
+circling
+دلوقتي.",0.8181818182,Arabic 67–100%,"It might
+يخليه ينط
+though
+وأفضل
+he
+يفضل يلف ويدور.",0.4,English 34–66%,ده ممكن يخليها تنط بس أنا أفضل انها فضل تلف وتدور.,It may make him jump though and I would rather he stayed circling now.,2591
+"لازم تصمد،
+don't think about
+أي حاجة تانية.",0.625,Arabic 34–66%,"You have to
+تصمد، ماتتكلمش عنها خالص.",0.4285714286,English 34–66%,لازم تصمد ماتفكرش في أي حاجه تانيه .,You have to last. Don't even speak of it.,2600
+"بعد لفة أو لفتين كمان
+the fish
+دي هتكون بتاعتي.",0.8,Arabic 67–100%,"After two or three
+لفات كمان, السمكة دي
+will be mine.",0.6363636364,English 34–66%,وبعد لفه أو لفتين كمان السمكه دي هتكون بتاعتي .,Then in two or three turns more I will have him.,2605
+"البرنيطه القش كانت راجعه لورا على أخر راسه، وراح غايص عند الـ
+bow
+مع شدة الـ
+line
+وحس إن الـ
+fish
+بتلف وراجعه.",0.8695652174,Arabic 67–100%,"His straw hat was all the way back
+على أخر راسه
+and he sank down
+عند بوز المركب مع شدة الحبل وحس إن السمكه
+turning.",0.52,English 34–66%,البرنيطه القش كانت راجعه لورا على أخر راسه، وراح غايص عند بوز المركب مع شدة الحبل وحس إن السمكه بتلف وراجعه.,His straw hat was far on the back of his head and he sank down into the bow with the pull of the line as he felt the frsh turn.,2606
+"فكر، خليكي شغاله يا
+fish
+، وأنا هأخدك عند الـ
+turn.",0.8181818182,Arabic 67–100%,"You work now
+، يا سمكه،
+and I'll take you
+عند اللفه.",0.5833333333,English 34–66%,فكر، خليكي شغاله يا سمكه، وأنا هأخدك عند اللفه.,"You work now, fish, he thought.  I'll take you at the turn.",2607
+"شافه في الأول كأنه
+shadow
+، وقعد وقت طويل جداً عقبال ما عدا من تحت الـ
+boat
+لدرجة إنه ما صدقش الـ
+length
+بتاعه.",0.875,Arabic 67–100%,"He saw him first
+كأنه خيال،
+and it took so long to pass
+من تحت المركب
+that he couldn’t believe
+طوله.",0.7142857143,English 67–100%,في الأول شافها كما لو إنها كانت خيال قعد وقت طويل عقبال ما عدا من تحت المركب لدرجة انه ما صدقش طولها.,He saw him first as a dark shadow that took so long to pass under the boat that he could not believe its length.,2611
+"في كل لفه هادية ومن غير ما تحرك الـ
+fish
+سطح البحر كان بيرجع له
+line
+تاني منها، وكان متأكد إنه بعد
+two
+لفات كمان هيجيله
+chance
+إنه يستخدم الـ
+harpoon
+فيها.",0.84375,Arabic 67–100%,"On each calm
+لفه وهو مش بيحرك السمكة،
+he was gaining
+حبل تاني منها,
+and he was sure
+إنه بعد
+two
+لفات كمان
+he would get the
+فرصة
+to
+يغرز الشوكة فيها.",0.5,English 34–66%,في كل لفه هاديه ومن غير ما تحرك السمكه سطح البحر كان بيرجع له حبل تاني منها وكان من انه بعد لفتين ها تجيله الفرصه إنه يغرز الشوكه فيها.,On each calm placid turn the frsh made he was gaining line and he was sure that in two turns more he would have a chance to get the harpoon in.,2618
+"الصياد العجوز شد بكل قوته عشان
+bring it closer
+ليه.",0.7,Arabic 67–100%,"The old man
+شد بكل قوته
+to
+يقربها منه.",0.4444444444,English 34–66%,الصياد العجوز شد بكل قوته عشان يقربها منه.,The old man pulled on him all that he could to bring him closer.,2624
+"بس بعد ما استجمع كل
+his strength
+قبل ما الـ
+fish
+تيجي جنب المركب ووقع عليها بكل قوته، السمكة
+pulled
+وبعدين عدلت نفسها وعامت بعيد.",0.84,Arabic 67–100%,"But after he put
+كل قوته وبدا يسحب قبل ما الـ
+fish
+تيجي جنب المركب،
+the fish
+سحبت نص الطريق وبعدها عدلت نفسها وعامت بعيد.",0.28,English 0–33%,بس بعد ما استجمع كل قوته قبل ما السمك ايجي غزا المركب وقعاء بها بكل قوته راحت السمكة ساحبه لبعيد وعدلت نفسها وعامت بعيد .,"But when he put all of his effort on, starting it well out before the fish came alongside and pulling with all his strength, the fish pulled part way over and then righted himself and swam away.",2627
+"السمكة عدلت نفسها تاني وـ
+tail
+الكبير بيلف في الـ
+air
+وسبحت
+slowly.",0.7692307692,Arabic 67–100%,"The fish
+عدلت نفسها وسبحت
+off slowly
+وديلها الكبير كان
+weaving
+في الهوا.",0.3846153846,English 34–66%,بس السمكه عدلت نفسها تاني وسبحت ببطء وديلها الكبير بيلف في الهوا.,The frsh righted himself and swam off again slowly with the great tail weaving in the air.,2636
+"ابتدا يشد الـ
+fish
+عشان يخليها جنب المركب ويدخل الـ
+line
+في الـ
+gills
+ويطلعه من الـ
+mouth
+ويثبت راسها جنب الـ
+bow.",0.7826086957,Arabic 67–100%,"He started to
+يشد السمكة
+to have it
+جنب المركب
+so he could pass
+الحبل في الـ
+gills
+ويطلعه من حنكها ويثبت راسها جنب الـ
+bow.",0.4615384615,English 34–66%,وابتدا يشد السمكه عشان يخليها بحزا المركب ويدخل الحبل في الخياشيم ويطلعه من حنكها ويثبت راسها جنب بوز المركب.,He started to pull the fish in to have him alongside so that he could pass a line through his gills and out his mouth and make his head fast alongside the bow.,2649
+"فكر، بيتهيألي حسيت بقلبها لما ضغطت على الـ
+harpoon shaft
+مره تانيه.",0.8333333333,Arabic 67–100%,"I think
+حسيت بقلبها لما
+I pushed
+على الشوكه التانيه.",0.4,English 34–66%,فكر، بيتهيألي حسيت بقلبها لما ضغطت على الشوكه مره تانيه.,"I think I felt his heart, he thought. When I pushed on the harpoon shaft the second time.",2651
+"قطع الـ
+rope
+وبعدين راح لآخر الـ
+boat
+عشان يلف الـ
+rope
+حوالين الـ
+tail.",0.7333333333,Arabic 67–100%,"He cut
+الـ حبل
+then and went
+لآخر الـ مركب عشان يلف الـ
+rope
+حوالين الديل.",0.375,English 34–66%,قطع الحبل وبعدين راح لآخر المركب عشان يلف الحبل حوالين الديل .,He cut the rope then and went astern to noose the tail.,2657
+"جايز يكون عندنا من غير ما نعرف
+about it.",0.7777777778,Arabic 67–100%,"Maybe we have them
+من غير ما نعرف.",0.5,English 34–66%,جايز يكون عندنا من غير ما نعرف.,Maybe we have them without knowing of it.,2663
+"قطع حتة حبل وربط بيها الفك التحتاني للسمكة بـ
+his bill
+عشان الـ
+mouth
+ما يفتحش والمركب تمشي
+as cleanly as possible.",0.6818181818,Arabic 67–100%,"He cut a piece of
+حبل وربط الفك التحتاني للسمكة بـ خشمها
+so
+الـ
+mouth wouldn’t open
+والمركب تمشي بسلام.",0.45,English 34–66%,قطع حتة حبل وربط بيها فك السمكه التحتاني بيوزها عشان خشمها ما يتفتحش والمركب تمشي بسلام.,He cut a piece of line and tied the fish's lower jaw against his bill so his mouth would not open and they would sail as cleanly as possible.,2666
+"كان فيه أكتر من
+dozen
+منهم وقعدو يتنططو ويرفسو زي
+sand fleas.",0.75,Arabic 67–100%,"There were
+أكتر من
+dozen and they jumped
+ويرفسو زي
+sand fleas.",0.6666666667,English 67–100%,كان فيه أكتر من دسته وقعدو يتنططو ويرفسو زي براغيت الرمل.,There were more than a dozen of them and they jumped and kicked like sand fleas.,2673
+"أنا خليتهم ينزفو ويتطهرو والـ
+salt water
+هتخليهم
+heal.",0.6666666667,Arabic 67–100%,"I bled
+هم
+clean
+و الـمية المالحه هتـ
+heal
+هم.",0.4,English 34–66%,أنا خليتهم ينزفو ويتطهرو والمية المالحه هتخليهم يخفو.,I bled them clean and the salt water will heal them.,2683
+"بس هما كانوا
+sailing
+جنب بعض في البحر والصياد الـ
+old man
+فكر
+let him bring me in
+لو كانت عايزه.",0.619047619,Arabic 34–66%,"But they were
+كانوا مسافرين جنب بعض في البحر والـ
+old man thought
+خليها تاخدني معاها لو كانت عايزه.",0.3157894737,English 0–33%,بس هما كان مسافرين جنب بعض في البحر والصياد العجوز فكر خليها تاخدني معاها لو كانت عايزه.,"But they were sailing together lashed side by side and the old man thought, let him bring me in if it pleases him.",2688
+"كان فيه
+cumulus clouds
+بيتجمعوا وفوقيهم
+cirrus
+خفيف وشفاف، ومن هنا عرف الصياد العجوز إن الـ
+breeze
+ها يستمر طول الليل.",0.8095238095,Arabic 67–100%,"There were
+سحاب بيتجمع ويتراكم
+and
+فوقيهم شوية
+cirrus
+خفيف
+so the old man
+عرف إن النسيم ها يستمر طول الليل.",0.380952381,English 34–66%,وكان فيه سحاب بيتجمع ويتراكم وفوقيهم سحاب خفيف وشفاف ومن هنا عرف الصياد العجوز إن النسيم ها يستمر طول الليل.,There were high cumulus clouds and enough cirrus above them so that the old man knew the breeze would last all night.,2691
+"جهز الشوكه بتاعة الصيد وربط الـ
+rope
+بيها وهو بيبص على الـ
+shark
+بيقرب.",0.8571428571,Arabic 67–100%,"He prepared
+الشوكه للصيد
+and made
+الـ
+rope fast while he watched
+القرش بيقرب.",0.6428571429,English 34–66%,جهز الشوكه بتاعة الصيد وربط الحبل باعها وهو بيبص على القرش بيقرب .,He prepared the harpoon and made the rope fast while he watched the shark come on.,2707
+"لكنه فكر، بس إنت استمتعت بـ
+killing
+الـ
+dentuso.",0.7777777778,Arabic 67–100%,"But you
+استمتعت
+killing
+القرش،
+he thought.",0.7142857143,English 67–100%,لكنه فكر، بس إنت استمتعت بقتل القرش.,"But you enjoyed killing the dentuso, he thought.",2755
+"مضغها ولاحظ إن الـ
+quality
+بتاعها كويس و الـ
+taste
+بتاعها حلو.",0.8333333333,Arabic 67–100%,"He chewed it
+ولاحظ إنها من نوع كويس و طعمها حلو.",0.2727272727,English 0–33%,مضغها ولاحظ انها من نوع كويس وطعمها حلو.,He chewed it and noted its quality and its good taste.,2763
+"قفلهم جامد عشان يستعدوا للـ
+pain
+اللي جاي وما يترددوش وفضل يراقب الـ
+shark
+بيقرب.",0.8666666667,Arabic 67–100%,"He closed them
+جامد
+so they could take
+الـ
+pain now
+وما
+flinch and kept watching
+الـ
+shark getting closer.",0.8,English 67–100%,وبعدين قفلهم جامد عشان يستعدو للألم اللي جاي وما يترددوش وفضل يراقب القرش بيقرب.,He closed them firmly so they would take the pain now and would not flinch and watched the sharks come.,2776
+"الصياد العجوز سحب الـ
+blade
+وضرب الـ
+shark in the
+نفس النقطه تاني.",0.6923076923,Arabic 67–100%,"The old man withdrew
+السكينة
+and
+ضرب
+the shark
+في نفس النقطه
+again.",0.6153846154,English 34–66%,الصياد العجوز سحب السكينه وضرب القرش في نفس النقطه تاني.,The old man withdrew the blade and punched the shark exactly in the same spot again.,2787
+"راح زانق دراع الـ
+tiller
+وثبت الـ
+sheet
+ومد إيده تحت آخر المركب وجاب الـ
+club.",0.8125,Arabic 67–100%,"He jammed
+دراع الدفه,
+made
+الشراع
+fast and reached
+تحت آخر المركب وجاب الشومه.",0.4285714286,English 34–66%,راح زانق دراع الدفه وثبت الشراع ومد إيده تحت أخر المركب وجاب الشومه .,"He jammed the tiller, made the sheet fast and reached under the stem for the club.",2820
+"كانت أصلا دراع مجداف
+broken
+واتكسر وقصه بالـ
+saw
+وطوله حوالي
+two and a half
+قدم.",0.625,Arabic 34–66%,"It was originally
+دراع مجداف
+from a broken
+مجداف قصه بالمنشار
+and made it about
+قدمين ونص.",0.5882352941,English 34–66%,كانت أصلا دراع مجداف إنكسر وقصها بالمنشار وطولها حوالي قدمين ونص .,It was an oar handle from a broken oar sawed off to about two and a half feet in length.,2821
+"المرة دي حس بالـ
+bone
+اللي في آخر النافوخ وضربه تاني في نفس الـ
+spot
+، والـ
+shark
+كان بيقطع الـ
+meat
+من جسم السمكة وهو في الـ
+last moments
+وراح غاطس بعديها في المية.",0.8285714286,Arabic 67–100%,"This time he felt
+العظمة اللي في آخر النافوخ وضربه
+again in the same spot while
+القرش كان بيقطع اللحمة
+sluggishly and slid
+تحت في المية.",0.5,English 34–66%,المره دي حس بالعضمه اللي في أخر النافوخ وضربه تاني في نفس النقطه والقرش كان بيقطع اللحمه من جسم السمكه وهو في الرمق الأخير وراح غاطس بعديها في الميه.,This time he felt the bone at the base of the brain and he hit him again in the same place while the shark tore the meat loose sluggishly and slid down from the fish.,2833
+"لو أنا بعيد قوي ناحية الشرق يبقى
+I will see
+النور من الشواطئ الجديدة.",0.7857142857,Arabic 67–100%,"If I'm too far
+ناحية الشرق
+I will see the lights
+من الشواطئ الجديدة.",0.6428571429,English 34–66%,لو أنا بعيد قوي ناحية الشرق يبقا هاشوف النور من الشواطئ الجديده .,If I am too far to the eastward I will see the lights of one of the new beaches.,2844
+"بس انا مستعد آخد شوية
+luck
+في أي شكل
+was
+وادفع اللي يقولو عليه.",0.8571428571,Arabic 67–100%,"I’m ready to take
+شوية حظ
+in any form
+وادفع
+whatever they say.",0.7692307692,English 67–100%,بس انا مستعد آخد شوية حظ في أي شكل كان وادفع اللي يقولو عليه.,I would take some though in any form and pay what they asked.,2872
+"كان باين في الأول زي الـ
+light
+في السما قبل الـ
+moon
+يبان.",0.8461538462,Arabic 67–100%,"They were only perceptible
+في الأول زي ضوء في السما قبل الـ
+moon
+يبان.",0.3571428571,English 34–66%,كان باين في الأول زي ضوء في السما قبل القمر ما يبان.,They were only perceptible at first as the light is in the sky before the moon rises.,2877
+"راح فاصل دراع الـ
+tiller
+من مكانه وقعد يضرب ويزقهم بيه وهو ماسكه بايديه الـ
+two hands
+ويطعن مرة والتانية.",0.85,Arabic 67–100%,"He jerked
+الـ
+tiller free
+من الـ
+rudder
+وقعد يضرب ويزقهم بيه وهو ماسكه بايديه والتانيه.",0.3125,English 0–33%,راح فاصل دراع الدفه من مكانه وقعد يضرب ويزقهم بيه وهو ماسکه، بایدیه الاتنين ويطعن مره والتانيه.,"He jerked the tiller free from the rudder and beat and chopped with it, holding it in both hands and driving it down again and again.",2886
+"الريح كانت بتزيد
+steadily
+لحد ما بقت
+blowing
+جامد دلوقتي.",0.8,Arabic 67–100%,"The breeze
+كانت بتزيد باستمرار لحد ما اشتدت جامد
+now.",0.3,English 0–33%,الريح كانت بتزيد باستمرار لحد ما اشتدت جامد دلوقتي.,The breeze had risen steadily and was blowing strongly now.,2909
+"القطة عدت من الناحية التانية،
+busy
+بمشاغلها، والصياد العجوز
+watched her
+وهيا ماشية.",0.7692307692,Arabic 67–100%,"The cat passed
+من الناحية التانية
+going about
+مشاغلها،
+and
+الراجل العجوز راقبها.",0.4615384615,English 34–66%,قطه عدت من الناحيه التانيه مشغوله بمشاغلها والصياد العجوز راقبها وهيا ماشيه .,A cat passed on the far side going about its business and the old man watched it.,2918
+"مسك الـ
+mast
+تاني وحطه على كتفه وابتدى يطلع ع الـ
+road.",0.8333333333,Arabic 67–100%,"He picked
+الصاري
+up and put it
+على كتفه
+and started
+يطلع ع الطريق.",0.5714285714,English 34–66%,مسك الصاري تاني وحطه على كتفه وابتدا يطلع ع الطريق.,He picked the mast up and put it on his shoulder and started up the road.,2920
+"بس اضطر يقعد
+five times
+قبل ما يوصل الكوخ بتاعه.",0.8,Arabic 67–100%,"He had to sit down
+خمس مرات
+before
+يوصل الكوخ بتاعه.",0.5454545455,English 34–66%,بس اضطر يقعد خمس مرات قبل ما يوصل الكوخ بتاعه.,He had to sit down five times before he reached his shack.,2921
+"خلي بيد ريكو يقطعها وبعدين نستخدمها في
+fish traps.",0.7777777778,Arabic 67–100%,"Let Pedrico chop it up
+وبعدين نعمل بيها فخاخ للسمك.",0.5,English 34–66%,خلي بيد ريكو يقطعها وبعدين نبقا نعمل بيها فخاخ للسمك .,Let Pedrico chop it up to use in fish traps.,2935
+"وسمكه تانيه تاني يوم، و
+third day
+سمكتين.",0.75,Arabic 67–100%,"On the second
+يوم و
+third
+يوم سمكتين.",0.5,English 34–66%,وسمكه تانيه تاني يوم؛ وثالت يوم سمكتين.,One the second and two the third.,2937
+"لازم تكون
+sharp
+وما تكونش من النوع اللي بيتكسر
+easily.",0.8,Arabic 67–100%,"It should be
+حامية وما تكونش من بتتكسر بسرعة.",0.3333333333,English 34–66%,لازم تكون حاميه وما تكونش من بيتكسر.,It should be sharp and not tempered so it will break.,2941
+"ارقد لك شويه يا أبويا. أنا هاجيب لك
+clean
+قميص.",0.9,Arabic 67–100%,"Lie down
+شويه يا أبويا
+and I will bring
+لك قميص نضيف.",0.5,English 34–66%,ارقد لك شويه يا أبويا. أنا هاجيب لك قميص نضيف.,"Lie down, old man,  and I will bring you your clean shirt.",2943
+"لما الولد خرج ونزل في الـ
+coral rock road
+المهري راح معيط تاني.",0.7692307692,Arabic 67–100%,"As the boy went out
+الـباب ونزل في الطريق الصخري كان بيعيط تاني.",0.3846153846,English 34–66%,لما الولد خرج ونزل في الطريق الصخري المرجاني المهري راح معيط تاني.,As the boy went out the door and down the worn coral rock road he was crying again.,2946
+"أنت عارف أنا لو كنت
+in her place
+كنت ضربتك بحاجة وجبت الـ
+girl
+دي من شعرها.",0.7647058824,Arabic 67–100%,"You know ana if
+كنت مكانها
+I would smash your face
+وجيب البنت دي من شعرها.",0.5625,English 34–66%,أنت عارف أنا لو كنت مكانها كنت ضربتك بحاجة وجيبت البنت دي من شعرها,"You know what, brother? If I were her, I'd smash your face and do the same to her.",720
+"لا، الحمد الله إن
+you’re in your place
+يا رئيفة.",0.6,Arabic 34–66%,"I’m glad
+أنت مش مكانها يا رئيفة.",0.2857142857,English 0–33%,لا، الحمد الله إن أنت مكانك يا رئيفة,"I'm glad you're not her then, Raeefa.",721
+"هو لو الواحد
+stuck
+في علاقة ومش عارف يخلص منها إزاي، يعمل ايه؟",0.9230769231,Arabic 67–100%,"If someone
+ورطان
+in a relationship
+ومش عارف
+gets out
+منها، يعمل ايه؟",0.5384615385,English 34–66%,هو لو الواحد ورطان في علاقة ومش عارف يخلص منها إزاي، يعمل ايه؟,"If someone is stuck in a relationship and wants to get out of it, what should he do?",731
+"دي لو ماتكلمتش معايا
+one day
+،
+I get worried
+عليها.",0.5454545455,Arabic 34–66%,"If she didn’t yell at me
+يوم واحد، أبقى قلقان عليها جدا.",0.5,English 34–66%,دي لو مزعقتليش يوم واحد، اقلق عليها,"If she stopped yelling at me, I'd be worried sick.",733
+"مش أنا شوفت الـ
+ghost
+اللي كنتوا بتتكلموا عنها.",0.8888888889,Arabic 67–100%,"I think
+أنا شوفت البنت العفريتة اللي كنتوا
+talking about.",0.4,English 34–66%,مش أنا شوفت البنت العفريتة اللي كنتوا بتتكلموا عنها,I think I saw the ghost that you all were talking about.,744
+"أنا مش
+the little cousin
+بتاعت زمان يا أبيه.",0.6666666667,Arabic 67–100%,"I'm not
+العيلة الصغيرة بتاعت زمان
+anymore.",0.4285714286,English 34–66%,أنا مش العيلة الصغيرة بتاعت زمان يا أبيه,I'm not that little cousin anymore.,746
+"لتلحق لعنتي
+on
+كل من يخالف
+my will.",0.625,Arabic 34–66%,"My curse shall befall
+كل من يخالف مشيئتي.",0.5,English 34–66%,لتحق لعنتي على كل من يخالف مشيئتي,My curse shall befall whoever goes against my will,761
+"هرب من الجواز بـ
+traveling
+والحرب وسط جنوده.",0.875,Arabic 67–100%,"He avoided
+الجواز
+by
+السفر والحرب مع جنوده.",0.375,English 34–66%,هرب من الجواز بالسفر والحرب وسط جنوده,He avoided marriage by traveling and waging war.,785
+"انت كلمتني اجي لك علشان
+you drop me off
+عند الهوتيل؟",0.6363636364,Arabic 34–66%,"Did you ask me
+أجي لك عشان تنزلني
+at the hotel?",0.6363636364,English 34–66%,انت كلمتني اجيلك علشان تنزلني عند الهوتيل؟,Did you ask me to come so you can drop me off at the hotel?,790
+"بحثي اللي بقاله سنين محدش مصدق فيه هيـ
+save the world.",0.7272727273,Arabic 67–100%,"My research
+اللي محدش صدق فيه
+for years
+هيـنقذ
+the world.",0.5454545455,English 34–66%,بحثي اللي بقاله سنين محدش مصدق فيه هينقذ العالم,My yearslong research that nobody believed would now save the world.,798
+"اسمع، لو ده الـ
+limping prince
+واللي في المعبد دي
+his beloved
+اللي أخوه اتجوزها، يبقى الـ
+incantation
+اللي علبة الكحل دي",0.7727272727,Arabic 67–100%,"Listen, if this
+هو الأمير الأعرج
+and
+الست اللي في المعبد هي
+his beloved
+اللي أخوه اتجوزها,
+then
+تعويذة علبة الكحل دي",0.3181818182,English 0–33%,اسمع، لو ده الأمير الأعرج واللي في المعبد دي حبيبته اللي اخوه اتجوزها، يبقى التعويذة اللي علبة الكحل دي,"Listen, if this is the limping prince and the woman in the temple is his beloved, whom his brother married, then the kohl incantation means",802
+"الملكة كا شي را مدفونة هنا في الـ
+burial hall
+في تابوت جرانيت أسود.",0.8571428571,Arabic 67–100%,"Queen Ka-she-ra is buried
+هنا في قاعة الدفن
+in a black granite
+تابوت.",0.6153846154,English 34–66%,الملكة كا شي را مدفونة هنا في قاعة الدفن في  تابوت جرانيت أسود,Queen Ka-she-ra is buried in the burial hall in a black granite coffin.,807
+"هو احنا فعلا
+save-na
+العالم من الـ
+curse
+يا رفعت؟",0.8,Arabic 67–100%,"Did we really
+انقذنا العالم من لعنة يا
+Refaat?",0.4444444444,English 34–66%,هو احنا فعلا انقذنا العالم من لعنة يا رفعت؟,"Did we really save the world from a curse, Refaat?",812
+"وطبعا في الـ
+issues
+العادية بتاعت الـ
+daily life.",0.6666666667,Arabic 67–100%,"And then you have
+المنغصات العادية بتاعت الحياة اليومية.",0.4444444444,English 34–66%,وطبعا في المنغصات العادية بتاعت الحياة اليومية,And then you have the little issues of daily life.,299
+"دي بقى مرحلة الـ
+calm before the storm.",0.5,Arabic 34–66%,"It's the
+مرحلة استهلال ما قبل الخازوق.",0.2857142857,English 0–33%,دي بقى مرحلة استهلال ما قبل الخازوق,It's the calm before the storm.,315
+"مش كفاية إن مامتك فاكرة إن أنا اللي
+gave you
+الأزمة القلبية؟",0.8333333333,Arabic 67–100%,"Your mom
+فاكرة إن أنا اللي جيبت لك
+heart attack
+؟",0.3636363636,English 34–66%,مش كفاية إن مامتك فاكرة إن أنا اللي جيبت لك الأزمة القلبية؟,Your mom thinks I gave you a heart attack.,321
+"أنا والله العظيم مش مصدق إنك
+base gamaa
+تتكلمي عن
+my mom
+من ساعة ما مشينا من هناك لحد دلوقتي.",0.8,Arabic 67–100%,"You haven't stopped
+تتكلمي عن أمي من أول ما مشينا من هناك لغاية دلوقتي.",0.2142857143,English 0–33%,أنا والله العظيم ما مصدق نفسي أنك قاعدة تتكلمي عن أمي من ساعة ما مشينا من هناك لغاية دلوقتي,You haven't stopped talking about my mom since we left her house.,331
+"اه، ما انا عارفة إن مافيش
+marriage
+بيخلى من الـ
+problems
+دي بس يعني الموضوع طول، بقالنا
+week.",0.8333333333,Arabic 67–100%,"Every marriage has
+مشاكل، بس هو
+been away
+لمدة أسبوع.",0.5,English 34–66%,اه، ما انا عارفة إن مافيش بيت بيخلى من المشاكل دي بس يعني الموضوع طول، بقالنا أسبوع,"Every marriage has problems, but he's been away for a week.",2958
+"طب سيبيني
+couple of days
+أشوف الموضوع ده.",0.625,Arabic 34–66%,"Give me
+كام يوم أشوف الموضوع ده.",0.2857142857,English 0–33%,طب سيبيني كام يوم أشوف الموضوع ده,Give me a couple of days.,351
+"لا،
+madam
+الدكتور هشام جوا، بس
+the power
+كان قاطع.",0.7,Arabic 67–100%,"Dr. Hisham’s madam is inside,
+بس النور
+was off.",0.7777777778,English 67–100%,لا مدام الدكتور هشام جوا، بس هو النور كان قاطع,Dr. Hisham's missus is inside. The power was off.,354
+"يا بنتي، هو مين اللي بيطفش الراجل من البيت؟ هي الـ
+wife.",0.9166666667,Arabic 67–100%,"Only the
+الست
+drives her husband away.",0.8571428571,English 67–100%,يا بنتي، هو مين اللي بيطفش الراجل من البيت؟ ما هي الست,Only the wife drives her husband away.,368
+"الشيخ حميدة بنفسه قرالك عليها الـ
+two suras:
+المعوذتين وسورة يس كاملة.",0.8333333333,Arabic 67–100%,"Sheikh Himida personally
+قرأ عليها المعوذتين وسورة يس كاملة.",0.3333333333,English 34–66%,الشيخ حميدة نفسه قرالك عليها المعوذتين وسورة يس كاملة.,Sheikh Himida has blessed it with his prayers.,387
+"سليم، لو ما
+handle
+ناهوش حيكون خطر جدا على المجتمع، الـ
+mini-society
+بتاع المدرسة طبعاً.",0.8666666667,Arabic 67–100%,"Salim, if
+ما
+handle
+توش,
+he'll be a real
+خطر على
+society, especially
+في الـ
+school.",0.625,English 34–66%,سليم لو مالحقناهوش حيبقى خطر جدا على المجتمع، المصغر بتاع المدرسة طبعا.,"Salim. If you don't handle him, he'll threaten society, the mini-society of our school.",393
+"مش اتفقنا إن احنا
+say
+لهم مع بعض؟",0.875,Arabic 67–100%,"Didn’t we
+نتفق إننا نقولهم
+together
+؟",0.4285714286,English 34–66%,مش اتفقنا ان احنا نقولهم مع بعض؟,That we'd tell them together?,408
+"كان لازم بقى تفكر في
+the kids
+قبل ما تاخد الـ
+big decision
+ده.",0.7142857143,Arabic 67–100%,"You should've thought
+عن العيال
+before
+ما تاخد القرار العظيم ده.",0.3636363636,English 34–66%,كان لازم بقى تفكر في العيال قبل ما تاخد القرار العظيم ده.,You should've thought about them before making that decision.,410
+"وبقولهالك أهو،
+if you don't pay
+تمن الغلطة اللي غلطتها، مابقاش أنا.",0.6666666667,Arabic 67–100%,"Hear me well
+، لو ما دفعتش تمن الغلطة اللي عملتها،
+you'll see.",0.3846153846,English 34–66%,وبقولهالك أهو لو مادفعتش تمن الغلطة اللي غلطتها، مابقاش أنا.,"Hear me well. I'll make you pay for what you did, you'll see.",415
+"أنتِ عارفة احنا مسمين الـ
+group
+دي إيه؟",0.875,Arabic 67–100%,"Do you know
+احنا بنسميهم إيه؟",0.5,English 34–66%,أنت عارفة احنا مسمين الشلة دي إيه؟,Do you know what we call them?,429
+"وأنا من أمتى مكنتش هنا,
+silly
+؟",0.8571428571,Arabic 67–100%,"When wasn't I
+يا ضايعة؟",0.6,English 34–66%,وأنا من أمتى مكنتش هنا يا ضايعة.,"When wasn't I, silly?",439
+"قولت لك ميت مرة إنه بيـ
+suck
+الـ
+life out of
+كل حاجة وأنت مصدقتنيش.",0.7333333333,Arabic 67–100%,"He just
+بيشفط الأكسجين من الجو وأنت مصدقتنيش.",0.25,English 0–33%,وقولت لك ميت مرة بيشفط الأكسجين من الجو وأنت مصدقتنيش,He just sucks the life out of everything.,443
+"بس عمري ما
+understood
+انتِ عمرك ما طقتيه ولا هو
+could stand you.",0.6923076923,Arabic 67–100%,"But I never
+فهمت ليه انتوا الاثنين ما كنتوش قادرين تطيقوا بعض.",0.25,English 0–33%,بس عمرك ما فهمت أنتي عمرك ما طقتيه ولا هو طاقك.,But I never understood why you two couldn't stand each other.,450
+"لا على فكرة،
+it's not
+فارقلي
+if he notices
+ولا لأ.",0.5454545455,Arabic 34–66%,"I don't care
+لو ياخد باله ولا لأ.",0.375,English 34–66%,لا على فكرة، مش فارقلي ياخد باله ولا لأ,I don't care if he notices or not.,461
+"ده بدل ما تشجعيها عشان تروح
+do the impossible
+قدامه في التراب لحد ما يحس بغلطته ويرجع.",0.8235294118,Arabic 67–100%,"You have to encourage her
+عشان تروح تتمرمغ قدامه لحد ما يحس بغلطته ويرجع.",0.3571428571,English 34–66%,ده بدل ما تشجعيها عشان تروح تتمرمغ قدامه في التراب لحد ما يحس بغلطته ويرجع,You have to encourage her to do the impossible and bring him back.,2973
+"طيب، طب وأنا هقعد في أنهي
+house
+؟",0.875,Arabic 67–100%,"But
+أنا هقعد في أي بيت؟",0.1666666667,English 0–33%,طيب، طب وأنا هقعد في أنهي بيت؟,But where will I be staying?,471
+"ولو احتاجتيني في أي حاجة،
+I'm
+موجود عشانك
+any time.",0.7,Arabic 67–100%,"If you need me
+في أي حاجة، أنا موجود عشانك
+any time.",0.5,English 34–66%,ولو احتاجتيني في أي حاجة، أنا موجود عشانك في أي وقت.,"If you need me, I'm here for you.",479
+لا أنا عارفة كويس أوي أنا بحب فيك إيه.,1.0,Arabic 67–100%,"I know
+كويس أوي أنا بحب فيك إيه.",0.25,English 0–33%,لا أنا عارفة كويس أوي أنا بحب فيك إيه,I know why I love you.,486
+"طب ما أنا طول عمري نفسي أنام
+on the left side.",0.6363636364,Arabic 34–66%,"I've always wanted to
+أنام على الجنب الشمال.",0.5,English 34–66%,طب ما أنا طول عمري نفسي أنام ع الجنب الشمال,I've always wanted to sleep on the left side.,490
+"ماتنساش تسلملي عليها قوي وتقولها إن احنا عاملين
+zucchini.",0.8888888889,Arabic 67–100%,"Don't forget to
+تسلملي عليها
+and tell her
+إننا طابخين كوسة.",0.5454545455,English 34–66%,ماتنساش تسلملي عليها أوي وقولها إن احنا طابخين كوسة,Give her my regards and tell her we're having zucchini,495
+"وعلى العكس، بعد الـ
+burial
+هتبقى الحكاية
+over
+وكل حاجة هتبقى
+more official.",0.6923076923,Arabic 67–100%,"The funeral
+هيخلي الموضوع يبان واقع أكتر زي كأن عليه ختم رسمي.",0.1666666667,English 0–33%,وعلى العكس، بعد الدفن هتبقى حكاية وخلصت، وكل حاجة هتاخد شكل رسمي أكثر.,"The funeral will bring it home to me, put an official seal on it, so to speak",2981
+"في الوقت ده، البواب دخل ووقف
+behind me.",0.75,Arabic 67–100%,"Just then
+البواب دخل ووقف ورايا.",0.3333333333,English 34–66%,في الوقت ده، البواب دخل ووقف ورايا.,Just then the keeper came up behind me.,3007
+"مش عارف إيه الـ
+gesture
+إللي أنا عملتها لكن هو وقف
+behind my chair.",0.7142857143,Arabic 67–100%,"I don't know
+إيه الحركة إللي عملتها,
+but
+بدل ما يمشي وقف ورايا.",0.3076923077,English 0–33%,مش عارف إيه الحركة إللي أنا عملتها لكن هو فضل واقف ورايا.,"I don't know whether I made some gesture, but instead of going he halted behind my chair .",3014
+"والممرضة كمان كانت موجودة في أخر الأوضة وديانا
+her back.",0.8,Arabic 67–100%,"The nurse was
+في آخر الأوضة وديانا ضهرها.",0.375,English 34–66%,والممرضة كمان كانت موجودة في أخر الأوضة وديانا ضهرها.,"The nurse was at the other end of the room, with her back to me.",3039
+"وكانوا كلهم على بعضهم
+ten
+، وكانوا بيتسحبوا من سكات في ال
+glare
+اللي بيعمي.",0.8666666667,Arabic 67–100%,"I counted
+عشرة
+in all
+،
+gliding almost soundlessly
+في النور اللي بيعمي.",0.5384615385,English 34–66%,وكانو كلهم على بعضهم عشرة. وكانو بيتسحبو من سكات في النور ده إللي بيعمي.,"I counted ten in all, gliding almost soundlessly through the bleak white glare.",3043
+"وماكانوش واخدين بالهم من اللي كانوا
+doing
+من كتر ما كانوا غرقانين في أفكارهم.",0.9285714286,Arabic 67–100%,"They were so absorbed
+في أفكارهم إنهم ماكانوش عارفين هما بيعملوا إيه.",0.3333333333,English 34–66%,وماكانوش واخدين بالهم من اللي بيعملوه من كتر ما كانو غارقانين في أفكارهم.,They were so much absorbed in their thoughts that they didn't know what they were up to.,3064
+"وكنت شامم ريحة الـ
+cool earth
+ومابقاش كابس عليا النوم
+any more.",0.6666666667,Arabic 67–100%,"I sniffed
+ريحة الأرض المندية وماكنتش كابس عليا الدوم خلاص.",0.2,English 0–33%,وكنت شامم ريحة الأرض المندية ومابقاش كابس عليا الدوم خلاص.,I sniffed the smells of the cool earth and found I wasn't sleepy any more.,3078
+"فروحتله الـ
+office
+وخلاني أمضي على شوية
+documents.",0.75,Arabic 67–100%,"I went to
+مكتبه وخلاني
+sign
+على بعض المستندات.",0.4444444444,English 34–66%,فروحتله المكتب. خلاني أمضي على شوية مستندات.,I went to his office and he got me to sign some document.,3081
+"عمال الدفن هنا وصلوا من شوية. هاطلب منهم ييجو يقفلوا الـ
+coffin.",0.9166666667,Arabic 67–100%,"The undertaker's men
+وصلوا من شوية، و
+they'll go to
+الـ
+mortuary
+يقفلوا النعش.",0.5,English 34–66%,عمال الدفن هنا بقالهم شوية. هاطلب منهم ييجو يقفلو النعش.,"The undertaker's men arrived some moments ago, and they will be going to the mortuary to screw down the coffin.",3083
+"ونبهني إن أنا وهو هنكون لوحدنا مع الـ
+nurse
+اللي في الـ
+duty.",0.8461538462,Arabic 67–100%,"Besides the nurse
+اللي في الـ خدمة،
+he told me he and I would be the only mourners.",0.7777777778,English 67–100%,ونبهني إن أنا وهو هنكون لوحدنا مع الممرضة إللي في الخدمة.,"Besides the nurse on duty, he told me, he and I would be the only mourners at the funeral.",3086
+"الشمس كانت خلاص ملت السما. وكانت بدأت تتقل على الأرض والـ
+temperature
+كانت بتعلى بسرعة.",0.9333333333,Arabic 67–100%,"The sky was already
+كله نور، والـ حرارة كانت بتعلى بسرعة.",0.3636363636,English 34–66%,الشمس كانت خلاص ملت السما. وكانت بدأت تتقل على الأرض والحرارة كانت بتعلى بسرعة.,"The sky was already a blaze of light, and the air stoking up rapidly",3103
+"وفي الوقت ده لاحظت إن
+Perez
+عنده
+slight limp
+كده.",0.7,Arabic 67–100%,"Only then I noticed
+إن
+Perez
+بيعرج شوية.",0.625,English 34–66%,وفي الوقت ده لاحظت إن بيريز بيعرج على خفيف.,Only then I noticed that Perez had a slight limp,3109
+"في نفس الوقت كان بيمسح رأسه بـ
+handkerchief
+كان ماسكه في
+left hand
+وهو بيرفع طرف الكاسكيتة بتاعته بـ
+right hand.",0.7619047619,Arabic 67–100%,"At that same
+الوقت
+he wiped
+رأسه بـ منديل كان في إيده الشمال وهو بيرفع الكاسكيتة بإيده اليمين.",0.2777777778,English 0–33%,في نفس الوقت كان بيمسح رأسه بمنديل كان ماسكه بايده الشمال وهو رافع طرف الكاسكيتة بتاعته بإيده اليمين.,"At that same time he wiped the crown of his head with a handkerchief that he held in his left hand, while with his right he tilted up his hat.",3114
+"فلفيت وشفت بيريز العجوز
+limping
+على بعد حوالي
+fifty yards
+ورانا.",0.7272727273,Arabic 67–100%,"Looking back,
+شفت بيريز العجوز
+was limping
+على بعد حوالي خمسين متر ورانا.",0.3076923077,English 0–33%,فلفيت وشفت بيريز العجوز على بعد حوالي خمسين متر ورانا.,"Looking back, I saw Perez limping along some fifty yards behind.",3115
+"وهي بقت نايمة فعلا على الـ
+raft
+في وقت ماأنا كنت لسا في الـ
+water.",0.8666666667,Arabic 67–100%,"Then she lay
+نايمة فعلا على بطنها فوق العوامة
+while I
+كنت لسا في الماية.",0.3333333333,English 34–66%,وهي بقت نايمة فعلا على بطنها فوق العوامة في وقت ماأنا كنت لسا في الماية.,"Then she lay flat on the raft, while I trod water.",3139
+"فرجعت شوية صغيرة لورا بس ماقالتش أي
+remark.",0.875,Arabic 67–100%,"She made no
+ملاحظة,
+though I thought
+إنها رجعت شوية لورا.",0.5454545455,English 34–66%,فرجعت شوية صغيرة لورا لكن ماقالتش أي ملاحظة.,"She made no remark, though I thought she shrank away a little.",3148
+"عواميد النور كانت بتخلي الأسفلت المبلول يلمع، والـ
+streetcar
+إللي كان بيعدي بشكل منتظم كان بيضيف لمعة على شعر بيبرق أو على
+smile
+أو على أنسيال فضة.",0.9259259259,Arabic 67–100%,"There were little pools of brightness
+تحت عواميد النور،
+and every now and then
+التروماي كان بيعدي ويخلي شعر بيبرق، أو يضيف لمعة على إبتسامة أو أنسيال فضة.",0.3928571429,English 34–66%,عواميد النور كانت بتخلي الأسفلت المبلول يلمع، والتروماي إللي كان بيعدي بشكل منتظم كان بيضيف لمعة على شعر بيبرق، أو على إبتسامة أو على أنسيال فضة.,"There were little pools of brightness under the lamps, and now and then a streetcar passed, lighting up.",3192
+"وأنا كلت أول، واحد، سندت ونطيت
+flying jump.
+وبعدها ساعدت امانويل إنه يقعد
+beside me.",0.7333333333,Arabic 67–100%,"I took a flying jump
+، نطيت طيران، وساعدت
+Emmanuel
+إنه يقعد جمبي.",0.4615384615,English 34–66%,وأنا كلت أول، واحد، سندت ونطيت طيران. وبعدها ساعدت امانويل انه يقعد.,"I took a flying jump, landed safely, and helped Emmanuel to scramble in beside me.",3205
+"وكان عنده
+reddish blotches
+في وشه وشعره كان
+towy
+وخفيف أوي.",0.7272727273,Arabic 67–100%,"His towy
+شعر
+has gone very thin,
+وكمان عنده بقع محمرة على وشه.",0.4615384615,English 34–66%,وكان عنده قشر محمر في وشه وشعره كان أصفر وخفيف أوي.,"His towy hair has gone very thin, and he has reddish blotches on his face.",3217
+"عشان كده، ماعنديش أي
+reason
+يخليني ماكلموش.",0.8571428571,Arabic 67–100%,"So, really
+ماعنديش أي سبب يخليني
+freeze him off.",0.5555555556,English 34–66%,شان كده، ماعنديش أي سبب يخليني ماكلموش.,"So, really I've no reason for freezing him off.",3230
+"وأنا كنت بأسمعه من غير ما
+I talk.",0.75,Arabic 67–100%,"I just listened
+من غير ما أتكلم.",0.4285714286,English 34–66%,وأنا كنت بأسمعه من غير ما اتلكم.,"I just listened, without speaking.",3250
+"فقلتله إننا مش ممكن أبدا نعرف
+how to act
+في الحالات دي، لكن أنا متفهم إنه عايز يعاقبها.",0.8333333333,Arabic 67–100%,"I told him
+إننا مش ممكن نكون متأكدين أتصرف إزاي في الحالات دي،
+but I understood
+إنه عايزها تتعاقب.",0.3157894737,English 0–33%,فقلتله إننا مش ممكن أبدا نعرف، لكن أنا متفهم إنه عايز يعاقبها.,"I told him one could never be quite sure how to act in such cases, but I quite understood his wanting her to suffer for it.",3260
+"لكن ريمون قالي إنه كان مش قادر
+write
+الجواب اللي محتاجه وفكر فيا عشان أنا اللي أكتبه.",0.9411764706,Arabic 67–100%,"But Raymond told me
+إنه مش قادر يكتب
+the letter
+اللي محتاجه، وفكر فيا عشان أكتبه له.",0.3529411765,English 34–66%,لكن ريمون قالي إنه كان حاسس إنه مش يقدر يكتب الجواب إللي محتاجه وإنه فكر فيا عشان أنا إللي أكتبه.,"But, Raymond told me, he didn't feel up to writing the kind of letter that was needed, and that was where I could help.",3264
+"وروحت السينما مرتين مع إيمانويل اللي مش دايمًا بيفهم
+what's happening
+على الـ
+screen
+وساعتها بابقى لازم أشرحله.",0.8333333333,Arabic 67–100%,"I went to the cinema
+مرتين مع إيمانويل اللي مش دايمًا بيفهم اللي بيحصل
+on the screen and
+بيسألني أشرحله.",0.45,English 34–66%,وروحت السينما مرتين مع إيمانويل إللي مش دايما بيفهم إللي بيحصل على الشاشة. فساعتها بابقى لازم أشرحله.,"I went to the pictures twice with Emmanuel, who doesn't always understand what's happening on the screen and asks me to explain it.",3280
+"وشكل صدرها المشدود كان واضح من تحت الهدوم، ولون جلدها الـ
+suntanned
+كان مخلّي وشها زي الـ
+flower.",0.8888888889,Arabic 67–100%,"You could see
+صدرها المشدود
+under her clothes, and
+لون وشها كان زي الوردة
+after tanning in the sun.",0.6315789474,English 34–66%,وشكل صدرها المشدود كان باين من ورا هدومها ولون جلدها إللي إسمر من الشمس كان مخلي وشها زي الورد.,"One could see the outline of her firm little breasts, and her sun-tanned face was like a velvety brown flower.",3283
+"ركبنا الأوتوبيس ورحنا على
+beach
+متحاوط بالصخور وبـ
+fields
+قصب كانت ممدودة على طول حدوده من ناحية البر وكان على بعد كام
+kilometer
+من مدينة الجزاير.",0.8846153846,Arabic 67–100%,"We took the bus
+وروحنا على شط متحاوط بالصخور وعليه قصب على طول حدوده من ناحية البر وكان على بعد شوية كيلومتر من مدينة الجزاير.",0.16,English 0–33%,ركبنا أوتوبيس وروحنا على شط متحاوط بالصخور وبمزارع القصب إللي كانت ممدودة على طول حدوده من ناحية البر وكان على بعد كام كيلومتر من مدينة الجزاير.,"We took the bus and went to a beach I know, some miles out of Algiers. It's just a strip of sand between two rocky spurs, with a line of rushes at the back, along the tide line.",3284
+"الست كانت لسه
+screaming
+وريمون كان لسه بيضربها.",0.875,Arabic 67–100%,"The woman was still
+بتصوت وريمون
+was still
+بيضربها.",0.6666666667,English 67–100%,الست كانت لسه بتصوت وريمون كان لسه بيضربها.,The woman was still screaming and Raymond still knocking her about.,3297
+"قلتله إني
+I feel
+إنها خلاص أخدت
+her punishment
+وإنه المفروض يبقى
+happy.",0.6153846154,Arabic 34–66%,"I told him
+إنت علمتها درس وخلاص وده اللي كنت عايزه، مش كده؟",0.2307692308,English 0–33%,قلتله إني بيتهيألي إنها خلاص أخدت عقابها وإنه المفروض يبقى مبسوط.,"Well, I said, ""you taught her a lesson, all right, and that's what you wanted, isn't it?""",3313
+"أنا أدفع فلوس
+for a mutt
+زي ده؟ ياه!",0.6666666667,Arabic 67–100%,"Is it likely
+إني أدفع فلوس عشان الرمة ده؟",0.3333333333,English 34–66%,أدفع فلوس عشان الرمة ده. ياه !,Is it likely I'd give money for a mutt like that?,3331
+"كنت عايز أقفل السكة على طول عشان كنت عارف إن الـ
+employer
+بتاعي ماكانش بيحب إننا ييجيلنا
+phone calls
+من المدينة.",0.8571428571,Arabic 67–100%,"I wanted to hang up
+على طول
+because I knew
+إن صاحب الشغل
+doesn't like us getting
+تليفونات
+from
+المدينة.",0.65,English 34–66%,كنت عايز أقفل السكة على طول عشان كنت عارف إن صاحب الشغل ماكانش بيحب إننا ييجيلنا تليفونات من المدينة.,"I'd have liked to hang up at once, as my employer doesn't approve of my using the office phone for private calls.",3339
+"الموضوع ده كان هيسمحلي أعيش في باريس وكمان أ
+travel
+جزء من السنة.",0.9230769231,Arabic 67–100%,"And, of course, you could
+تسافر
+about
+فرنسا
+for some months in the year.",0.8571428571,English 67–100%,الموضوع ده كان هيسمحلي أعيش في باريس وكمان أسافر جزء من السنة.,"And, of course, you could travel about France for some months in the year.",3346
+"لكن لما اضطريت أسيب دراستي،
+I realized
+بسرعة جدًا إن كل ده كان فعلا
+futile.",0.8,Arabic 67–100%,"But when I had to
+أسيب دراستي,
+I very soon
+فهمت إن كل ده كان
+pretty useless.",0.5882352941,English 34–66%,لكن لما إضطريت أسيب دراستي، فهمت بسرعة جدا إن كل ده ماكانش له أهمية حقيقية.,"But, when I had to drop my studies, I very soon realized all that was pretty futile.",3350
+"وساعتها كلمتها على الـ
+proposal
+بتاع صاحب الـ
+job
+وماري قالتلي إنها
+herself
+تحب تشوف باريس.",0.8125,Arabic 67–100%,"I mentioned
+الـ عرض بتاع
+my employer
+،
+and
+ماري
+said she’d love to go to Paris.",0.7058823529,English 67–100%,وساعتها كلمتها على العرض بتاع صاحب الشغل وماري قالتلي إنها نفسها تشوف باريس.,"I then mentioned the proposal made by my employer, and Marie said she'd love to go to Paris.",3358
+"بعدها قامت ولبست الـ
+jacket
+بتاعها بنفس الـ
+gestures
+الـ
+robot-like
+ومشيت بسرعة.",0.7692307692,Arabic 67–100%,"Then she got up
+ولبست الجاكت بتاعها بنفس الحركات المحددة ومشيت برا الـ
+restaurant
+بسرعة.",0.3333333333,English 34–66%,بعدها قامت ولبست الجاكت بتاعها بنفس الحركات المحددة وبشكل أوتوماتيك ومشيت.,"Then she rose, put on her jacket again with the same abrupt, robot-like gestures, and walked briskly out of the restaurant.",3375
+"بما إن أنا ماكانش عندي أي حاجة أعملها، قررت أخرج وأمشي وراها
+for a while.",0.8,Arabic 67–100%,"Having nothing to do
+، مشيت وراها شوية.",0.5,English 34–66%,بما إن أنا ماكانش عندي حاجة أعملها، خرجت أنا كمان ومشيت وراها فترة.,"Having nothing better to do, I followed her for a short distance.",3376
+"وسأل إذا كان ممكن يعرف ده من
+police station
+، قالوله إنهم مش بيحتفظوا بالحاجات دي عشان بتحصل كل يوم.",0.9,Arabic 67–100%,"When he asked
+إذا كان في فايدة يروح الـ
+police station
+، ردوا عليه وقالوا إنهم مش عندهم وقت يخلوا
+records
+عن
+stray dogs
+اتدعكت في الشارع.",0.2962962963,English 0–33%,وسأل إذا كان ممكن يعرف ده من قسم البوليس. ردو عليه وقالو إنهم مش بيحتفظو با للحاجات دي، عشان بتحصل كل يوم.,"When he asked them whether it was any use inquiring about it at the police station, they said the police had more important things to attend to than keeping records of stray dogs run over in the streets.",3381
+"كانت لابسة فستان
+linen
+أبيض وسيبة شعرها.",0.8571428571,Arabic 67–100%,"She was wearing
+فستان أبيض
+and her
+شعر
+was loose.",0.7,English 67–100%,كانت لابسة فستان كتان أبيض ومسيبة شعرها.,She was wearing a white dress and had her hair loose.,3398
+"قلتلها إن دول شوية
+Arabs
+متضايقين من ريمون.",0.875,Arabic 67–100%,"I explained
+إن الناس اللي هناك، العرب، عندهم
+grudge
+ضد ريمون.",0.2727272727,English 0–33%,قلتلها إن دول شوية عرب متضايقين من ريمون.,I explained that those Arabs across the way had a grudge against Raymond.,3415
+"والجو الهادي جاب لحد عندنا صوت موتور خفيف، وشوفنا
+fishing boat
+صغير جاي من بعيد أوي وكان ماشي براحته على البحر اللي بـيلمع.",0.9130434783,Arabic 67–100%,"Through the still air
+جالنا
+faint sound of
+موتور
+and we saw
+مركب صغير جاي من بعيد
+gliding quietly
+على البحر اللي بيلمع.",0.5217391304,English 34–66%,والجو الهادي جاب لحد عندنا صوت موتور خفيف. وشوفنا مركب صيد صغير جاي من بعيد أوي وكان ماشي براحته على البحر إللي بيلمع.,"Through the still air came the faint buzz of a motor engine and we saw a fishing boat very far out, gliding almost imperceptibly across the dazzling smoothness.",3424
+"صاحب ريمون كان عايش في
+wooden cabin
+على أطراف الـ
+beach.",0.7272727273,Arabic 67–100%,"Raymond's friend was
+ساكن في
+small wooden
+كابينة على الشط.",0.5,English 34–66%,صاحب ريمون كان عايش في كابينة خشب على أطراف الشط.,Raymond's friend owned a small wooden bungalow at the near end of the beach.,3427
+"ويمكن لأول مرة، فكرت إني هاتجوز
+seriously.",0.8571428571,Arabic 67–100%,"For the first time,
+يمكن
+I seriously
+فكرت إني هاتجوزها.",0.6,English 34–66%,ويمكن لأول مرة، فكرت إني هاتجوز بجد.,"For the first time, perhaps, I seriously considered the possibility of my marrying her.",3432
+"كان باين من بعيد إنه
+enormous
+، زي
+stranded whale.",0.7,Arabic 67–100%,"In the distance
+هو كان باين ضخم أوي، زي حوت على الشط.",0.25,English 0–33%,كان باين من بعيد إنه ضخم أوي.,"In the distance he looked enormous, like a stranded whale.",3441
+"ومددت جسمها ولزقته في جسمي، فالـ
+warmth
+بتاعت الـ
+two bodies
+وحرارة الـ
+sun
+خلوني أنام شوية.",0.7647058824,Arabic 67–100%,"Then she lay down
+جنبي، ومع
+warmth
+جسمينا وحرارة الشمس حسيت إني هنام شوية.",0.3571428571,English 34–66%,ومددت جسمها ولزقته في جسمي، فالحرارة بتاعت الإتنين، حرارة جسمها وحرارة الشمس خلوني أنام شوية.,"Then she lay down beside me, and what with the combined warmth of our bodies and the sun, I felt myself dropping off to sleep.",3447
+"لما رجعنا، ماسون كان واقف على الـ
+steps
+بتاع الـ
+bungalow
+بتاعه، وبينادي علينا
+to come.",0.75,Arabic 67–100%,"When we got back,
+ماسون
+was on the steps of his bungalow
+وبينادي علينا.",0.7857142857,English 67–100%,لما رجعنا، ماسون كان بينادي علينا فعلا.,"When we got back, Masson was on the steps of his bungalow, shouting to us to come.",3449
+"العرب كانوا بيمشوا
+quite slowly
+وبقوا فعلاً
+much nearer
+دلوقتي.",0.6,Arabic 34–66%,"Though the Arabs
+كانوا بيمشوا ببطء,
+they were
+فعلاً أقرب دلوقتي.",0.4545454545,English 34–66%,العرب كانو بيتقدمو ببطء وبقو فعلا أقرب كثير.,"Though the Arabs walked quite slowly, they were much nearer already.",3471
+"أنا وماسون بطأنا خطوتنا، وريمون راح دوغري
+to his man.",0.7,Arabic 67–100%,"Masson and I slowed down
+، وريمون راح دوغري ناحية الراجل بتاعه.",0.4166666667,English 34–66%,أنا وماسون بطأنا خطوتنا. وريمون راح دوغري ناحية الراجل بتاعه.,"Masson and I slowed down, while Raymond went straight up to his man.",3475
+"ودلوقتي الشمس كانت
+literally
+بتسيحنا. كانت الـ
+sunlight
+بتتكسر
+flakes
+على الرمل وعلى البحر.",0.7857142857,Arabic 67–100%,"It was like a
+فرن برا, والشمس بت
+splinter
+لحاجات نار على
+sand
+والبحر.",0.4285714286,English 34–66%,ودلوقتي الشمس كانت بتسيحنا. كانت بتتكسر حتت على الرمل وعلى البحر.,"It was like a furnace outside, with the sunlight splintering into flakes of fire on the sand and sea.",3495
+"والتاني كان لسه
+playing
+وهما الاتنين بيراقبوا كل حركة
+Raymond
+بيعملها.",0.8181818182,Arabic 67–100%,"The Arab with the reed
+كان لسه بيعزف وهم الاتنين كانوا
+watching
+كل حركة بنعملها.",0.4,English 34–66%,والثاني كان لسه بيعزف وهما الإتنين بيراقبو كل حركة ريمون بيعملها.,"The Arab with the reed went on playing, and both of them watched all our movements.",3505
+"وأنا، بحركة طبيعية، ضغطت على الـ
+revolver
+بتاع ريمون في جيب الـ
+jacket
+بتاعي.",0.8571428571,Arabic 67–100%,"Naturally, I gripped
+المسدس بتاع ريمون
+in
+جيب الجاكيت بتاعي.",0.4,English 34–66%,وأنا، بحركة طبيعية، ضغطت على المسدس بتاع ريمون في جيب الجاكيت بتاعي.,"Naturally, I gripped Raymond's revolver in the pocket of my coat.",3521
+"كنت واقف بعيد عنه بمسافة كويسة، حوالي
+ten meters
+، وكل شوية كنت بشوفه كـ
+blurred
+شكل بيتهز في الـ
+heat haze.",0.7727272727,Arabic 67–100%,"I was standing
+بعيد عنه
+around
+عشرة متر،
+and most of the time
+كنت شايفه
+blurred
+كده بيظهر ويختفي في الحر.",0.4761904762,English 34–66%,كنت بعيد عنه بمسافة كافية، على بعد حوالي عشرة متر. من لحظة للتانية كنت بالمح بصاته بين جفونه المقفولة نص نص.,"I was some distance off, at least ten yards, and most of the time I saw him as a blurred dark form wobbling in the heat haze.",3523
+"ساعتها ضربت
+four shots
+كمان على جثة مش بتتحرك، والطلقات كانت بتغوص فيها من غير
+any visible trace.",0.7222222222,Arabic 67–100%,"But I fired
+أربع طلقات
+more
+على جثة مش بتتحرك،
+and
+الطلقات مابانتش عليها أي أثر.",0.3125,English 0–33%,ساعتها ضربت أربع طلقات كمان على جثة مش بتتحرك، والطلقات كانت بتغوص فيها من غير ما يبان عليها.,"But I fired four shots more into the inert body, on which they left no visible trace.",3538
+"وزي مايكونو أربع دقات سريعة خبطتهم على باب الـ
+undoing
+بتاعي.",0.9090909091,Arabic 67–100%,"And each shot
+كان زي دقة جامدة على باب التعاسة بتاعي.",0.2727272727,English 0–33%,وزي مايكونو أربع دقات سريعة خبطتهم على باب التعاسة.,"And each successive shot was another loud, fateful rap on the door of my undoing.",3539
+"بعد تمن تيام حصل العكس، وال
+examining magistrate
+كان بيبصلي ب
+curiosity
+واضحة.",0.7692307692,Arabic 67–100%,"A week later,
+لما جابوني قدام الـقاضي التحقيق،
+I noticed
+إنو كان بيبصلي بفضول.",0.3571428571,English 34–66%,بعد تمن تيام حصل العكس، وقاضي التحقيق كان بيبصلي بفضول.,"However, when I was brought before the examining magistrate a week later, I noticed that he eyed me with distinct curiosity.",3543
+"وافقني وختم كلامه وقال إن الـ
+code
+معمول كويس.",0.8888888889,Arabic 67–100%,"He nodded
+وختم كلامه وقال إن القانون
+was all that could be desired.",0.6153846154,English 34–66%,وافقني وختم كلامه وقال إن القانون معمول كويس.,"He nodded, and agreed that the Code was all that could be desired.",3549
+"واستقبلني في أوضة الـ
+curtains
+مقفولة، وكان على الـ
+desk
+أبجورة واحدة كانت منورة الـ
+chair
+إللي قعدني عليه في الوقت اللي هو كان قاعد في الـ
+shadow.",0.8571428571,Arabic 67–100%,"It looked like
+أوضة عادية فيها ستاير مقفولة،
+with a single
+أبجورة
+on the
+مكتب.
+The light was
+بس على الكرسي اللي قعدني عليه، وسابه هو في الضل.",0.3928571429,English 34–66%,واستقبلني في أوضة ستايرها مقفولة، وكان على مكتبه أبجورة واحدة كانت منورة الكرسي إللي قعدني عليه في وقت ما هو فضل قاعد في الضل.,"was much like an ordinary sitting room, with curtained windows, and a single lamp standing on the desk. The room in which he interviewed me Its light fell on the armchair in which he'd had me sit, while his own face stayed in shadow.",3551
+"بس أنا جاوبته وقُلتله إني
+lately
+بطلت أحلل نفسي وإن الـ
+habit
+دي راحت مني وصعب إني أ
+help him in what he wants to know.",0.6153846154,Arabic 34–66%,"I answered that
+أنا بقالي فترة بطلت أحلل نفسي وإن العادة دي راحت مني ومش عارف أجاوبه.",0.1764705882,English 0–33%,بس أنا جاوبته بإن أنا بطلت أحلل نفسي وإن العادة دي راحت شوية مني وصعب إني أفيده في اللي هو عايز يعرفه.,"I answered that, of recent years, I'd rather lost the habit of noting my feelings, and hardly knew what to answer.",3558
+"لدرجة إني كنت
+literally fagged out
+ونص صاحي بس، فعشان كده
+hardly
+كنت قادر آخد بالي إيه إللي كان بيحصل.",0.8,Arabic 67–100%,"At the funeral,
+كنت فعلاً
+fagged out
+ونص نايم،
+so hardly
+أخدت بالي كان إيه بيحصل.",0.4375,English 34–66%,لدرجة إني ماكنتش مدرك إيه إللي كان بيحصل.,"funeral, I was fagged out and only half awake. So, really, I hardly took stock of what was happening.",3564
+"فكر. وسألني
+if
+يقدر يقول إن أنا
+on that day
+سيطرت على مشاعري الطبيعية.",0.7142857143,Arabic 67–100%,"After thinking
+شوية,
+he asked me
+إذا ممكن يقول إني
+on that day
+سيطرت على مشاعري.",0.5,English 34–66%,فكر. وسألني إذا كان يقدر يقول إن أنا سيطرت في اليوم ده على مشاعري الطبيعية.,After considering for a bit he asked me if he could say that on that day I had kept my feelings under control.,3565
+"لكن كان ليا الـ
+right
+إني ماردش على
+his questions
+وأستنى لحد ما المحامي بتاعي يقدر
+helps me.",0.7222222222,Arabic 67–100%,"I was quite entitled
+إني ماردش على أسئلته وأستنى لحد المحامي بتاعي يقدر يساعدني.",0.2857142857,English 0–33%,لكن كان ليا الحق في إني ماردش على أسئلته وأستنى لحد ما المحامي بتاعي يقدر يساعدني.,"I should belawyer could attend. quite entitled, he added, to reserve my answers to his questions until my",3569
+"مافيش أي حاجة اتغيرت إلا بعد
+first and only visit
+بتاعت ماري.",0.6666666667,Arabic 67–100%,"The change
+ماحصلش غير بعد زيارة ماري الأولى والوحيدة.",0.2222222222,English 0–33%,مافيش حاجة إبتدت إلا بعد زيارة ماري الأولى والوحيدة,The change came soon after Marie's first and only visit.,3604
+"زنزانتي كانت
+more quiet
+وضلمة أكتر، واحتجت
+a few seconds
+عشان أتعود.",0.5833333333,Arabic 34–66%,"After the darkness
+والهدوء بتاع زنزانتي،
+it took me
+كام ثانية
+to adjust.",0.6153846154,English 34–66%,زنزانتي كانت هادية أكثر وضلمة أكثر. واحتجت كام ثانية عشان أتعود.,After the relative darkness and the silence of my cell it took me some moments to get used to these conditions.,3623
+"وكانت بتعد كل الـ
+items
+اللي حطتهم في الـ
+basket
+ده، وكان مهم إنها تأكد، لأن كل الـ حاجات دي كانت
+expensive.",0.8636363636,Arabic 67–100%,"She gave a list of
+كل الحاجات اللي جابتهم
+and told him to check them carefully
+، عشان كانوا غاليين.",0.6,English 34–66%,وكانت بتعد كل إللي حطته في السبت ده. وكان مهم إنها تأكد، لأن كل الحاجات دي كانت غالية.,"She gave a list of the things she'd brought and told him to mind and check them carefully, as some had cost quite a lot.",3642
+"الست العجوزة مشيت وفي نفس الـ
+time
+دخل واحد راجل ماسك
+hat
+في إيده وأخد مكانها.",0.875,Arabic 67–100%,"No sooner
+كانت الست العجوزة مشيت
+than
+واحد راجل، برنيطة في إيده،
+took her place.",0.4,English 34–66%,الست العجوزة مشيت في نفس الوقت إللي دخل فيه واحد راجل ماسك برنيطة في إيده وأخد مكانها.,"No sooner was she gone than a man, hat in hand, took her place.",3651
+"لكن كل مرة
+I start again
+، كانت بتبقى أطول شوية.",0.7272727273,Arabic 67–100%,"But every time
+بابتدي
+again
+،
+it used to be a bit
+أطول.",0.7692307692,English 67–100%,لكن كل مرة بابتدي فيها تاني، كانت بتبقى أطول شوية.,"But each time I repeated the experience, it took a little longer.",3676
+"بالرغم من كده، الـ
+journalist
+وجهلي الكلام وهو بيبتسم وقال إنه بيتمنى إن كل حاجة تمشي كويس
+for me.",0.8421052632,Arabic 67–100%,"However,
+الصحفي
+addressed me quite amiably
+وقال إنه بيتمنى
+everything goes well
+في صالحي.",0.5714285714,English 34–66%,بالرغم من كده، الصحفي وجهلي الكلام وهو بيبتسم. قالي إنه بيتمنى إن كل حاجة تمشي كويس في صالحي.,"However, the journalist addressed me quite amiably, and said he hoped all would go well for me.",3726
+"وجالي إنطباع غريب
+as if
+إللي بيبصلي هو أنا نفسي.",0.8,Arabic 67–100%,"For a moment
+حسيت بانطباع غريب, كأني أنا اللي ببص لنفسي.",0.2727272727,English 0–33%,وجالي إنطباع غريب إن إللي بيبصلي هو أنا نفسي.,"For a moment I had an odd impression, as if I were being scrutinized by myself.",3737
+"لكن رئيس المحكمة قال إنه هيخليهم يبتدو ينادو على الـ
+witness list.",0.8333333333,Arabic 67–100%,"Next, the judge
+قال إن المحكمة هتبتدي تنادي على الشهود.",0.3,English 0–33%,لكن رئيس المحكمة قال إنه هيخليهم يبتدو ينادو على الشهود.,"Next, the Judge announced that the court would call over the witness list.",3738
+"كل
+jurymen
+كانوا بيبصوا على الـ
+judge
+اللي لابس
+red robe
+، وأنا افتكرت الركاب اللي قاعدين على
+tram.",0.7368421053,Arabic 67–100%,"The jurymen
+كلهم كانوا
+focused
+على الـ
+judge
+بالـ
+red robe
+، وافتكرت صف الركاب اللي على التروماي.",0.3333333333,English 34–66%,وبنشات محطة التروماي كلها كانت متوجهة ناحية رئيس المحكمة.,"The jurymen, however, were all gazing at the red-robed judge, and I was again reminded of the row of passengers on one side of a tram.",3749
+"وساعتها حسيت إن فيه
+wave of indignation
+قومت القاعة كلها، وفهمت
+for the first time
+إني مذنب.",0.5882352941,Arabic 34–66%,"It was then
+حسيت إن فيه حاجة انتشرت في الـ
+courtroom
+،
+and
+فهمت لأول مرة إني مذنب.",0.2777777778,English 0–33%,وساعتها حسيت إن فيه حاجة قومت القاعة كلها، وفهمت، لأول مرة، إني مذنب.,"It was then I felt a sort of wave of indignation spreading through the courtroom, and for the first time I understood that I was guilty.",3766
+"في اللحظة دي، المحامي بتاعي
+asked
+البواب
+if
+كان دخن معايا.",0.8181818182,Arabic 67–100%,"My counsel
+سأل البواب
+if
+هو برضو ما دخنش.",0.3333333333,English 34–66%,في اللحظة دي، المحامي بتاعي سأل البواب إذا كان دخن معايا.,"My counsel asked the doorkeeper if he, too, hadn't smoked.",3769
+"وزي ما يكون وصل لآخر علمه وحسن نيته،
+Celeste
+لف ساعتها ناحيتي.",0.9166666667,Arabic 67–100%,"Celeste turned and
+بص عليا،
+his eyes
+كانوا
+moist
+وشفايفه كانت بتترعش.",0.5,English 34–66%,وزي ما يكون وصل لأخر علمه وحسن نيته، سيليست لف ساعتها ناحيتي.,Celeste turned and gazed at me. His eyes were moist and his lips trembling.,3785
+"ريمون قال إن
+my presence
+على الشط كان نتيجة
+pure coincidence.",0.6363636364,Arabic 34–66%,"Raymond told him
+إن وجودي
+on the beach
+كان صدفة بحتة.",0.5454545455,English 34–66%,ريمون قال إن وجودي على الشط كان نتيجة صدفة.,Raymond told him that my presence on the beach that morning was a pure coincidence.,3808
+"بان إن الـ
+statement
+ده كان له
+impact
+كبير جدا على الناس الحاضرين.",0.8461538462,Arabic 67–100%,"These words
+كان ليهم تأثير كبير على الـ
+jury
+والـ
+public.",0.3636363636,English 34–66%,وبان إن التصريح ده كان له تأثير كبير جدا على الناس الحاضرين.,These words seemed to take much effect on the jury and public.,3816
+"الراجل ده يا سادة،
+the man is educated.",0.5,Arabic 34–66%,"Gentlemen of the jury
+، الراجل ده
+educated
+قوي.",0.5555555556,English 34–66%,الراجل ده، يا سادة، الراجل ده ذكي.,"I ask you to note, gentlemen of the jury, that the prisoner is an educated man.",3836
+"كان بيقول إن
+in reality
+، ماكانش عندي أي
+soul
+، ولا أي حاجة
+human
+، وإنه ماكانش متاح ليا أوصل لأي
+moral quality
+بتحمي قلوب الناس.",0.7777777778,Arabic 67–100%,"Really, he said,
+ماكانش عندي
+any
+روح،
+there was nothing
+إنساني
+about me,
+ولا حتى واحدة من الـ مباديء الأخلاقية اللي بتحمي قلوب الناس.",0.375,English 34–66%,كان بيقول إن في الحقيقة، ماكانش عندي ذرة روح، ولا أي شيء إنساني، وإنه ماكانش متاح ليا إن أنا أوصل لأي مبدأ من المباديء الأخلاقية إللي بتحمي قلوب الناس.,"Really, he said, I had no soul, there was nothing human about me, not one of those moral qualities which normal men possess had any place in my mentality.",3846
+"اعترف بسرعة جدًا في الـ
+plea
+بتاعه عن الـ
+provocation
+وبعدين كمان اتكلم عن روحي.",0.8666666667,Arabic 67–100%,"He hurried
+جدًا
+through his
+مرافعته
+of provocation, and then he
+كمان
+started talking
+عن روحي.",0.6875,English 67–100%,إعترف بسرعة جدا في مرافعته بموضوع الإستفزاز وبعدين هو كمان إتكلم عن روحي.,"He hurried through his plea of provocation, and then he, too, started in about my soul.",3867
+"المحكمة رفعت الـ
+session
+والمحامي قعد وكان شكله
+dead
+من التعب.",0.8181818182,Arabic 67–100%,"The court rose
+والمحامي
+sat down
+وهو شكله ميت من التعب.",0.4545454545,English 34–66%,المحكمة رفعت الجلسة والمحامي قعد وهو شكله ميت من التعب.,"The court rose, and the lawyer sat down, looking thoroughly exhausted.",3872
+"والحاجة إللي كنا مستنينا سواء ماكانتش تخص حد غيري
+actually.",0.9,Arabic 67–100%,"And what
+كنا مستنيينه
+all along
+لم يكن يخص أي حد غيري.",0.3333333333,English 34–66%,والحاجة إللي كنا مستنينا سواء ماكانتش تخص حد غيري.,And what we all were waiting for really concerned nobody but me.,3876
+"ولما الجرس
+rang
+تاني وباب القفص اتفتح، ماحسيتش غير
+silence
+القاعة، الـ
+silence
+والإحساس اللي مالوش زي اللي جالي لما الـ
+young journalist
+بَص بعيد عني.",0.8076923077,Arabic 67–100%,"When the bell
+رن
+again and I stepped back in
+القفص،
+the silence of
+القاعة
+closed in round me, and
+جاء
+with the silence
+إحساس غريب لما شُفت الـصحفي الصغير بَعد عني عينه.",0.6060606061,English 34–66%,ولما الجرس رن جامد تاني وباب القفص إتفتح، ماوصليش غير سكوت القاعة، السكوت والشعور إللي مالوش زي إللي جالي ساعة لما الصحفي الصغير في السن دور عينيه بعيد عني.,"When the bell rang again and I stepped back into the dock, the silence of the courtroom closed in round me, and with the silence came a queer sensation when I noticed that, for the. first time, the young journalist kept his eyes averted.",3894
+"اللي يهمني في الـ
+period
+دي هو إني أهرب من الـ
+mechanical routine
+، وأعرف إذا كان الـ
+inevitable
+ممكن يبقاله
+loophole.",0.7727272727,Arabic 67–100%,"The only thing that interests
+ني دلوقتي
+is escaping from
+الروتين الميكانيكي,
+and knowing if
+المصير المحتوم ممكن يكون فيه مخرج.",0.5238095238,English 34–66%,إللي يهمني في الفترة دي هو إن أنا أهرب من الروتين الميكانيكي، واعرف إذا كان المصير المحتوم ممكن يبقاله مخرج.,"The only thing that interests me now is the problem of circumventing the machine, learning if the inevitable admits a loophole.",3897
+"لما بافرد جسمي في الـ زنزانة دي،
+I can see
+السما وماباشوفش غيرها.",0.7692307692,Arabic 67–100%,"In this one,
+لما بافرد جسمي على ضهري,
+I can see the sky
+ومفيش أي حاجة تانية أشوفها.",0.4444444444,English 34–66%,لما بافرد جسمي في الزنزانة دي، باشوف السما وماباشوفش غيرها.,"In this one, lying on my back, I can see the sky, and there is nothing else to see.",3898
+"باحط إيديا تحت راسي وانا ممدد وبـ
+wait.",0.875,Arabic 67–100%,"I put my hands
+تحت راسي وانا ممدد وأستنى.",0.4444444444,English 34–66%,باحط إيديا تحت راسي وانا ممدد وباستنى.,"I put my hands behind my head, gaze up, and wait.",3900
+"في مرات تانية، مثلا، كنت باعمل
+projects
+قوانين. وعدلت الـ
+penalties.",0.8181818182,Arabic 67–100%,"Another time, for example, I used to frame
+مشاريع قوانين و
+I changed
+العقوبات.",0.7142857143,English 67–100%,في مرات تانية، مثلا، كنت باعمل مشاريع قوانين. وعدلت العقوبات.,"Another equally ridiculous fancy of mine was to frame new laws, altering the penalties.",3915
+"كانت الـ
+case
+خلصانة، الـ
+setup
+محكم جدا، في
+agreement
+مكتوب والرجوع فيه مافيهوش
+discussion.",0.7333333333,Arabic 67–100%,"It was a
+قضية خلصانة, تركيبة محكمة جدا, واتفاق مكتوب والرجوع فيه مافيهوش نقاش.",0.2142857143,English 0–33%,كانت قضية خلصانة، تركيبة محكمة جدا، إتفاق مكتوب والرجوع فيه مافيهوش نقاش.,It was a foregone conclusion.,3918
+"ساعتها كنت باحاول
+control
+نفسي ومافكرش في الـ
+subject
+تاني.",0.8,Arabic 67–100%,"At that time, I did my best to
+أعقل نفسي ومافكرش في
+it again.",0.7142857143,English 67–100%,ساعتها كنت باعقل نفسي وباحاول مافكرش في الموضوع تاني.,"However, I did my best to keep my mind off these thoughts.",3925
+"كنت بامدد وبابص على الـ
+sky
+وكنت باغصب على نفسي إني ألاقي فيها حاجة
+to care about.",0.7647058824,Arabic 67–100%,"I lay down
+وبصيت على السما وكنت بأجبر نفسي إني ألاقي حاجة أهتم بيها.",0.2142857143,English 0–33%,كنت بامدد، وبابص على السما، وكنت باغصب على نفسي إني ألاقي فيها حاجة أهتم بيها.,"I lay down, looked up at the sky, and forced myself to study it.",3926
+"أنا عمري ما كان عندي
+imagination
+بحقيقي.",0.8571428571,Arabic 67–100%,"Imagination has never
+كان واحد من
+my strong points.",0.6666666667,English 67–100%,أنا عمري ما كان عندي خيال بحقيقي.,Imagination has never been one of my strong points.,3929
+"كانت لحظة شبه دي إللي رفضت فيها استقبال الـ
+chaplain
+لمرة كمان.",0.9166666667,Arabic 67–100%,"It was at a moment
+زي دي اللي رفضت فيها أشوف الـ
+chaplain again.",0.5,English 34–66%,كانت لحظة شبه دي إللي رفضت فيها استقبال القسيس لمرة كمان.,It was at one of these moments that I refused once again to see the chaplain.,3945
+"بعدها، فضل موطي راسه كده
+for a very long time
+لدرجة إن للحظة حسيت إني نسيته.",0.6875,Arabic 67–100%,"He stayed in the same position
+مدة طويلة قوي لدرجة
+for a moment
+حسيت إني نسيته.",0.5625,English 34–66%,بعدها، فضل موطي راسه کده، لمدة طويلة جدا لدرجة إن للحظة إتهيألي إن أنا نسيته.,He stayed so long in the same position that for a while I almost forgot he was there.,3955
+"في كل الأحوال، أنا يمكن ماكنتش
+sure
+من الحاجات إللي كانت فعلاً تهمني، لكن كنت
+absolutely
+متأكد من الحاجات إللي ماكانتش تهمني.",0.9090909091,Arabic 67–100%,"Honestly, I mightn't have been
+متأكد أوّي من الحاجات اللي كانت تهمني، بس كنت
+so sure
+من الحاجات اللي ماكانتش تهمني.",0.3333333333,English 34–66%,في كل الأحوال، أنا يمكن ماكنتش متأكد من الحاجات إللي كانت حقيقي تهمني، لكن كنت متأكد لأبعد درجة من الحاجات إللي ماكانتش تهمني.,"But, though I mightn't be so sure about what interested me, I was absolutely sure about what didn't interest me.",3959
+"رديت وقلت إني هافيس الـ
+situation exactly
+زي ما باعمل دلوقتي.",0.8181818182,Arabic 67–100%,"I replied
+إنّي هاواجه
+it exactly
+زي ما باواجه دلوقتي.",0.4,English 34–66%,فرديت وقلت إلي هاواجه بالظبط زي ما باواجهه دلوقتي.,I replied that I'd face it exactly as I was facing it now.,3965
+"إيه اللي يهم لو
+Raymond
+كان صاحبي زي
+Celeste
+اللي كان
+actually
+أحسن منه؟",0.7857142857,Arabic 67–100%,"What does it matter
+لو
+Raymond
+كان صاحبي زي
+Celeste
+اللي كان فعلاً أحسن منه؟",0.4,English 34–66%,إيه إللي يهم من إن ريمون كان صاحبي زيه زي سيليست إللي كان أحسن منه ؟,"What did it matter if Raymond was as much my pal as Celeste, who was a far worthier man?",3999
+"لأول مرة كنت حاسس قد إيه هو
+so
+شبهي، قد إيه بقى بيني وبينه
+brotherhood
+أخيرا، وحسيت إني كنت
+happy
+، وإني لسه
+happy.",0.8333333333,Arabic 67–100%,"To feel it
+قد إيه كان شبهي، وقد إيه
+between us
+في أخوة أخيراً،
+made me realize
+إني كنت سعيد، وإني لسه سعيد.",0.347826087,English 34–66%,لأول مرة كنت حاسس قد إيه هو شبهي أوي، قد إيه بقى بيني وبينه أخوة أخيرا، وحسيت إن أنا كنت سعيد، وإن أنا لسه سعيد.,"To feel it so like myself, indeed, so brotherly, made me realize that I'd been happy, and that I was happy still.",4016
+"طب ليه
+she didn't get back at me
+أنا أول واحد؟",0.4545454545,Arabic 34–66%,"But
+ليه ما اتقمتش مني أنا
+first?",0.2857142857,English 0–33%,طب ليه مانتقمتش مني أنا أول واحد؟,But why didn't she get back at me first?,4018
+"لما تقارن ما بين الـ
+dream
+اللي مكتوب وما بين الأحداث اللي حصلت
+in the same day.",0.7058823529,Arabic 67–100%,"When you compare
+الحلم المكتوب
+with
+الأحداث اللي حصلت في نفس اليوم.",0.3333333333,English 34–66%,لما تقارن ما بين الحلم االلي لمكتوب وما بين الأحداث اللي حصلت في نفس اليوم,When you compare the written-down dream with the next day's events,8
+"المرة دي عدت بـ
+the mercy of
+ربنا، لكن أنت مش في حمل
+real heart attack
+بجد.",0.6470588235,Arabic 34–66%,"You survived
+المرة دي،
+but
+أنت مش هتقدر تستحمل أزمة قلبية تانية.",0.25,English 0–33%,المرة دي عدت بستر ربنا، لكن أنت مش في حمل أزمة قلبية بجد,"You survived this time, but you won't be able to handle another heart attack next time.",4029
+"اللي حضرتك حكيت لي عليه في التليفون ده يشبه حاجة كده، اسمها
+weird
+شوية.",0.9285714286,Arabic 67–100%,"What you told me on the
+التليفون
+is similar to
+حاجة واسمها
+a bit strange.",0.8,English 67–100%,اللي حضرتك حكيت لي عليه في التليفون ده يشبه حاجة كده، هي اسمها غريب شوية,What you described on the phone is similar to something with a weird name.,17
+"اللي هو يعني بتحس إنك فايق بس في نفس الـ
+timing
+ده في حاجة كده مكتفاك.",0.9375,Arabic 67–100%,"It's like
+بتحس
+you're awake,
+بس في نفس الوقت في حاجة مكتفاك.",0.3333333333,English 34–66%,اللي هو يعني بتحس إنك فايق بس في نفس التوقيت ده في حاجة كده مكتفاك,"It's when you feel you're awake, but at the same time, something is holding you down",4040
+"أنا عارفة إنك كنت مع رفعت في الـ
+trip
+بتاعت ليبيا.",0.9090909091,Arabic 67–100%,"I know
+إنك كنت مع رفعت في سفرية ليبيا.",0.2222222222,English 0–33%,أنا عارفة إن أنت كنت مع رفعت في سفرية ليبيا,I know that you were with him in Libya,23
+"هو برضه الموضوع بياخد
+time
+يا دكتور.",0.8571428571,Arabic 67–100%,"It still
+بياخد وقت يا
+doctor.",0.5,English 34–66%,ما هو برضه الموضوع بياخد وقت يا دكتور,"It takes time, doctor.",43
+"كل اللي شوفته كان
+my fears
+، شعوري بالذنب، و الـ
+maze.",0.75,Arabic 67–100%,"All I saw were
+مخاوفي، شعوري بالذنب، والمتاهة.",0.5,English 34–66%,كل اللي شوفته كان مخاوفي، شعوري بالذنب، المتاهة,"All I saw were my fears, my guilt, and the maze.",44
+"إزاي أخرج من الـ
+maze
+اللي أنا فيها دي؟",0.8888888889,Arabic 67–100%,"How do I
+أخرج من المتاهة اللي أنا فيها؟",0.3333333333,English 34–66%,إزاي هأخرج من المتاهة اللي أنا فيها دي,How do I get out of this maze?,52
+"مش أنا اللي كنت ورا الموضوع، بس
+I advise you
+انك تنسيه دلوقتي.",0.7692307692,Arabic 67–100%,"Although I brought you together
+، أنا دلوقتي أقولك انسيه.",0.5,English 34–66%,مش أنا اللي كنت ورا الموضوع، أنا دلوقتي بأقولك انسيه,"Although I brought you together, I advise you to get over him",4068
+"ده أنا اللي شايلة
+your burden
+في كل صغيرة وكبيرة.",0.8,Arabic 67–100%,"I'm the one
+شايلة همك في كل حاجة.",0.375,English 34–66%,ده أنا اللي شايلة همك في كل صغيرة وكبيرة,I'm the one carrying your burden.,4071
+"أنت محتاج الـ
+equipment
+دي كلها
+for what
+يا دكتور؟",0.7,Arabic 67–100%,"What do you need
+الحاجات دي كلها
+for
+يا دكتور?",0.5,English 34–66%,أنت محتاج الحاجات دي كلاتها في إيه يا دكتور؟,"What do you need all this equipment for, doctor?",56
+"في في الشقة
+mouse
+بس كبير شوية.",0.8571428571,Arabic 67–100%,"There's a
+فار
+in my apartment
+بس
+huge
+شوية.",0.6666666667,English 67–100%,في في الشقة فار بس كبير شوية,There's a giant mouse in my apartment.,4073

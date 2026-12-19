@@ -1,0 +1,6 @@
+sent_id,sentence,gold_tags,pred_tags,accuracy,n_tokens
+270,when was the,EN EN EN,AR AR AR,0.0,3
+266,and in the end تقولي إن it was my fault وأنت تسكت,AR AR AR EN EN EN EN OTHER AR AR AR OTHER,EN EN AR AR AR AR AR AR EN EN EN EN,0.08,12
+227,elham can you please تخرسي علشان نعرف نفكر هنعمل إيه,EN EN EN AR AR EN OTHER EN AR AR,AR AR AR EN EN AR AR AR EN AR,0.1,10
+148,don't you شايفين في حاجة غريبة خالص,EN EN AR AR AR AR AR,AR AR EN EN EN EN AR,0.14,7
+55,imagine if i was standing in front of أمي,AR AR AR AR AR EN EN AR OTHER,EN EN EN AR EN AR EN EN EN,0.22,9

@@ -1,0 +1,6 @@
+sent_id,sentence,gold_tags,pred_tags,accuracy,n_tokens
+207,in this house الدوشة والكلام الكتير are not allowed,AR AR AR EN OTHER AR AR AR AR,EN EN EN AR AR AR EN EN EN,0.11,9
+132,let me أفكر في الموضوع and i'll أقولك,EN AR EN EN OTHER AR AR OTHER,EN EN AR AR AR EN EN AR,0.12,8
+55,imagine if i was standing in front of أمي,AR AR AR AR AR EN EN AR OTHER,EN EN EN EN EN EN EN EN AR,0.22,9
+233,if you فعلا لقيت الجثة then ليه ده,AR AR AR EN EN AR AR OTHER,EN EN AR AR AR EN AR AR,0.25,8
+266,and in the end تقولي إن it was my fault وأنت تسكت,AR AR AR EN EN EN EN OTHER AR AR AR OTHER,EN EN EN EN AR AR EN EN EN EN AR AR,0.25,12

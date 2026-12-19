@@ -1,0 +1,6 @@
+sent_id,sentence,gold_tags,pred_tags,accuracy,n_tokens
+232,all this time كل اللي كنتي عايزاه مني إني ارجع انقذك,AR AR AR AR AR EN EN AR AR AR AR,AR AR AR EN EN EN EN EN AR AR AR,0.73,11
+31,there could be another تفسير للـ maze يا دكتور,EN EN AR AR OTHER EN AR AR EN,EN EN AR AR AR AR AR AR EN,0.78,9
+228,i hope نرجع منه المرة دي,EN EN EN EN AR AR,AR EN EN EN AR AR,0.83,6
+261,does that mean أنا الجبلة يعني,AR AR AR AR AR AR,AR AR AR AR AR EN,0.83,6
+65,cause واضح إنك معندكش أطفال ومش متجوز,EN EN EN EN AR AR AR,AR EN EN EN AR AR AR,0.86,7
