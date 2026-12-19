@@ -38,19 +38,9 @@ def ensure(*pkgs):
 
 
 def get_root(create=True) -> Path:
-    """Project root. Order: $CS_ROOT, Google Drive (Colab), ./code-switching-analyzer."""
+    """Project root: $CS_ROOT if set, otherwise the folder that contains this file (the repo root)."""
     env = os.environ.get("CS_ROOT")
-    if env:
-        root = Path(env)
-    else:
-        drive = Path("/content/drive/MyDrive")
-        if not drive.exists() and Path("/content").exists():
-            try:
-                from google.colab import drive as _d  # type: ignore
-                _d.mount("/content/drive")
-            except Exception:
-                pass
-        root = drive / "code-switching-analyzer" if drive.exists() else Path("./code-switching-analyzer")
+    root = Path(env) if env else Path(__file__).resolve().parent
     if create:
         for sub in ["data/splits", "data/gold", "data/annotations", "models",
                     "reports/results", "reports/figures", "docs"]:
