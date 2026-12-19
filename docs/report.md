@@ -1,6 +1,6 @@
 # Cross-Lingual Code-Switching Analyzer: A Multi-Approach Study on Arabic-English Code-Mixed Social Media Text
 
-**Team Members:** [Member 1], [Member 2], [Member 3], [Member 4], [Member 5]  
+**Team Members:** mraam hisham 2305515, abdelrahim  2305460 , yasmin mohamed 2305475,marian hossam  2305473  
 **Course:** Natural Language Processing — Final Project (Option 1)  
 **Institution:** Alexandria National University  
 
