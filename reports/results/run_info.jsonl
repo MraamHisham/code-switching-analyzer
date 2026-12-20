@@ -1,1 +1,3 @@
 {"name": "Model 1 (scratch Transformer)", "params": 1410564, "train_minutes": 10.27, "device": "cpu", "test_macro_f1": 0.7364, "seed": 42, "time": "2026-12-20 02:32:08"}
+{"name": "Model 2a mBERT lang-ID", "params": 177265924, "train_minutes": 37.93, "device": "cpu", "test_macro_f1": 0.9159, "seed": 42, "time": "2026-12-20 03:18:40"}
+{"name": "Model 2a mBERT gold-only", "params": 177265924, "train_minutes": 15.42, "device": "cpu", "test_macro_f1": 0.9975, "seed": 42, "time": "2026-12-20 03:34:15"}
