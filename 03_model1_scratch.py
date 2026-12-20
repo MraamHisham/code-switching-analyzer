@@ -40,8 +40,7 @@ import torch
 torch.save(res["state"], ROOT / "models" / "model1_scratch.pt")
 (ROOT / "models" / "model1_vocab.json").write_text(json.dumps(
     {"vocab": res["vocab"], "char_vocab": res["char_vocab"], "cfg": {k: v for k, v in res["cfg"].items()}},
-    ensure_ascii=False))
-
+ensure_ascii=False), encoding="utf-8")
 RES = ROOT / "reports" / "results"
 t_df.rename(columns={"pred": "pred_scratch"}).to_csv(RES / "pred_model1_gold_test.csv", index=False)
 v_df.rename(columns={"pred": "pred_scratch"}).to_csv(RES / "pred_model1_gold_val.csv", index=False)

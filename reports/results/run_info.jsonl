@@ -1,0 +1,1 @@
+{"name": "Model 1 (scratch Transformer)", "params": 1410564, "train_minutes": 10.27, "device": "cpu", "test_macro_f1": 0.7364, "seed": 42, "time": "2026-12-20 02:32:08"}

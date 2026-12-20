@@ -276,7 +276,7 @@ def get_gold_splits(root: Path, gold_sents, ratios=(0.70, 0.15, 0.15), seed=SEED
     path = root / "data" / "gold" / "gold_split.json"
     sids = sorted(s[0] for s in gold_sents)
     if path.exists() and not force:
-        d = json.loads(path.read_text())
+        d = json.loads(path.read_text(encoding="utf-8"))
         if set(d["train"]) | set(d["val"]) | set(d["test"]) == set(sids):
             return {k: set(v) for k, v in d.items()}
         print("[warn] gold_split.json does not match gold_final.csv -> regenerating")
@@ -287,7 +287,7 @@ def get_gold_splits(root: Path, gold_sents, ratios=(0.70, 0.15, 0.15), seed=SEED
     n_tr, n_va = int(ratios[0] * n), int(ratios[1] * n)
     d = {"train": sorted(shuffled[:n_tr]), "val": sorted(shuffled[n_tr:n_tr + n_va]),
          "test": sorted(shuffled[n_tr + n_va:])}
-    path.write_text(json.dumps(d))
+    path.write_text(json.dumps(d), encoding="utf-8")
     return {k: set(v) for k, v in d.items()}
 
 
@@ -335,7 +335,7 @@ def load_tox(root: Path):
         raise ValueError(f"{unseen} val/test rows have labels that are absent from train")
     for d in (tr, va, te):
         d["label_id"] = d["label_id"].astype(int)
-    (root / "models" / "tox_labels.json").write_text(json.dumps({"labels": labels}, ensure_ascii=False))
+    (root / "models" / "tox_labels.json").write_text(json.dumps({"labels": labels}, ensure_ascii=False), encoding="utf-8")
     return tr, va, te, labels
 
 
