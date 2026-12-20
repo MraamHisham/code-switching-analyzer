@@ -35,7 +35,8 @@ ROOT, DEVICE = get_root(), get_device()
 RES, MODELS, FIG = ROOT / "reports" / "results", ROOT / "models", ROOT / "reports" / "figures"
 print("Device:", DEVICE)
 
-ctx = load_context(ROOT)
+MAX_WEAK = int(os.environ["MAX_WEAK"]) if os.environ.get("MAX_WEAK") else None
+ctx = load_context(ROOT, max_weak=MAX_WEAK)
 tox_tr, tox_va, tox_te, TOX_LABELS = load_tox(ROOT)
 if os.environ.get("TOX_MAX_TRAIN"):
     tox_tr = tox_tr.sample(n=min(int(os.environ["TOX_MAX_TRAIN"]), len(tox_tr)), random_state=SEED).reset_index(drop=True)
